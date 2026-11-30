@@ -781,7 +781,7 @@ CN PLACEHOLDER
 優「ひとつの視点だけでは『立体』を認識することがいかに難しいことなのか、御理解いただけたと思うのですが……」%K%P
 I think you've seen how hard it is to be aware of the different dimensions of things from just one perspective...
 CN PLACEHOLDER
-Думаю, теперь ты понял, насколько тяжело воспринимать различные измерения из одной перспективы...
+Думаю, теперь ты понял, насколько тяжело воспринимать различные измерения с одной точки зрения...
 
 少年「で？」%K%P
 So?
@@ -1068,7 +1068,7 @@ CN PLACEHOLDER
 少年「３つめの視点を使えば、そこに横たわる時間の流れさえ知覚することができるんだ」%K%P
 So with three perspectives, we can also be aware of the cross-cutting element of time.
 CN PLACEHOLDER
-Получается... с тремя проекциями... мы смогли бы знать и о параллельном элементе, что зовётся „временем“?
+Получается, с тремя точками зрения можно ощутить даже течение времени, пронизывающее это пространство.
 
 優「うむ、そういうことであ〜る」%K%P
 Yup. That's it.
