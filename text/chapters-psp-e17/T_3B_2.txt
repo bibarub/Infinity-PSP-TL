@@ -1411,7 +1411,7 @@ CN PLACEHOLDER
 武「Ａの俺とＢの俺がいる、ということがわかる位置……『Ｙ』の字のさらに外にある視点に移動しない限り――」%K%P
 To know that both 'A' and 'B' of yourself exist, you'd have to move to a perspective completely outside the 'Y'.
 CN PLACEHOLDER
-Чтобы определить существование обоих „А“ и „Б“, необходимо находиться на проекции, что лежит вне пределов „Y“.
+Чтобы определить существование обоих „А“ и „Б“, необходимо находиться в перспективе, что лежит вне пределов „Y“.
 
 武「たとえ頭でわかっていても、実際にＡとＢの俺が実在することを確かめることはできないんだ」%K%P
 Even if you understand it intellectually, you can't actually confirm that 'A' and 'B' both exist.
