@@ -676,17 +676,17 @@ CN PLACEHOLDER
 つぐみ「ねぇ武、クヴァレ、って知ってる？」%K%P
 Say, Takeshi, do you know what 'Qualle' is?
 CN PLACEHOLDER
-Слушай, Такэси. Ты знаешь, что такое Куалле?
+Слушай, Такэси. Ты знаешь, что такое Квалле?
 
 武「クヴァレ？」%K%P
 Qualle?
 CN PLACEHOLDER
-Куалле?
+Квалле?
 
 つぐみ「そう、クヴァレ」%K%p
 That's right, Qualle.
 CN PLACEHOLDER
-Да, Куалле.
+Да, Квалле.
 
 知らない
 I don't know
@@ -721,7 +721,7 @@ CN PLACEHOLDER
 つぐみ「クヴァレは……」%K%P
 Qualle is...
 CN PLACEHOLDER
-Куалле...
+Квалле...
 
 つぐみ「クラゲのゴンドラのアトラクション」%K%P
 The Jellyfish Gondola attraction.
@@ -766,7 +766,7 @@ CN PLACEHOLDER
 つぐみ「クヴァレは、このエレベータールームのすぐ裏手にあるの」%K%P
 Well, Qualle is just behind this elevator room.
 CN PLACEHOLDER
-Куалле находится прямо за лифтами.
+Квалле находится прямо за лифтами.
 
 武「ああ、確かそうだったな」%K%P
 Yeah, come to think of it, you're right.
@@ -801,7 +801,7 @@ CN PLACEHOLDER
 つぐみが先に、クヴァレの乗り場の入り口に立った。%K%P
 With Tsugumi in the lead, we headed for the Qualle entrance.
 CN PLACEHOLDER
-Я вместе с Цугуми направился ко входу в Куалле.
+Я вместе с Цугуми направился ко входу в Квалле.
 
 武「なぁ、これ、どうやって動かすんだ？」%K%P
 Say, how do you make this thing work?
@@ -901,7 +901,7 @@ CN PLACEHOLDER
 武「つぐみはチャミと一緒に、クヴァレに乗ったわけだ？」%K%P
 You rode Qualle with Chami?
 CN PLACEHOLDER
-Значит, ты каталась на Куалле с Чами...
+Значит, ты каталась на Квалле с Чами...
 
 つぐみ「そうよ。……何度も言わせないで」%K%P
 Yes... Don't make me repeat myself.

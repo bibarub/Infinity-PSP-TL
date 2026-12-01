@@ -2057,7 +2057,7 @@ placeholder
 ~jp~1~
 
 ~ru
-Тиф Блау
+Tief Blau
 ~ru~0
 placeholder
 ~ru~0~
@@ -2477,9 +2477,8 @@ hauptはドイツ語で『中央』、platzは『広場』、
 ~jp~0~
 
 ~ru
-Хауптплац
+Центральная зона
 ~ru~0
-Центральная зона.
 placeholder
 ~ru~0~
 

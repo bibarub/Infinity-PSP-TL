@@ -1624,7 +1624,7 @@ CN PLACEHOLDER
 エレベーターは、クラゲゴンドラのすぐ隣にあった。%K%P
 The elevator was next to the Jellyfish Gondola.
 CN PLACEHOLDER
-Лифт находится сразу за гондолой «Медуза».
+Лифт находится сразу за гондолой-медузой.
 
 武「あっ……」%K%P
 Oh...
@@ -1674,7 +1674,7 @@ CN PLACEHOLDER
 武「浮島――インゼル・ヌルへは、フロア中央（ハウプトプラッツ）からのエレベーターをご利用ください」%K%P
 It says that to go to the floating island, Insel Null, we should use the elevator in the center of the floor.
 CN PLACEHOLDER
-Тут написано: „Чтобы подняться на плавучий остров, Инсель Нуль, необходимо воспользоваться лифтом в центральной зоне (%TS079Хауптплаце%TE)“.
+Тут написано: „Чтобы подняться на плавучий остров, Инсель Нуль, необходимо воспользоваться лифтом в %TS079центральной зоне%TE.
 
 つぐみ「…………」%K%P
 .........
@@ -2111,7 +2111,7 @@ CN PLACEHOLDER
 %LC＜クラゲゴンドラ『クヴァレ』　異状なし＞%K%P
 <Jellyfish Gondola “Qualle”: Situation normal>
 CN PLACEHOLDER
-– Гондола «Медуза»: всё в порядке –
+– Гондола-медуза «Квалле»: всё в порядке –
 
 %N
 

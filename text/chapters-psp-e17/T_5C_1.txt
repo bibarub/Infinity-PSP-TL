@@ -3096,7 +3096,7 @@ CN PLACEHOLDER
 クヴァレの入り口で、つぐみは立ち止まった。%K%P
 Tsugumi stopped at the entrance to Qualle.
 CN PLACEHOLDER
-Цугуми остановилась у входа в Qualle.
+Цугуми остановилась у входа в Квалле.
 
 つぐみ「ええ、わかったわ……」%K%P
 Okay, I will...
