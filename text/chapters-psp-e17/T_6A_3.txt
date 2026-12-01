@@ -506,7 +506,7 @@ CN PLACEHOLDER
 優「『キュレイ』」%K%P
 Curé.
 CN PLACEHOLDER
-Curé.
+%TS130Curé%TE.
 
 武「キュレイ？」%K%P
 Curé?
@@ -656,7 +656,7 @@ CN PLACEHOLDER
 優「ま、いっかぁ……」%K%P
 Let's just drop it...
 CN PLACEHOLDER
-Эх... лааадно...
+Эх... ладно...
 
 優「ふーん、そっかそっかぁ。忘れちゃったんだ？」%K%P
 Haha. You really forgot, didn't you?
@@ -831,7 +831,7 @@ CN PLACEHOLDER
 優「『キュレイ』」%K%P
 Curé.
 CN PLACEHOLDER
-Curé.
+%TS130Curé%TE..
 
 武「キュレイ？」%K%P
 Curé?

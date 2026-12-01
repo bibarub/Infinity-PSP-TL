@@ -3801,7 +3801,7 @@ A > TB?
 Ｂ＞ティーフブラウ%K%N
 B > Tief Blau
 CN PLACEHOLDER
-B > tief blau
+B > %TS131tief blau%TE
 
 Ａ＞またあれか……%K%N
 A > That again...
