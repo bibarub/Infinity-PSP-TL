@@ -831,7 +831,7 @@ CN PLACEHOLDER
 優「『キュレイ』」%K%P
 Curé.
 CN PLACEHOLDER
-%TS130Curé%TE..
+%TS130Curé%TE.
 
 武「キュレイ？」%K%P
 Curé?
