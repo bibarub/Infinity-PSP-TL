@@ -591,7 +591,7 @@ CN PLACEHOLDER
 空「ここを出て、最初に逢いたい人が、そのおばちゃんなんですか？」%K%P
 You get out of this place, and the first person you want to see is an old woman.
 CN PLACEHOLDER
-Ты выберешься отсюда, и первый человек, которого навестишь – эту старушку?
+Ты выберешься отсюда, и первый человек, которого навестишь – та самая бабуля?
 
 武「ああ。変かな？」%K%P
 Oh? Is that weird?
