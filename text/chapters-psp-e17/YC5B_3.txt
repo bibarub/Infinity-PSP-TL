@@ -346,7 +346,7 @@ CN PLACEHOLDER
 少年「……えっ？」%K%P
 ...What?
 CN PLACEHOLDER
-..Э-э?
+...Э-э?
 
 ココ「ブリックヴィンケルさんなら、全部知ってると思うよ？」%K%P
 I'm pretty sure Blick Winkel-san knows everything.

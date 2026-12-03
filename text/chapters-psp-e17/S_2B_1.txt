@@ -2076,7 +2076,7 @@ CN PLACEHOLDER
 優「聞いたことあるもなにも……嫌って言うほど知ってるよ」%K%P
 Have I heard of it...? I know so much about it that it makes me nuts.
 CN PLACEHOLDER
-Слышала ли я о нём?.... Я знаю о нём столько, что это меня бесит.
+Слышала ли я о нём?... Я знаю о нём столько, что это меня бесит.
 
 少年「？？」%K%P
 ?

@@ -1279,7 +1279,7 @@ CN PLACEHOLDER
 　現在、海中をくまなく捜索しておりますが、依然として発見の報告はされておりません』……そのように告げた。%K%P
 “We are doing everything we can to search the surrounding waters, but his remains still have not been located.”
 CN PLACEHOLDER
-Мы делаем всё возможное и прочёсываем близлежайшие водные массы, но его останки всё ещё не обнаружены.»
+Мы делаем всё возможное и прочёсываем близлежащие водные массы, но его останки всё ещё не обнаружены.»
 
 母はライプリヒの言葉を信じた。%K%P
 My mother believed them.
