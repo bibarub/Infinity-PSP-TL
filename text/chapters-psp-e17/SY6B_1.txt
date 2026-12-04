@@ -1418,7 +1418,7 @@ CN PLACEHOLDER
 少年「とても羨ましかったのに……とても、嬉しかったのに」%K%P
 I was so jealous... and so happy for you.
 CN PLACEHOLDER
-Я так завидовал... я был так за тебя счастлив.
+Я так завидовал... но был за тебя так счастлив.
 
 少年「どうして……」%K%P
 Why...?
@@ -1723,7 +1723,7 @@ CN PLACEHOLDER
 少年「第３視点……このひとつの言葉によって、両者は強く結びつくような気がっ」%K%P
 I get the feeling that... the third eye ties them together somehow.
 CN PLACEHOLDER
-Не знаю почему, но мне кажется... что этот „третий глаз“ имеет отношение и к первому, и ко второму.
+Не знаю, почему, но мне кажется... что этот „третий глаз“ имеет отношение и к первому, и ко второму.
 
 優「ねえ？　なに言ってるの？　この状況わかってる？」%K%P
 What're you talking about? Do you know what kind of situation we're in right now?
@@ -1748,7 +1748,7 @@ CN PLACEHOLDER
 少年「だって確かに、優のお母さんは第３視点をっ」%K%P
 But you said that your mom said the third eye...
 CN PLACEHOLDER
-Но ведь твоя мама и правда... третий глаз...
+Но ведь твоя мама и правда... про третий глаз...
 
 優「――お母さんなんて言わないで！！」%K%P
 Don't you talk to me about my mom!
