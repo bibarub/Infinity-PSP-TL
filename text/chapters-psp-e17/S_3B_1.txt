@@ -1096,7 +1096,7 @@ CN PLACEHOLDER
 優「ちゃんとした研究が進むに連れて説得力はどんどん失われていって……。もう、まともな学問の分野では廃れきってる説なのよ」%K%P
 The more real research is conducted, the more the theory is shot full of holes... It's no longer a legitimate field of study.
 CN PLACEHOLDER
-Чем углублённее ты изучаешь тему, тем очевиднее становится, что эта теория дырявая как швейцарский сыр... Она не имеет права на жизнь.
+Чем больше настоящих исследований, тем меньше ей веры... Среди нормальных учёных её давно никто всерьёз не принимает.
 
 少年「詳しいんだね」%K%P
 You sure know a lot about it.
@@ -1321,7 +1321,7 @@ CN PLACEHOLDER
 優「仙道における、『丹光法』……密教において、弘法大師が室戸岬で修めたと言う『虚空蔵菩薩求聞持法』……」%K%P
 Or the astral light training by sages... Or like in esoteric Buddhism with the famous monk Kobo Daishi's ascetic training and invoking of the Kokuzo deity of space through the Kokuzo gumonjiho...
 CN PLACEHOLDER
-Или астральный свет в учениях волхвов, или в эзотерическом Буддизме, в учениях известного монаха-отшельника Кобо Дайщи о космическом божестве Кокузо через гумонжихо Кокузо...
+Или астральный свет в учениях волхвов, или в эзотерическом Буддизме, в учениях известного монаха-отшельника Кобо Дайси о космическом божестве Кокузо через гумонжихо Кокузо...
 
 優「チベット密教などで言われる『天眼通』」%K%P
 Like the All Knowing Eye in Tibetan Tantric Buddhism.
@@ -1488,7 +1488,7 @@ CN PLACEHOLDER
 しかし我々ヒトのように、もっと高等な脊椎動物になると、第３の眼は長い進化の過程で大脳に覆い隠されてしまい、直接光を感じることができなくなっている。%K%N
 Only we people and higher vertebrates had lost the third eye over a long process of evolution. It had been covered over by the cerebrum, and we lost our ability to sense light directly.
 CN PLACEHOLDER
-Только мы, люди, и высшие позвоночные утратили третий глаз в ходе эволюции. Он сросся с головным мозгом, а мы потеряли нашу способность напрямую чувствовать свет.
+Однако у более высокоразвитых позвоночных, таких как мы, люди, третий глаз в ходе долгой эволюции скрылся под большим мозгом и больше не может воспринимать свет напрямую.
 
 ゆえに、光刺激のセンサーは左右ふたつの眼球で%N代用しているというところだろうか。%K%N
 Therefore, we had two light sensitive eyeballs, one on each side, instead.
@@ -1678,7 +1678,7 @@ CN PLACEHOLDER
 優「仙道における、『丹光法』……密教において、弘法大師が室戸岬で修めたと言う『虚空蔵菩薩求聞持法』……」%K%P
 Or the astral light training by sages... Or like in esoteric Buddhism with the famous monk Kobo Daishi's ascetic training and invoking of the Kokuzo deity of space through the Kokuzo gumonjiho...
 CN PLACEHOLDER
-Или астральный свет в учениях волхвов, или в эзотерическом Буддизме, в учениях известного монаха-отшельника Кобо Дайши о космическом божестве Кокузо через гумонжихо Кокузо...
+Или астральный свет в учениях волхвов, или в эзотерическом Буддизме, в учениях известного монаха-отшельника Кобо Дайси о космическом божестве Кокузо через гумонжихо Кокузо...
 
 優「チベット密教などで言われる『天眼通』」%K%P
 Like the All Knowing Eye in Tibetan Tantric Buddhism.
@@ -1688,7 +1688,7 @@ CN PLACEHOLDER
 少年「えーと、えーと……」%K%P
 Uh... Uh...
 CN PLACEHOLDER
-Э-э... э-э...
+Э-э... Э-э...
 
 怒濤のように襲いかかる言葉の数々。%K%P
 I felt like I was being bombarded with exotic words.

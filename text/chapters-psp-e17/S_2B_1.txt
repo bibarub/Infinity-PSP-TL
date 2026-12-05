@@ -1011,12 +1011,12 @@ CN PLACEHOLDER
 武「ったく、俺が何したってんだよ……ぶつぶつ」%K%P
 Geez. Damned if I do, damned if I don't.
 CN PLACEHOLDER
-Ну ёлки-палки. Хоть иди, хоть не иди – один хрен виноват...
+Ну ёлки-палки. Да что я такого сделал-то...
 
 どうやら武は、今朝の夢のことを覚えていないようだった。%K%P
 It seemed that Takeshi was oblivious to his disturbing dream the night before.
 CN PLACEHOLDER
-Очевидно, что Такэси не имеет понятия, что нам устроил во сне прошлой ночью.
+Очевидно, Такэси не помнит, что ему снилось ночью.
 
 少年「きっと優は、優なりに武のこと気遣ってるんだと思うよ」%K%P
 I figure that You is concerned about you in her own way.
@@ -1236,7 +1236,7 @@ CN PLACEHOLDER
 武「そうかい。なら、俺と沙羅で留守番だな」%K%P
 Okay. In that case, Sara and I will hold down the fort here.
 CN PLACEHOLDER
-Хорошо. В таком случае мы с Сарой подежурим здесь.
+Хорошо. Тогда мы с Сарой подежурим здесь.
 
 武「おい、それなら文句ねぇだろ？」%K%P
 You can't complain about that, right?
@@ -1251,12 +1251,12 @@ CN PLACEHOLDER
 武「ったく、俺が何したってんだよ……ぶつぶつ」%K%P
 Geez. Damned if I do, damned if I don't.
 CN PLACEHOLDER
-Ну ёлки-палки. Хоть иди, хоть не иди – один хрен, виноват.
+Ну ёлки-палки. Да что я такого сделал-то...
 
 どうやら武は、今朝の夢のことを覚えていないようだった。%K%P
 It seemed that Takeshi was oblivious to his disturbing dream the night before.
 CN PLACEHOLDER
-Очевидно, что Такэси не имеет понятия о своём беспокойном сне прошлой ночью.
+Очевидно, Такэси не помнит, что ему снилось ночью.
 
 少年「きっと優は、優なりに武のこと気遣ってるんだと思うよ」%K%P
 I figure that You is concerned about you in her own way.
@@ -1266,7 +1266,7 @@ CN PLACEHOLDER
 少年「ほら、重い工具箱を運んでもらったりしたわけだから、少しは休んで……ってことじゃないのかな？」%K%P
 Like when she had you carry the heavy toolbox... Maybe it was her way of saying 'rest a bit' or 'take it easy'.
 CN PLACEHOLDER
-Например, когда она доверила тебе тащить этот тяжёлый ящик с инструментами... может так она пыталась сказать „отдохни немножко“ или „будь осторожен“.
+Например, когда она доверила тебе тащить этот тяжёлый ящик с инструментами... Может, так она пыталась сказать „отдохни немножко“ или „будь осторожен“.
 
 武「そういうもんかねぇ……っていうか、すげー好意的な解釈だけどな」%K%P
 You think so? That's a pretty generous interpretation, I'd say.
@@ -1401,7 +1401,7 @@ CN PLACEHOLDER
 そういうものだろうか……と首を捻りつつも、そんなふたりが少し羨ましく思えた。%K%P
 I wasn't sure why... but somehow, I was a little jealous of You and Takeshi.
 CN PLACEHOLDER
-Не знаю, почему... но в душе я слегка завидую к Ю и Такэси.
+Не знаю, почему... но в душе я слегка завидую Ю и Такэси.
 
 ぼくには、さらけだせるものが、何ひとつないのだから……。%K%P
 Even if I wanted to, I couldn't open up to anyone like that... I had nothing to share...
@@ -1421,7 +1421,7 @@ CN PLACEHOLDER
 ぼくら４人は、発電室の温度が充分冷め切ったと判断できるまで、じっとドアの前で待ち続けた。%K%P
 The four of us waited outside the generator room until we could be sure that the temperature inside had cooled enough.
 CN PLACEHOLDER
-Мы четверо выжидаем перед Генераторной, пока температура не спадёт достаточно.
+Мы вчетвером выжидаем перед Генераторной, пока температура не спадёт достаточно.
 
 やがて時が来て、ぼくらは恐る恐るドアを開いた。%K%P
 When we thought the time had come, we timidly opened the door.
@@ -1431,7 +1431,7 @@ CN PLACEHOLDER
 まるで銭湯の扉を開いたときのように、中からもわんと湯気が溢れ出してきた。%K%P
 It was like opening the door to a public bath. A cloud of steam hissed out of the door.
 CN PLACEHOLDER
-Оказалось, что это всё равно, что открыть дверь парилки – изнутри вырвалось водяное облако.
+Оказалось, что это всё равно, что открыть дверь бани – изнутри вырвался горячий пар.
 
 室内は信じられないぐらいに暑かった。%K%P
 The heat inside just about defied imagination.
@@ -2131,7 +2131,7 @@ CN PLACEHOLDER
 優「ちゃんとした研究が進むに連れて説得力はどんどん失われていって……。もう、まともな学問の分野では廃れきってる説なのよ」%K%P
 The more real research is conducted, the more the theory is shot full of holes... It's no longer a legitimate field of study.
 CN PLACEHOLDER
-Чем углублённее ты изучаешь тему, тем очевиднее становится, что эта теория дырявая, как швейцарский сыр... Она не имеет права на жизнь.
+Чем больше настоящих исследований, тем меньше ей веры... Среди нормальных учёных её давно никто всерьёз не принимает.
 
 少年「へぇ、そうなんだ……」%K%P
 Is that right...?
@@ -2818,7 +2818,7 @@ CN PLACEHOLDER
 しかし我々ヒトのように、もっと高等な脊椎動物になると、第３の眼は長い進化の過程で大脳に覆い隠されてしまい、直接光を感じることができなくなっている。%K%N
 Only we people and higher vertebrates had lost the third eye over a long process of evolution. It had been covered over by the cerebrum, and we lost our ability to sense light directly.
 CN PLACEHOLDER
-Только мы, люди, и высшие позвоночные утратили третий глаз в ходе эволюции. Он сросся с головным мозгом, а мы потеряли способность напрямую чувствовать свет.
+Однако у более высокоразвитых позвоночных, таких как мы, люди, третий глаз в ходе долгой эволюции скрылся под большим мозгом и больше не может воспринимать свет напрямую.
 
 ゆえに、光刺激のセンサーは左右ふたつの眼球で%N代用しているというところだろうか。%K%N
 Therefore, we had two light sensitive eyeballs, one on each side, instead.
@@ -2863,7 +2863,7 @@ CN PLACEHOLDER
 優「そう。そういうこと」%K%P
 That's exactly what I mean.
 CN PLACEHOLDER
-Да, в самую точку.
+Да, именно так.
 
 少年「ボルト、閉め終わったよ？」%K%P
 I finished with the bolt.
@@ -2928,7 +2928,7 @@ CN PLACEHOLDER
 優「たぶん、頭の根っこのとこに、しっかりと溶接されちゃってるんだと思う」%K%P
 Maybe it's completely rooted itself into my brain.
 CN PLACEHOLDER
-Видимо, они просто окончательно и бесповоротно укрепились в моём мозгу.
+Видимо, они просто окончательно и бесповоротно засели в моём мозгу.
 
 少年「でも、溶接したのは自分でしょ？」%K%P
 But you planted it there yourself, right?
@@ -3008,7 +3008,7 @@ CN PLACEHOLDER
 少年「かえるの子はかえるってやつ？」%K%P
 Like mother, like daughter?
 CN PLACEHOLDER
-Дочь пошла по стопам мамы?
+Дочка пошла по стопам мамы?
 
 優「そんな生やさしいもんじゃないと思う」%K%P
 It's not that simple.

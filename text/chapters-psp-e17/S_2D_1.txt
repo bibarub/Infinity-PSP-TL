@@ -1731,12 +1731,12 @@ CN PLACEHOLDER
 少年「うーん……」%K%P
 Probably...
 CN PLACEHOLDER
-Должно... да не обязано.
+Хм-м-м-м...
 
 暗闇を透かして、音のした方を窺う。%K%P
 We peered through the darkness in the direction of the sound.
 CN PLACEHOLDER
-Мы уставились в темноту, в направлении звука.
+Мы уставились в темноту в направлении звука.
 
 チラリと人影が見えた。%K%P
 We could see someone's silhouette.
@@ -1781,7 +1781,7 @@ CN PLACEHOLDER
 確実に、武はこっちに向かってきている。%K%P
 Takeshi steadily approached.
 CN PLACEHOLDER
-А Такэси всё приближается и приближается.
+Такэси точно идёт прямо к нам.
 
 優「そうだ！　あの中に隠れるわよ」%K%P
 I know! Let's hide in there!
@@ -2223,7 +2223,7 @@ CN PLACEHOLDER
 少年「うーん……」%K%P
 Probably...
 CN PLACEHOLDER
-Наверное...
+Хм-м-м-м...
 
 暗闇を透かして、音のした方を窺う。%K%P
 We peered through the darkness in the direction of the sound.
@@ -2303,7 +2303,7 @@ CN PLACEHOLDER
 確実に、武はこっちに向かってきている。%K%P
 Takeshi steadily approached.
 CN PLACEHOLDER
-Такэси наверняка приближается.
+Такэси точно идёт прямо к нам.
 
 このままだと見つかってしまう！？%K%P
 At that rate, we would be caught for sure!

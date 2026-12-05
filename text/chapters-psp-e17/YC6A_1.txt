@@ -2891,7 +2891,7 @@ CN PLACEHOLDER
 誰かの心の中……？%K%P
 Was I inside someone...?
 CN PLACEHOLDER
-Внутри кого-то?..
+В чьём-то сознании?..
 
 何も見えない。%K%P
 I couldn't see anything.
@@ -2951,7 +2951,7 @@ CN PLACEHOLDER
 徐々に視界が色づき始めた……。%K%P
 My vision returned gradually...
 CN PLACEHOLDER
-Моё зрение постепенно вернулось...
+Мир перед глазами постепенно стал обретать цвета...
 
 目の前にぼんやりと広がって行く光景……。%K%P
 The scene spread out gradually before me...
@@ -4511,12 +4511,12 @@ CN PLACEHOLDER
 ここはどこなんだろう？――『ぼく』は思った。%K%P
 Where was this?—“I” wondered.
 CN PLACEHOLDER
-Где «я»?
+«Я» вот думаю – где я?
 
 誰かの心の中……？%K%P
 Was I inside someone...?
 CN PLACEHOLDER
-Я внутри кого-то?..
+В чьём-то сознании?..
 
 何も見えない。%K%P
 I couldn't see anything.
@@ -4526,7 +4526,7 @@ CN PLACEHOLDER
 ただ、声だけが、どこからともなく聞こえて来るのだった。%K%P
 All I could hear was a voice coming from somewhere.
 CN PLACEHOLDER
-Лишь слышу голос, идущий из пустоты.
+Лишь слышу голос, идущий неизвестно откуда.
 
 あたたかい声が……。%K%P
 A warm voice...
@@ -4556,7 +4556,7 @@ CN PLACEHOLDER
 声はぷっつりと途絶えた。%K%P
 The voice cut out suddenly.
 CN PLACEHOLDER
-Её голос прервался с щелчком.
+И тут голос оборвался.
 
 光が薄れて行く。%K%P
 The light faded.
@@ -4566,7 +4566,7 @@ CN PLACEHOLDER
 徐々に視界が、色づき始めた。%K%P
 Color gradually returned to Takeshi's field of vision.
 CN PLACEHOLDER
-К Такэси постепенно вернулось зрение.
+Мир перед глазами Такэси постепенно стал обретать цвета.
 
 景色が戻ったと同時に、武が大きく口を開いた。%K%P
 And when color had finally returned, Takeshi opened his mouth.
@@ -4996,7 +4996,7 @@ CN PLACEHOLDER
 管制官「診療室に残っていた要救助者３名は、すでに回収した。現在、民間サルベージの潜水艇にて応急処置中だ」%K%P
 We were able to rescue the other three people in the examination room, and they're being cared for in the salvage vessel.
 CN PLACEHOLDER
-Мы смогли эвакуировать троих людей в смотровом зале. Их погрузили на борт судна.
+Троих пострадавших из смотрового зала мы уже забрали. Им оказывают первую помощь на борту спасательной подлодки.
 
 武「みんなは、無事なのか！？」%K%P
 Is everyone okay!?

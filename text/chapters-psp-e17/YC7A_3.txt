@@ -131,7 +131,7 @@ CN PLACEHOLDER
 少年「お父さん！　お父さん！　死んじゃやだよ！」%K%P
 Dad! DAD! Don't you die on me!
 CN PLACEHOLDER
-Папа! Папа! Не умирай!!!
+Папа! Папа! Не умирай!
 
 少年「死なないで！」%K%P
 Please don't die!
@@ -271,7 +271,7 @@ CN PLACEHOLDER
 水面から勢いよく飛び跳ねた。%K%P
 His momentum carried him flying out of the water.
 CN PLACEHOLDER
-За счёт собственного импульса он буквально выстрелил из воды.
+От собственного импульса он буквально выстрелил из воды.
 
 プールに顔を出した武は、その場で激しく咳き込み、肺にたまった海水をゴボゴボゴボゴボと吐き出した。%K%P
 Putting his face above the pool, he started coughing hard, trying to expel all of the seawater in his lungs.
@@ -286,7 +286,7 @@ CN PLACEHOLDER
 深く深く息を吸い込む。%K%P
 Sucking in deep breaths of air.
 CN PLACEHOLDER
-Он делает глубокие вдохи.
+Он сделал глубокий-преглубокий вдох.
 
 息を吸い込んでいる途中でむせ返り、また大量の水を吐く。%K%P
 He coughed hard as he was breathing in and vomited a large amount of water.
@@ -296,7 +296,7 @@ CN PLACEHOLDER
 そんなことを何度も繰り返した。%K%P
 He repeated that many times.
 CN PLACEHOLDER
-Он повторил это несколько раз...
+Он проделал так несколько раз.
 
 ようやく、その痛々しい発作が落ち着きを見せた頃には、武は死人のように憔悴し切っていた。%K%P
 When the painful fits had finally died down, Takeshi lay exhausted, like he was dead.

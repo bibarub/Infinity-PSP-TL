@@ -1044,7 +1044,7 @@ CN PLACEHOLDER
 優秋「言わなくてもわかってるでしょ？」%K%P
 You already know that, don't you?
 CN PLACEHOLDER
-Ты знаешь, о чём...
+Ты уже знаешь, разве нет?
 
 優秋「お母さんは２０２５年にＬｅＭＵで働き始めた。第３視点を研究する為に……」%K%P
 In 2025, you started working at LeMU. To conduct research into the third eye...
@@ -2106,7 +2106,7 @@ CN PLACEHOLDER
 『なぜなら俺は、彼女のことが、好きだったから――』%K%P
 “Because I loved her—”
 CN PLACEHOLDER
-«Потому что она была мне безумно дорога.»
+«Потому что она мне безумно дорога.»
 
 ２０１７年……俺はまだ１５歳だった。%K%P
 It was 2017... I was still fifteen.
@@ -2331,7 +2331,7 @@ CN PLACEHOLDER
 『なぜなら俺は、彼女のことが、好きだったから――』%K%P
 “Because I loved her—”
 CN PLACEHOLDER
-«Потому что я люблю её...»
+«Потому что она мне безумно дорога.»
 
 それが、俺がみんなをだまし続けてきた唯一の理由だ。%K%P
 That was the only reason I had been able to fool everyone.
@@ -3065,7 +3065,7 @@ CN PLACEHOLDER
 ピピ「わんっ！　わんわんっ！　わんわんっ！」%K%P
 *Bow*! *Bow-wow*! *Wooof*!
 CN PLACEHOLDER
-Гав! Гав-гав! Гав, гав!
+Гав! Гав-гав! Гав-гав!
 
 ココ「きゃはっ♪　空さん、どうもありがとう！」%K%P
 Haha! Sora-san, thank you!

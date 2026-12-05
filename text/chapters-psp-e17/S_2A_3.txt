@@ -1056,12 +1056,12 @@ CN PLACEHOLDER
 沙羅「みんなで手分けして、空を捜すしかないんじゃないの？」%K%P
 All we can do is split up and look for Sora.
 CN PLACEHOLDER
-Стоит разделиться и поискать Сору.
+Давайте разделимся и поищем Сору.
 
 沙羅「空がいなかったら、なんで停電したのかだって、わかんないんだし……」%K%P
 Without Sora, we won't know why there's been a blackout...
 CN PLACEHOLDER
-Без Соры мы не узнаем, почему вырубилось электричество...
+Без Соры мы не узнаем, почему пропало электричество...
 
 少年「そうだね、ＬｅＭＵに一番詳しいのは、空なんだから」%K%P
 Yeah. Sora knows more about LeMU than anyone.
@@ -1591,7 +1591,7 @@ CN PLACEHOLDER
 少年「空、ここにいたはずなのに、どこに行っちゃったんだろう？」%K%P
 Sora should've been here. I wonder where she went.
 CN PLACEHOLDER
-Сора должна была быть здесь. Я волнуюсь, куда она могла деться.
+Сора должна была быть здесь. Я волнуюсь, куда она могла деться?
 
 いつの間にか、優は懐中電灯を手にしていた。%K%P
 You had picked up a flashlight at some point.

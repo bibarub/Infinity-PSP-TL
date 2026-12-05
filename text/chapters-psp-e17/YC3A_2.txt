@@ -2441,7 +2441,7 @@ CN PLACEHOLDER
 ぼくは３ｍばかり飛び退いて、２２度の角度でのけぞった。%K%P
 I jumped about three meters away, bending backward as I leaped.
 CN PLACEHOLDER
-От неожиданности я подпрыгнул до потолка.
+Я отпрыгнул метра на три и отклонился назад ровно на двадцать два градуса.
 
 少年「い、い、い、いつの間に！？」%K%P
 Wh-Wh-When'd you get here!?
@@ -2811,7 +2811,7 @@ CN PLACEHOLDER
 ぼくは３ｍばかり飛び退いて、２２度の角度でのけぞった。%K%P
 I jumped about three meters away, bending backward as I leaped.
 CN PLACEHOLDER
-Я отпрыгнул от неё.
+Я отпрыгнул метра на три и отклонился назад ровно на двадцать два градуса.
 
 沙羅「きゃはっ♪」%K%P
 Haha.
@@ -4326,7 +4326,7 @@ CN PLACEHOLDER
 ケチャップまみれの顔で、沙羅はそう言った。%K%P
 Sara said that with her face still covered in ketchup.
 CN PLACEHOLDER
-Её лицо по-прежнему уделано в кетчупе.
+Ответила Сара. Лицо у неё всё ещё было всё в кетчупе.
 
 少年「うん」%K%P
 Sure.
@@ -5196,7 +5196,7 @@ CN PLACEHOLDER
 呟いて、沙羅はおもむろに、ポケットから何かを取り出した。%K%P
 Muttering, Sara gently removed something from her pocket.
 CN PLACEHOLDER
-C этими словами, Сара осторожно вынула что-то из кармана.
+С этими словами Сара осторожно вынула что-то из кармана.
 
 ――ジッ。%K%P
 —Shick.
@@ -5336,12 +5336,12 @@ CN PLACEHOLDER
 長い長い沈黙があった。%K%P
 There was a long silence.
 CN PLACEHOLDER
-Наступил долгий момент тишины.
+Наступила долгая тишина.
 
 沙羅は何かを考え込んでいるようでもあり、何も考えていないようでもあり……。%K%P
 Sara looked deep in thought, or maybe as though she wasn't thinking anything...
 CN PLACEHOLDER
-Сара думала о чём-то с пространным взглядом, хотя, наверное, она вообще ни о чём не думала...
+Сара смотрит так, словно в глубочайшем раздумье, или, наверное, вообще ни о чём не думает...
 
 規則的に繰り返される呼吸の音だけが、ひっそりと響いていた。%K%P
 The only sound was her steady measured breaths.
@@ -5351,7 +5351,7 @@ CN PLACEHOLDER
 やがて……%K%P
 Eventually...
 CN PLACEHOLDER
-И наконец, она произнесла...
+И тут...
 
 沙羅「まさか、そんなわけないよね」%K%P
 Yeah, it couldn't be, right?

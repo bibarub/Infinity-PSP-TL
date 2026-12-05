@@ -1981,12 +1981,12 @@ CN PLACEHOLDER
 武「じゃあ、どうするよ？」%K%P
 Then what?
 CN PLACEHOLDER
-А что тогда?
+И что будем делать?
 
 少年「どうしよう……？」%K%P
 I don't know...
 CN PLACEHOLDER
-Я не знаю...
+Что же делать?..
 
 武「ここはひとまず、館内の見回り、かな？」%K%P
 For now, we could take a look around.
@@ -2291,12 +2291,12 @@ CN PLACEHOLDER
 武「じゃあ、どうするよ？」%K%P
 Then what?
 CN PLACEHOLDER
-Тогда что?
+И что будем делать?
 
 少年「どうしよう……？」%K%P
 I don't know...
 CN PLACEHOLDER
-Не знаю...
+Что же делать?..
 
 武「ここはひとまず、館内の見回り、かな？」%K%P
 For now, we could take a look around.

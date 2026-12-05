@@ -681,7 +681,7 @@ CN PLACEHOLDER
 管制官「診療室に残っていた要救助者３名は、すでに回収した。現在、民間サルベージの潜水艇にて応急処置中だ」%K%P
 We were able to rescue the other three people in the examination room, and they're being cared for in the salvage vessel.
 CN PLACEHOLDER
-Мы смогли звакуировать троих людей в смотровом зале. Их погрузили на борт судна.
+Троих пострадавших из смотрового зала мы уже забрали. Им оказывают первую помощь на борту спасательной подлодки.
 
 武「みんなは、無事なのか！？」%K%P
 Is everyone okay!?

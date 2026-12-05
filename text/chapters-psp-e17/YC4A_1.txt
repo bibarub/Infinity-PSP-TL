@@ -316,7 +316,7 @@ CN PLACEHOLDER
 規則的に繰り返される呼吸の音だけが、ひっそりと響いていた。%K%P
 The only sound was her steady measured breaths.
 CN PLACEHOLDER
-Всё, что я слышу – чистый, ровный и ритмичный звук её дыхания.
+Единственное, что было слышно – её ровное дыхание.
 
 やがて……%K%P
 Eventually...
@@ -1041,7 +1041,7 @@ CN PLACEHOLDER
 その執拗なまでの攻撃に負けて、俺はしぶしぶココに付き合ってやることにしたのだった。%K%P
 Giving in to her dogged persistence, I reluctantly decided to keep her company.
 CN PLACEHOLDER
-Сдавшись под её невообразимым упорством, я неохотно решил составить Коко компанию.
+Не устояв перед столь неотступным натиском, я нехотя согласился составить Коко компанию.
 
 ココ「うぅぅぅ……」%K%P
 Grr...
@@ -2492,7 +2492,7 @@ CN PLACEHOLDER
 少年「うん？」%K%P
 Huh?
 CN PLACEHOLDER
-Э-э?
+А-а?
 
 沙羅「お兄ちゃん……」%K%P
 Onii-chan...
@@ -2802,7 +2802,7 @@ CN PLACEHOLDER
 少年「うん？」%K%P
 Yeah?
 CN PLACEHOLDER
-Да, Сара?
+А-а?
 
 沙羅「お兄ちゃん……」%K%P
 Onii-chan...

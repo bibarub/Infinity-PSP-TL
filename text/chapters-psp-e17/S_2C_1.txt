@@ -1286,7 +1286,7 @@ CN PLACEHOLDER
 少年「えーと、えーと……」%K%P
 Uh, uh...
 CN PLACEHOLDER
-Э-э, э-э...
+Э-э... Э-э...
 
 ちっとも会話についていけない。%K%P
 I was getting more and more lost.
@@ -2456,7 +2456,7 @@ CN PLACEHOLDER
 空の顔には、微笑みが湛えられている。%K%P
 Sora's face was one big smile.
 CN PLACEHOLDER
-Сора улыбалась от уха до уха.
+На лице Соры улыбка.
 
 けれど、どこか淋しさを含んだ笑顔だった。%K%P
 But somewhere in her smile seemed a hint of sadness.
@@ -2696,7 +2696,7 @@ CN PLACEHOLDER
 波紋が生まれ、水面が揺らいだ。%K%P
 The water rippled, and the surface shook.
 CN PLACEHOLDER
-По воде побежали круги, и её поверхность зарябила.
+По воде побежали круги, а её поверхность зарябила.
 
 映り込みの光が乱れ……やがて元の姿に戻って行く。%K%P
 The light in the water fragmented into disarray... finally returning to its original shapes.
@@ -2886,7 +2886,7 @@ CN PLACEHOLDER
 空の顔には、微笑みが湛えられている。%K%P
 Sora's face was one big smile.
 CN PLACEHOLDER
-Сора улыбнулась от уха до уха.
+На лице Соры улыбка.
 
 けれど、どこか淋しさを含んだ笑顔だった。%K%P
 But somewhere in her smile seemed a hint of sadness.

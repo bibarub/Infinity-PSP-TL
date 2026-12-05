@@ -1,7 +1,7 @@
 ﻿気がつくと、ぼくはベッドの上にいた。%K%P
 The next thing I knew, I was on a bed.
 CN PLACEHOLDER
-Внезапно я осознал, что лежу на кровати.
+Следующее, что я понял – я на кровати.
 
 まぶしいくらいに白い天井……。%K%P
 The ceiling was so white that it was slightly blinding...
@@ -21,7 +21,7 @@ CN PLACEHOLDER
 ？？「気がついた？」%K%P
 Are you awake now?
 CN PLACEHOLDER
-Ты очнулся?
+Ты уже очнулся?
 
 横たわっていたぼくの上に、ひとつの影が覆い被さる。%K%P
 A shadow passed above me on the bed.
@@ -2605,7 +2605,7 @@ CN PLACEHOLDER
 気がつくと、ぼくはベッドの上にいた。%K%P
 The next thing I knew, I was on a bed.
 CN PLACEHOLDER
-Внезапно я осознал, что лежу на кровати.
+Следующее, что я понял – я на кровати.
 
 まぶしいくらいに白い天井……。%K%P
 The ceiling was so white that it was slightly blinding...
