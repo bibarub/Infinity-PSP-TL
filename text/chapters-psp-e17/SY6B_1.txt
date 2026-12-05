@@ -286,12 +286,12 @@ CN PLACEHOLDER
 優「最後に、第３の眼……」%K%P
 And the third eye...
 CN PLACEHOLDER
-В прошлый раз...
+И напоследок – третий глаз...
 
 優「それは……ここに……」%K%P
 That's... right... here...
 CN PLACEHOLDER
-Я сказала тебе... что третий глаз здесь...
+Он... прямо... здесь...
 
 少年「あ、そういえばさ！　レムリアのことなんだけどっ」%K%P
 Oh, that reminds me! I wanted to ask you about Lemuria.
@@ -316,17 +316,17 @@ CN PLACEHOLDER
 優「タイムスリップしたんでしょ？」%K%P
 You traveled through time, right?
 CN PLACEHOLDER
-Ты же путешествовал во времени, так?
+Ты ведь переместился во времени?
 
 優「同じ出来事を経験したことがあるんでしょ？」%K%P
 You experienced all this before, right?
 CN PLACEHOLDER
-Ты сказал, что уже переживал всё это раньше, верно?
+Ты уже переживал всё это, так?
 
 優「だったら、これから私が何をするのか、知ってるはずじゃない」%K%P
 In that case, you should know what I'm about to do.
 CN PLACEHOLDER
-В таком случае ты должен был знать, что я собиралась сделать.
+Если так, тогда ты должен знать, что я сделаю.
 
 少年「あ、そういえばさ！　優のお父さんのことなんだけどっ」%K%P
 Oh, that reminds me! I wanted to talk to you about your father.
@@ -356,7 +356,7 @@ CN PLACEHOLDER
 優「悪いんだけど、そういった話は、今日はやめよう？」%K%P
 I'm sorry, but could we just forget about that today?
 CN PLACEHOLDER
-Прости, но... может, мы забудем на сегодня обо всём этом?
+Прости, но давай забудем на сегодня обо всём этом?
 
 優「だから今日は、そういうつもりで、ここへ誘ったんじゃないの」%K%P
 That wasn't the reason that I invited you here today.

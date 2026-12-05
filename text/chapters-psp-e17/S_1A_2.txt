@@ -2481,7 +2481,7 @@ CN PLACEHOLDER
 狭い通路の突き当たり――小さな扉の前だった。%K%P
 Was in front of a small door at the end of a narrow corridor.
 CN PLACEHOLDER
-Небольшая дверь в конце узкого коридора.
+Конец узкого коридора – перед маленькой дверью.
 
 中央に『ＨＩＭＭＥＬ』というアルファベットの刻印がある。%K%P
 In the middle, the word “HIMMEL” was engraved.
