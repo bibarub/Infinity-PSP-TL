@@ -956,7 +956,7 @@ CN PLACEHOLDER
 武「まぁ、俺さえいれば退屈しないし、ひと安心だな」%K%P
 If I was there, I could have cheered you up.
 CN PLACEHOLDER
-Ну, рядом со мной скучать не придётся, так что можно вздохнуть спокойно.
+Ну, рядом со мной скучать не придётся, так что можно спокойно выдохнуть.
 
 つぐみ「何が安心なのよ」%K%P
 What do you mean, cheered me up?
