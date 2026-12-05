@@ -3846,7 +3846,7 @@ A > I'll tell you later.%N(я те потом объясню, почему)
 Ｂ＞Ｙöｉｃｈｉさんが亡くなられたのって１９年前でしょ？%K%N
 B > But Yöichi-san died 19 years ago, right?
 CN PLACEHOLDER
-B > But Yöichi-san died 19 years ago, right?%N(но Йоити умер 19 лет назад, так ведь?)
+B > But Yöichi-san died 19 years ago, right?%N(но Йоити умер 19 лет назад, так ведь?)%K%P
 
 Ａ＞だからマズイって！　ほんとに！%K%N
 A > That's why we can't talk about it! I'm serious!
