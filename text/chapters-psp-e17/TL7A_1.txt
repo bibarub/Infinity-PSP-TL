@@ -21,22 +21,22 @@ CN PLACEHOLDER
 柔らかい、白い光の中に俺はいた。%K%P
 A soft white light surrounded me.
 CN PLACEHOLDER
-Меня окружает мягкий, белый свет.
+Меня окружает мягкий белый свет.
 
 比べるべきものは、一切見つからない。%K%P
 There was nothing else for me to look at.
 CN PLACEHOLDER
-Здесь больше не на что смотреть.
+Не с чем даже сравнить.
 
 足元には何もない。%K%P
 There was nothing below me.
 CN PLACEHOLDER
-Подо мной ничего нет.
+Под ногами пустота.
 
 俺を支えるものは、何も存在していなかった。%K%P
 Nothing held me up.
 CN PLACEHOLDER
-Ничто меня не держит.
+Не на что опереться.
 
 だが、不安は感じない。%K%P
 But for some reason, I was at peace.
@@ -136,12 +136,12 @@ CN PLACEHOLDER
 ……………………。%K%P
 .........
 CN PLACEHOLDER
-..............................
+...............
 
 …………。%K%P
 ......
 CN PLACEHOLDER
-...............
+.........
 
 空「おはようございます」%K%P
 Good morning.
@@ -591,7 +591,7 @@ CN PLACEHOLDER
 武「ポチッとな」%K%P
 Click.
 CN PLACEHOLDER
-Проще простого.
+Пуск.
 
 エンターキーを叩くと、データコピーは始まった。%K%P
 I hit the “enter” key, and the data began copying.
@@ -601,7 +601,7 @@ CN PLACEHOLDER
 武「茜ヶ崎君、ボタンを叩くときの掛け声は『ポチッとな』だ。覚えておくように」%K%P
 Akanegasaki-kun, remember to shout 'Click' when you hit a button.
 CN PLACEHOLDER
-Сора, когда жмёшь на кнопку, не забудь сказать „Проще простого“.
+Сора, когда жмёшь на кнопку, не забудь сказать „пуск“.
 
 空「はい、先生」%K%P
 Yes, Professor.
@@ -1161,12 +1161,12 @@ CN PLACEHOLDER
 俺達は、指切りをする。%K%P
 We crossed our hearts.
 CN PLACEHOLDER
-Мы дали клятву на мизинчиках.
+Мы дали клятву на мизинцах.
 
 約束。%K%P
 Promise.
 CN PLACEHOLDER
-Обещанием.
+Обещание.
 
 果たしてその約束を、いつ果たせるのだろうか？%K%P
 When would that promise be fulfilled?

@@ -26,12 +26,12 @@ CN PLACEHOLDER
 沙羅「ねえ先輩、覚えてます？　うちの学校に、小西って先生いるじゃないですか」%K%P
 Hey, Senpai. Do you remember Konishi, that teacher at our school?
 CN PLACEHOLDER
-Слушай, сэмпай. Ты помнишь Кониши-сэнсея, учителя из нашей школы?
+Слушай, Сэмпай. Ты помнишь Кониси-сэнсея, учителя из нашей школы?
 
 優「小西？　ああ、コニーのことね？　恰幅のいい、無類の動物好きの音楽教師」%K%P
 Konishi? Oh, you mean Konnie? The music teacher who was built like a tank and a completely crazy animal lover.
 CN PLACEHOLDER
-Кониши? А, ты про Коня? Учитель музыки, здоровенный как танк, да и страсть как любит животных.
+Кониси? А, ты про Коня? Учитель музыки, здоровенный как танк, да и страсть как любит животных.
 
 沙羅「そうそう。そのコニー」%K%P
 Yeah. That Konnie.
@@ -256,7 +256,7 @@ CN PLACEHOLDER
 沙羅「私と先輩は、新入生のクラブ勧誘をきっかけに、知り合ったの」%K%P
 Senpai was leader of the school club I joined as a freshman.
 CN PLACEHOLDER
-Няку была лидером школьного клуба, к которому я присоединилась на первом году.
+Мы с Сэмпаем познакомились, когда она набирала в клуб первокурсниц.
 
 サンドを平らげた沙羅は、コーラの缶を両手に持ち替えると、そっと遠い目で天井を見上げた。%K%P
 After eating the sandwiches, Sara held the cola can with both hands and gazed at the ceiling with a distant look in her eyes.
@@ -1081,7 +1081,7 @@ CN PLACEHOLDER
 部長「デキル人は、みーんな卒業しちゃってね」%K%P
 Everybody that could already graduated.
 CN PLACEHOLDER
-Но мы и так скоро выпустимся.
+Все толковые-то у нас уже выпустились.
 
 松永「…………」%K%P
 .........
@@ -1351,7 +1351,7 @@ CN PLACEHOLDER
 沙羅「だって、あの時の先輩、とんでもなくしつこかったから」%K%P
 Well, Senpai was so persistent that it was annoying!
 CN PLACEHOLDER
-Ну, сэмпай была такой настойчивой, что просто меня достала!
+Ну, Сэмпай была такой настойчивой, что просто меня достала!
 
 武「だ、だからってよぉ……」%K%P
 Y-Yeah, but you didn't have to...
@@ -1471,7 +1471,7 @@ CN PLACEHOLDER
 首をかしげるぼくの頭を、ポンポンと軽く叩く優。%K%P
 You shrugged and patted me on the head.
 CN PLACEHOLDER
-Ю вздрогнула и похлопала меня по голове.
+Я озадаченно склонил голову, и Ю легонько похлопала меня по макушке.
 
 沙羅「先輩、私は？」%K%P
 What about me?

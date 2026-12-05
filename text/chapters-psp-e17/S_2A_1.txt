@@ -286,7 +286,7 @@ CN PLACEHOLDER
 沙羅「お、落ち着いて先輩。ただの寝言なんだから」%K%P
 Take it easy, Senpai. He's just talking in his sleep.
 CN PLACEHOLDER
-П-побереги нервы, сэмпай! Он просто разговаривает во сне!
+П-побереги нервы, Сэмпай! Он просто разговаривает во сне!
 
 少年「そ、そうだよ。本人も悪気はないんだから……たぶん」%K%P
 She's right. He doesn't mean anything by it... Probably not, anyway.
@@ -786,7 +786,7 @@ CN PLACEHOLDER
 つぐみ「減圧症でしょ？　知ってるわよ」%K%P
 The bends? I know.
 CN PLACEHOLDER
-Судороги? Я знаю.
+Кессонная болезнь? Я знаю.
 
 つぐみ「私のことは心配しないで、大丈夫だから」%K%P
 Don't worry about me. I'm fine.

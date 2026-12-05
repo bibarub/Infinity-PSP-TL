@@ -1428,7 +1428,7 @@ CN PLACEHOLDER
 つぐみ「注射器はこっちで見つかったわ、優」%K%P
 I found some syringes over here, You.
 CN PLACEHOLDER
-Я нашла вон там несколько шприцев, Ю!
+Я нашла вон там несколько шприцов, Ю!
 
 優「わ、わかった！」%K%P
 O-Okay!

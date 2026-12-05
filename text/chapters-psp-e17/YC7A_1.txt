@@ -772,7 +772,7 @@ CN PLACEHOLDER
 モニターも消えた。全電源が落ちた。%K%P
 The monitor went dark. All of the power went out.
 CN PLACEHOLDER
-Монитор потух, и ток пропал.
+Монитор потух. Ток пропал.
 
 電子計器はすべて、当然のごとく沈黙した。%K%P
 The electrical equipment went silent.
@@ -2143,7 +2143,7 @@ CN PLACEHOLDER
 キュレイウイルスに感染した彼女の姿は、１７年の歳月など微塵も感じさせず、若々しかった。%K%P
 She had been infected with the Curé virus, and although she seemed young, she didn't look quite seventeen.
 CN PLACEHOLDER
-Она была инфицирована вирусом Curé, и несмотря на внешнюю молодость, выглядит не совсем на 17.
+Она была инфицирована вирусом Curé. Ничего в её внешности не выдавало, что прошло целых 17 лет.
 
 ただ、５年間の細胞分裂を繰り返したからだろう、ある程度は年を取っているように見えた。%K%P
 It was probably since her cells had divided for five years, which had caused her to age slightly.
@@ -2203,7 +2203,7 @@ CN PLACEHOLDER
 ぼくは思わず笑ってしまった。%K%P
 I laughed without thinking.
 CN PLACEHOLDER
-Без раздумий, я рассмеялся.
+Я невольно рассмеялся.
 
 なんなんだ、この余裕しゃくしゃくな態度は……。%K%P
 What the hell kind of thing was that to say...?
@@ -2233,7 +2233,7 @@ CN PLACEHOLDER
 優春「言わなくてもわかってるでしょ？」%K%P
 You already know that, don't you?
 CN PLACEHOLDER
-Ты уже знаешь, разве не так?
+Ты уже знаешь, разве нет?
 
 優春「ブリックヴィンケル――」%K%P
 Blick Winkel...
@@ -2278,7 +2278,7 @@ CN PLACEHOLDER
 優春「第３視点――ブリックヴィンケル――」%K%P
 The third eye—Blick Winkel...
 CN PLACEHOLDER
-Третий глаз – „Блик Винкель“...
+Третья перспектива – „Блик Винкель“...
 
 優春「ホクトの向こう側にいる『あなた』――」%K%P
 The 'you' on the other side of Hokuto...
@@ -2308,7 +2308,7 @@ CN PLACEHOLDER
 優春「あなたがホクトの視点と重なったとき、ホクトは記憶を失いあなたになった」%K%P
 When you overlapped with Hokuto, he lost his memory and became you.
 CN PLACEHOLDER
-Когда ты пересёкся с Хокуто, он потерял память и стал тобой.
+Когда ты наложился на перспективу Хокуто, он потерял память и стал тобой.
 
 優春「だから、ホクトが記憶喪失になったのは当然のことなの」%K%P
 So, it makes sense that he had amnesia.
@@ -2483,7 +2483,7 @@ CN PLACEHOLDER
 %LC第３視点……。%K%N
 I am the third eye...
 CN PLACEHOLDER
-Я – третий глаз...
+Я – третья перспектива...
 
 %LCボクは……。%K%N
 I am...

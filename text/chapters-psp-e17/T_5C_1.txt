@@ -386,7 +386,7 @@ CN PLACEHOLDER
 今のつぐみは、『死』なんて間違っても口にしそうにない。%K%P
 The Tsugumi right then seemed like she would never talk about “dying”, even by accident.
 CN PLACEHOLDER
-Кажется, словно Цугуми больше никогда не заговорит о смерти, даже ненароком.
+Кажется, словно Цугуми больше никогда не заговорит о «смерти», даже ненароком.
 
 あれから、吹っ切れたのだろうか？%K%P
 I wondered if she had resolved her feelings.
@@ -1461,7 +1461,7 @@ CN PLACEHOLDER
 少年「武が、そんなこと言ったってさぁっ……」%K%P
 Takeshi, you can say that, but...
 CN PLACEHOLDER
-Такэси, может, ты и прав, но...
+Такэси, может, и так, но...
 
 少年「ぼくは、武みたいに考えられないよ」%K%P
 I can't think like you.
@@ -2126,12 +2126,12 @@ CN PLACEHOLDER
 ざあああああああああ…………っ。%K%P
 Fwwwaaaaaaaashhhh...
 CN PLACEHOLDER
-Пф-фш-ш-ш-ш...
+Пф-ф-ф-ф-фш-ш-ш-ш-ш...
 
 天井から大量の水滴が降り注いだ。%K%P
 Massive amounts of water rained down from the ceiling.
 CN PLACEHOLDER
-С потолка хлынул натуральный, безжалостный ливень.
+С потолка хлынул настоящий ливень.
 
 その飛沫は、俺を容赦なく濡らした。%K%P
 The drops poured down upon us mercilessly.
@@ -3096,7 +3096,7 @@ CN PLACEHOLDER
 クヴァレの入り口で、つぐみは立ち止まった。%K%P
 Tsugumi stopped at the entrance to Qualle.
 CN PLACEHOLDER
-Цугуми остановилась у входа в Qualle.
+Цугуми остановилась у входа в Квалле.
 
 つぐみ「ええ、わかったわ……」%K%P
 Okay, I will...
@@ -3181,7 +3181,7 @@ CN PLACEHOLDER
 つぐみはクラゲゴンドラに飛び乗る。%K%P
 Tsugumi jumped onto the Jellyfish Gondola.
 CN PLACEHOLDER
-Цугуми запрыгнула в гондолу Медузу.
+Цугуми запрыгнула в гондолу-медузу.
 
 俺もすぐ後に続いて、扉を閉めた。%K%P
 I got on soon after her and closed the door.

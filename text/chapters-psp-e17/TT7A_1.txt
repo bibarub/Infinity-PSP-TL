@@ -21,22 +21,22 @@ CN PLACEHOLDER
 柔らかい、白い光の中に俺はいた。%K%P
 A soft white light surrounded me.
 CN PLACEHOLDER
-Меня окружает мягкий, белый свет.
+Меня окружает мягкий белый свет.
 
 比べるべきものは、一切見つからない。%K%P
 There was nothing else for me to look at.
 CN PLACEHOLDER
-Здесь больше не на что смотреть.
+Не с чем даже сравнить.
 
 足元には何もない。%K%P
 There was nothing below me.
 CN PLACEHOLDER
-Подо мной ничего нет.
+Под ногами пустота.
 
 俺を支えるものは、何も存在していなかった。%K%P
 Nothing there to support me.
 CN PLACEHOLDER
-Ничто меня не держит.
+Не на что опереться.
 
 だが、不安は感じない。%K%P
 But for some reason, I was at peace.
@@ -1661,7 +1661,7 @@ CN PLACEHOLDER
 くらくらと、目眩のするような……。%K%P
 It made me slightly dizzy...
 CN PLACEHOLDER
-Который кружит мне голову...
+Он кружит мне голову...
 
 とても、甘い……。%K%P
 It was sweet...

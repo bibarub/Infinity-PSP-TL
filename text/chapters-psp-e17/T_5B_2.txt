@@ -221,7 +221,7 @@ CN PLACEHOLDER
 （……誰だ？）%K%P
 (...Who was that?)
 CN PLACEHOLDER
-(...Чёрт, кто это был?)
+(...И кто это был?)
 
 すぐに振り返って、背後へ去る足音の主を確かめる。%K%P
 I whipped around quickly, trying to see who the person was.
@@ -256,7 +256,7 @@ CN PLACEHOLDER
 だがそうしている間にも、彼女の背中はどんどん遠くなっていく。%K%P
 In the meantime, all I could see was Tsugumi's back fading farther away.
 CN PLACEHOLDER
-Секундой позже, всё, что я увидел – спина Цугуми, удаляющаяся всё дальше и дальше.
+Секундой позже всё, что я увидел – спина Цугуми, удаляющаяся всё дальше и дальше.
 
 武「ま、待てよ！　どこ行くんだ？」%K%P
 Hey, wait up! Where are you going?
@@ -306,7 +306,7 @@ CN PLACEHOLDER
 聞こえているわけはないだろうが、俺は抗議した。%K%P
 I grumbled after her although she was well out of earshot.
 CN PLACEHOLDER
-Прохрипел я ей в след. Правда, на таком расстоянии она меня вряд ли услышит.
+Прохрипел я ей вслед. Правда, на таком расстоянии она меня вряд ли услышит.
 
 まったく追いつける気がしなかった。%K%P
 It didn't feel like I could catch up with her at all.
@@ -386,7 +386,7 @@ CN PLACEHOLDER
 通路からすぐに、クラゲ乗り場の前に出た。%K%P
 I came out near the entrance to the Jellyfish Gondola.
 CN PLACEHOLDER
-Я вышел рядом со входом в гондолу «Медуза».
+Я вышел рядом со входом в гондолу-медузу.
 
 （こっちに来たと思ったんだが……）%K%P
 (I thought she came this way...)
@@ -851,7 +851,7 @@ CN PLACEHOLDER
 優「うん。どこにデータがあるかまでは、もうわかったのよ……」%K%P
 Yep, I'm certain the data is there...
 CN PLACEHOLDER
-Да, в этом я уверена...
+Точняк. По крайней мере, я знаю, где искать...
 
 武「…………」%K%P
 .........
@@ -961,7 +961,7 @@ CN PLACEHOLDER
 優「こんな何でもないような、無機質なコンピューターのプログラムにも、結構出るんだぁ……」%K%P
 Decoding something as inorganic as a computer program is possible because...
 CN PLACEHOLDER
-Расшифровать нечто неорганическое вроде компьютерной программы возможно. Потому что...
+Расшифровать нечто неорганическое, вроде компьютерной программы, возможно. Потому что...
 
 優「人間の、癖ってさぁ……」%K%P
 Even programmers have habits...

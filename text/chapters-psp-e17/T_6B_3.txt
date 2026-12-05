@@ -706,7 +706,7 @@ CN PLACEHOLDER
 優「ＴＢウイルスの治療法……決定的なものはまだ発見されていないみたい」%K%P
 It looks as if they still haven't found any definite way... to treat the Tief Blau virus.
 CN PLACEHOLDER
-Похоже, что они так и не нашли действенного лечения... вируса Tief Blau.
+Похоже, что они так и не нашли рабочего лечения... вируса Tief Blau.
 
 優「対処療法として、例のオレンジ・アンプルの注射で症状を一時的に緩和することはできるけど……」%K%P
 Although the symptoms can be temporarily treated by injecting that orange serum...

@@ -1061,7 +1061,7 @@ CN PLACEHOLDER
 沙羅「わぁ、どうもありがとうございますぅ〜、先輩〜♪」%K%P
 Oh, thank you so much
 CN PLACEHOLDER
-Ой... спасибочки тебе, сэмпай.
+Ой... спасибочки тебе, Сэмпай.
 
 沙羅のコーヒーには、ミルクとシュガーポットが添えられている。%K%P
 Sara's coffee came with milk and the sugar bowl.
@@ -2526,7 +2526,7 @@ CN PLACEHOLDER
 空「あっ、あああっ……はぁはぁ……ううぅぅぅっ……！！！」%K%P
 Aaaah... Arrrghhh... Oooooowww!
 CN PLACEHOLDER
-Ах.... А-г-г-гх... О-о-о-ох!
+Ах... А-г-г-гх... О-о-о-ох!
 
 苦しみ、悶える空。%K%P
 Sora struggled in pain.
@@ -2836,7 +2836,7 @@ CN PLACEHOLDER
 沙羅「いざ！　科学忍法……」%K%P
 Okay! Ninja Technology Technique...
 CN PLACEHOLDER
-Есть! Ка-га-ку-ни-пооо!
+Есть! Научное ниндзюцу...
 
 沙羅「――どんでん返し！！」%K%P
 Time to turn the tables!
@@ -3091,7 +3091,7 @@ CN PLACEHOLDER
 沙羅「らしくないですよぉ……せんぷぁーい」%K%P
 That doesn't seem like you... Senpai.
 CN PLACEHOLDER
-Это на тебя непохоже, сэмпай.
+Это на тебя непохоже, Сэмпай.
 
 沙羅「目的の為なら手段を選ばない、いつものなっきゅ先輩でいてくださいってば」%K%P
 You can't choose what you have to do to get what you want, so please just keep being yourself!
@@ -3801,7 +3801,7 @@ A > TB?
 Ｂ＞ティーフブラウ%K%N
 B > Tief Blau
 CN PLACEHOLDER
-B > tief blau
+B > %TS131tief blau%TE
 
 Ａ＞またあれか……%K%N
 A > That again...
@@ -3961,12 +3961,12 @@ CN PLACEHOLDER
 ――Ａ＞え？　まさか、知らないとか？%K%P
 —A > What? Oh, you mean you didn't know?
 CN PLACEHOLDER
--A > What? Oh, you mean you didn't know?%N(в смысле? погоди, так ты не знала?)
+– A > What? Oh, you mean you didn't know?%N(в смысле? погоди, так ты не знала?)
 
 ――Ｂ＞そうだったの！？%K%P
 —B > Is that so?
 CN PLACEHOLDER
--B > Is that so?%N(вот как?)
+– B > Is that so?%N(вот как?)
 
 少年「会話のつながり方が、なんか不自然だね」%K%P
 The flow of the conversation seems unnatural.
@@ -4011,7 +4011,7 @@ CN PLACEHOLDER
 ウムラウトが含まれているから
 It was because it had an umlaut
 CN PLACEHOLDER
-Потому что собеседница была безграмотна
+Потому что в нём был умляут
 
 少年「きっと、陽一さんに関するデータを探すときに、コンピューターが自動的に検索をかけて……」%K%P
 What probably happened is that when the computer was searching, it automatically looked for...
@@ -4021,7 +4021,7 @@ CN PLACEHOLDER
 少年「『陽一／ヨウイチ』などが含まれる記述については、片っ端から全部抹消して行ったんだ」%K%P
 'Yoichi' in Japanese, erasing everything it found.
 CN PLACEHOLDER
-И стирали всё, что находили на японском.
+...и подряд стирали все записи, где было имя „Ёити“ на японском.
 
 少年「ところが、このＢさんの発言だけはなぜか見逃されることになった」%K%P
 However, B's comments were overlooked for some reason.
@@ -4071,7 +4071,7 @@ CN PLACEHOLDER
 ――Ｂ＞Ｙöｉｃｈｉさんが亡くなられたのって１９年前でしょ？%K%P
 —B > But Yöichi-san died 19 years ago, right?
 CN PLACEHOLDER
-- B > But Yöichi-san died 19 years ago, right?%N(но Йоити умер 19 лет назад, так ведь?)
+– B > But Yöichi-san died 19 years ago, right?%N(но Йоити умер 19 лет назад, так ведь?)
 
 少年「あっ！　これ……『ｏ』が『ö』になってる……？」%K%P
 Oh! The... 'o' is an 'ö'...?
@@ -4091,22 +4091,22 @@ CN PLACEHOLDER
 少年「ということは……そのウムラウトが含まれてたから……？」%K%P
 So you're saying... that because this included an umlaut...
 CN PLACEHOLDER
-То есть... всё из-за обыкновенной безграмотности собеседницы?
+Значит... дело в этом умляуте?..
 
 少年「きっと、陽一さんに関するデータを探すときに、コンピューターが自動的に検索をかけて……」%K%P
 What probably happened is that when the computer was searching, it automatically looked for...
 CN PLACEHOLDER
-Я думаю, когда они проводили поиск...
+Скорее всего они искали имя Ёити через автопоиск...
 
 少年「『陽一／ヨウイチ／Ｙｏｉｃｈｉ』などが含まれる記述については、片っ端から全部抹消して行ったんだ」%K%P
 'Yoichi' in Japanese and in English, erasing everything it found.
 CN PLACEHOLDER
-...то брали имя „Ёити“ на японском и английском, стирая их все.
+...и подряд стирали все записи, где было имя „Ёити“ на японском или латиницей.
 
 空「ところが、このＢさんの発言だけはなぜか見逃されることになった」%K%P
 However, B's comments were overlooked for some reason.
 CN PLACEHOLDER
-Однако они проглядели сообщения „B“.
+Однако они по какой-то причине проглядели сообщения „B“.
 
 少年「『Ｙöｉｃｈｉ』――つまり、ウムラウトが含まれてたからだ！」%K%P
 And her comments had his name spelled as 'Yöichi'!

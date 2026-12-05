@@ -126,7 +126,7 @@ CN PLACEHOLDER
 空「各フロアの間隔は１７ｍです。フロアをひとつ下りれば、１７ｍ深くなります」%K%P
 There are seventeen meters between each floor. If you go down a floor, then you go seventeen meters deeper.
 CN PLACEHOLDER
-Все этажи расположены на расстоянии примерно 17 метров друг от друга. Когда вы спускаетесь на этаж, то фактически погружаетесь ещё на 17 метров.
+Все этажи расположены на расстоянии 17 метров друг от друга. Когда вы спускаетесь на этаж, то фактически погружаетесь ещё на 17 метров.
 
 空「従って３階――ドリットシュトックは、水深５１ｍの位置に沈んでいることになりますね」%K%P
 Thus, the third floor, Dritter Stock, is 51 meters deep.
@@ -186,7 +186,7 @@ CN PLACEHOLDER
 武「ふーん、そうなのか」%K%P
 Wow. Is that right?
 CN PLACEHOLDER
-Ого, вот оно как....
+Ого, вот оно как...
 
 空「それから、大事なことがもうひとつ」%K%P
 And there is one other important thing.
@@ -1401,7 +1401,7 @@ CN PLACEHOLDER
 空「ゆえに、不可能なのです」%K%P
 Therefore, I say it is impossible.
 CN PLACEHOLDER
-Поэтому я и сказала, что это невозможно.
+Вот почему это невозможно.
 
 空「それに……もしも仮に第４区画まで行けたとしても、事態が好転するようなことはないと思われます」%K%P
 Furthermore... even if someone did reach Sector Four, I don't think it would improve our situation at all.

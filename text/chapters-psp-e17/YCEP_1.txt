@@ -272,7 +272,7 @@ CN PLACEHOLDER
 ホクト「『パパって呼ぶなー！』って、あんなにさんざん言ってたくせに……」%K%P
 And you kept telling me, 'Don't call me Dad!'
 CN PLACEHOLDER
-А мне продолжаешь говорить „не зови меня папой“!
+А мне продолжаешь говорить „не зови меня папочкой“!
 
 ホクト「どうして沙羅のことだけ可愛がるの！？」%K%P
 How come you act fatherly with Sara!?
@@ -1044,7 +1044,7 @@ CN PLACEHOLDER
 優秋「言わなくてもわかってるでしょ？」%K%P
 You already know that, don't you?
 CN PLACEHOLDER
-Ты знаешь, о чём...
+Ты уже знаешь, разве нет?
 
 優秋「お母さんは２０２５年にＬｅＭＵで働き始めた。第３視点を研究する為に……」%K%P
 In 2025, you started working at LeMU. To conduct research into the third eye...
@@ -1279,7 +1279,7 @@ CN PLACEHOLDER
 　現在、海中をくまなく捜索しておりますが、依然として発見の報告はされておりません』……そのように告げた。%K%P
 “We are doing everything we can to search the surrounding waters, but his remains still have not been located.”
 CN PLACEHOLDER
-Мы делаем всё возможное и прочёсываем близлежайшие водные массы, но его останки всё ещё не обнаружены.»
+Мы делаем всё возможное и прочёсываем близлежащие водные массы, но его останки всё ещё не обнаружены.»
 
 母はライプリヒの言葉を信じた。%K%P
 My mother believed them.
@@ -1454,7 +1454,7 @@ CN PLACEHOLDER
 その為には、どうしても第３視点――ブリックヴィンケルを発現させる必要があった。%K%N
 And in order to do that, we needed to discover the third eye—Blick Winkel.
 CN PLACEHOLDER
-Но чтобы это сделать, мы должны были вызвать третий глаз – Блика Винкеля.
+Но чтобы это сделать, мы должны были вызвать третью перспективу – Блика Винкеля.
 
 彼の力を借りなければ、私達にはどうすることもできないのだから……。%K%N
 Without his help, there was nothing we could do...
@@ -2106,7 +2106,7 @@ CN PLACEHOLDER
 『なぜなら俺は、彼女のことが、好きだったから――』%K%P
 “Because I loved her—”
 CN PLACEHOLDER
-«Потому что она была мне безумно дорога.»
+«Потому что она мне безумно дорога.»
 
 ２０１７年……俺はまだ１５歳だった。%K%P
 It was 2017... I was still fifteen.
@@ -2331,7 +2331,7 @@ CN PLACEHOLDER
 『なぜなら俺は、彼女のことが、好きだったから――』%K%P
 “Because I loved her—”
 CN PLACEHOLDER
-«Потому что я люблю её...»
+«Потому что она мне безумно дорога.»
 
 それが、俺がみんなをだまし続けてきた唯一の理由だ。%K%P
 That was the only reason I had been able to fool everyone.
@@ -3040,7 +3040,7 @@ CN PLACEHOLDER
 空「ポチッとな！」%K%P
 Click!
 CN PLACEHOLDER
-Проще простого!
+Пуск!
 
 そのかけ声とともに、ボタンを押したのでした。%K%P
 I firmly pushed the button.
@@ -3065,7 +3065,7 @@ CN PLACEHOLDER
 ピピ「わんっ！　わんわんっ！　わんわんっ！」%K%P
 *Bow*! *Bow-wow*! *Wooof*!
 CN PLACEHOLDER
-Гав! Гав-гав! Гав, гав!
+Гав! Гав-гав! Гав-гав!
 
 ココ「きゃはっ♪　空さん、どうもありがとう！」%K%P
 Haha! Sora-san, thank you!
@@ -3120,7 +3120,7 @@ CN PLACEHOLDER
 『ピグマリオンの話』も……『ポチッとな』も……%K%P
 The discussion about Pygmalion... and saying “click”...
 CN PLACEHOLDER
-Беседа о Пигмалионе... и «проще простого»...
+Беседа о Пигмалионе... и «пуск»...
 
 テラバイトディスクには、書き込まれているはずのない記憶なのですから……。%K%P
 Neither of those should have been on my terabyte disc...

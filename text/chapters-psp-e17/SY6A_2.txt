@@ -6,12 +6,12 @@ CN PLACEHOLDER
 気がつくと、ぼくはベッドの上にいた。%K%P
 The next thing I knew, I was on a bed.
 CN PLACEHOLDER
-Следующее, что я понял – я на кровати.
+И тут я понял, что лежу на кровати.
 
 消毒薬の匂い……。%K%P
 It smelled of disinfectant...
 CN PLACEHOLDER
-Здесь пахнет медикаментами...
+Пахнет антисептиком...
 
 ここはどこだろう？%K%P
 I wondered where I was.
@@ -711,17 +711,17 @@ CN PLACEHOLDER
 優「タイムスリップしたんでしょ？」%K%P
 You traveled through time, right?
 CN PLACEHOLDER
-Ты разве не путешественник во времени?
+Ты ведь переместился во времени?
 
 優「同じ出来事を経験したことがあるんでしょ？」%K%P
 You experienced all this before, right?
 CN PLACEHOLDER
-Ты пережил всё это и раньше, так?
+Ты уже переживал всё это, так?
 
 優「だったら、これから私が何をするのか、知ってるはずじゃない」%K%P
 In that case, you should know what I'm about to do.
 CN PLACEHOLDER
-Если так, тогда ты должен знать, что я хочу сделать.
+Если так, тогда ты должен знать, что я сделаю.
 
 少年「タイムスリップ、信じてないんでしょ？」%K%P
 You don't believe in time travel, right?
@@ -891,7 +891,7 @@ CN PLACEHOLDER
 優「最後に、第３の眼……」%K%P
 And the third eye...
 CN PLACEHOLDER
-А... третий глаз...
+И напоследок – третий глаз...
 
 優「それは……ここに……」%K%P
 That's... right... here...

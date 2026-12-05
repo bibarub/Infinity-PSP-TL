@@ -301,7 +301,7 @@ CN PLACEHOLDER
 パイプは隣の発電室へと続いており、バルブを開閉することによって、水圧やら油圧やらを調節することができるらしい。%K%P
 The pipes continued into the generator room next door. It seemed that opening and closing the valves could adjust the water and oil pressure.
 CN PLACEHOLDER
-Сами трубы тянутся в Генераторную. Похоже, что, открывая и закрывая вентили, можно управлять давлением воды и масла.
+Сами трубы тянутся в Генераторную. Похоже, вращая вентили, можно управлять давлением воды и масла, открывая и закрывая их подачу.
 
 『通常、発電室のコンディションを保っているのはレミなのだが、さすがのレミと言えども、発電機自体が故障してしまったらどうすることもできない』%K%P
 “Normally, LeMMIH is responsible for maintaining the generator room, but even it can't do much when the generator itself goes out.”
@@ -1132,7 +1132,7 @@ CN PLACEHOLDER
 ぼくら４人は、発電室の温度が充分冷め切ったと判断できるまで、じっとドアの前で待ち続けた。%K%P
 The four of us waited outside the generator room until we could be sure that the temperature inside had cooled enough.
 CN PLACEHOLDER
-Мы выжидаем перед Генераторной, пока температура не спадёт достаточно.
+Мы вчетвером выжидаем перед Генераторной, пока температура не спадёт достаточно.
 
 時は冷酷であると同時に寛容だ。%K%P
 Time was cruel but forgiving.
@@ -1202,7 +1202,7 @@ CN PLACEHOLDER
 ぼくら４人は、発電室の温度が充分冷め切ったと判断できるまで、じっとドアの前で待ち続けた。%K%P
 The four of us waited outside the generator room until we could be sure that the temperature inside had cooled enough.
 CN PLACEHOLDER
-Мы выжидаем перед Генераторной, пока температура не спадёт достаточно.
+Мы вчетвером выжидаем перед Генераторной, пока температура не спадёт достаточно.
 
 時は冷酷であると同時に寛容だ。%K%P
 Time was cruel but forgiving.
@@ -1232,7 +1232,7 @@ CN PLACEHOLDER
 まるで銭湯の扉を開いたときのように、中からもわんと湯気が溢れ出してきた。%K%P
 It was like opening the door to a public bath. A cloud of steam hissed out of the door.
 CN PLACEHOLDER
-Оказалось, что это всё равно, что открыть дверь парилки – изнутри вырвался горячий пар.
+Оказалось, что это всё равно, что открыть дверь бани – изнутри вырвался горячий пар.
 
 室内は信じられないぐらいに暑かった。%K%P
 The heat inside just about defied imagination.

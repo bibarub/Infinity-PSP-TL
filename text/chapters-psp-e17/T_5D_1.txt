@@ -166,7 +166,7 @@ CN PLACEHOLDER
 空「センサーの突発的な故障によって、調査結果判明までの想定時間は通常の３倍になっています」%K%P
 Due to a sudden sensor failure, the results of my investigation will take approximately three times longer than usual.
 CN PLACEHOLDER
-Из-за неожиданного отказа нескольких сенсоров на получение результатов расследования уйдёт примерно в три раза больше времени, чем обычно.
+Из-за внезапного отказа сенсоров результаты проверки ожидаются в три раза позже обычного.
 
 武「…………」%K%P
 .........
@@ -846,7 +846,7 @@ CN PLACEHOLDER
 空「クヴァレの入り口で、倉成さんの生体反応を見つけました」%K%P
 I found your life reading at the entrance to Qualle.
 CN PLACEHOLDER
-Оказалось, что рядом с Qualle зарегистрирован биосигнал Куранари-сана.
+Оказалось, что рядом с Квалле зарегистрирован биосигнал Куранари-сана.
 
 武「…………！？」%K%P
 ...!?
@@ -1721,7 +1721,7 @@ CN PLACEHOLDER
 空「あなたは、倉成武と小町つぐみがクヴァレで会っているのを覗き見た」%K%P
 You spied on Kuranari Takeshi and Komachi Tsugumi when they were at Qualle.
 CN PLACEHOLDER
-Ты шпионила за Куранари Такэси и Комати Цугуми, когда те были в Qualle.
+Ты шпионила за Куранари Такэси и Комати Цугуми, когда те были в Квалле.
 
 空「の、覗き見たわけじゃないっ……」%K%P
 I... I wasn't spying...

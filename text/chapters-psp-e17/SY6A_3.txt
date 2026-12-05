@@ -191,7 +191,7 @@ CN PLACEHOLDER
 空「ですが万が一、発電機が停止してしまった場合は……非常電源、蓄電池を使用します」%K%P
 However, if by chance there is a blackout... we will switch to the emergency power source battery.
 CN PLACEHOLDER
-Однако, если произойдёт обесточивание сооружения... мы переключимся на аварийный аккумуляторный запас.
+Однако если произойдёт обесточивание сооружения... мы переключимся на аварийный аккумуляторный запас.
 
 空「通常は非常灯の点灯とシステムの保持に使われている程度のものですが、……２時間くらいは持つものと思います」%K%P
 This is generally meant for supporting the emergency lighting and the maintenance on LeMU's system... It should last for about two hours.
@@ -256,7 +256,7 @@ CN PLACEHOLDER
 今はそればかりを気にしていられない。%K%P
 I had other things to worry about.
 CN PLACEHOLDER
-Сейчас есть нечто иное, требующее пристального внимания.
+Сейчас не время зацикливаться на этом.
 
 話の続きに、耳を傾ける。%K%P
 I turned back to the situation at hand, listening carefully to Sora's report.
@@ -266,7 +266,7 @@ CN PLACEHOLDER
 空「旧来の通信回路については、依然不通」%K%P
 The normal communication channels are still not functioning.
 CN PLACEHOLDER
-Стандартные каналы связи по-прежнему не функционируют.
+Связи по штатным каналам по-прежнему нет.
 
 空「脱出方法も見つかっていません」%K%P
 Nor have I found an escape route.
@@ -281,17 +281,17 @@ CN PLACEHOLDER
 空「館内レミシステムは全力をあげて、皆さんの生命維持を最優先事項とし、その為の環境保全に努めます」%K%P
 I have made protecting you my top priority, and LeMMIH is devoting all of its resources to that objective.
 CN PLACEHOLDER
-Я сделала вашу защиту своим наивысшим приоритетом, а LeMMIH отдаёт все свои мощности для выполнения этой цели.
+Система LeMMIH сделает всё возможное. Поддержание вашей жизни – её первоочередная задача, и ради этого она будет сохранять в LeMU пригодные условия.
 
 空「また、館外で操作可能なセンサー、ライト、マニピュレーターなどを総動員し……」%K%P
 I am also using all sensors, lights, manipulators, and means at my disposal outside of the complex...
 CN PLACEHOLDER
-Также я использую все сенсоры, источники освещения, манипуляторы и средства управления вне стен сооружения...
+Кроме того, задействованы все внешние сенсоры, прожекторы, манипуляторы и прочие наружные устройства...
 
 空「それらを使っての、光波・電波・音波による通信の送受信の可能性を、改めて検証中です」%K%P
 And I am still investigating whether there are any means of communicating with the outside using light, radio, or sound.
 CN PLACEHOLDER
-Также я по-прежнему ищу способы связи с внешним миром, включая наружное освещение, радио и ультразвуковой сонар.
+...чтобы заново проверить, удастся ли установить двустороннюю связь светом, радиоволнами или звуком.
 
 空は顔をあげ、姿勢を正して、ぼくらを静かに見つめ直した。%K%P
 Sora nodded her head, straightened her back, and surveyed the room. We were all silent.
@@ -381,7 +381,7 @@ CN PLACEHOLDER
 空「ただし、何かを発見した場合は、即座にレミを通じて私に知らせる、ということで……」%K%P
 However, if you do discover anything, please inform me immediately via LeMMIH...
 CN PLACEHOLDER
-Однако, если вы что-либо обнаружите, пожалуйста, незамедлительно сообщите мне через LeMMIH...
+Однако если вы что-либо обнаружите, пожалуйста, незамедлительно сообщите мне через LeMMIH...
 
 つぐみ「空、ちょっといい？」%K%P
 Excuse me, Sora?
@@ -456,7 +456,7 @@ CN PLACEHOLDER
 武「え？　……お、おいっ、ちょっと待てよつぐみ。空も……」%K%P
 Huh...? Hey, Tsugumi, hold on. Sora is...
 CN PLACEHOLDER
-А?.. П-погоди, постой, Цугуми. Сора же...
+А?.. Эй, п-погоди, Цугуми. И ты, Сора...
 
 つぐみ「あなたは黙ってて」%K%P
 Shut up, you.
@@ -501,7 +501,7 @@ CN PLACEHOLDER
 武「おい待てよ！　ふたりとも！　勝手なことすんな！」%K%P
 Hey, wait, you two! What about us!?
 CN PLACEHOLDER
-Эй, куда вы?! А как же мы?
+Эй, постойте! Вы обе! Не решайте без нас!
 
 武「そんな大事な話なら、むしろここでっ」%K%P
 If it's important, then we should talk about it here.
@@ -536,7 +536,7 @@ CN PLACEHOLDER
 辺りは急に静かになる。%K%P
 The room suddenly fell silent.
 CN PLACEHOLDER
-Неожиданно в комнате стало мертвенно тихо.
+Неожиданно стало мертвенно тихо.
 
 武「なんだよ」%K%P
 What the hell.
@@ -546,7 +546,7 @@ CN PLACEHOLDER
 武「なんだってんだよ……」%K%P
 What the hell is going on here...?
 CN PLACEHOLDER
-Что это было?..
+Какого хрена это щас было?..
 
 ………………………………。%K%P
 ...................

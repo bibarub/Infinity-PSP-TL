@@ -966,7 +966,7 @@ CN PLACEHOLDER
 優「うん。どこにデータがあるかまでは、もうわかったのよ……」%K%P
 Yep, I'm certain the data is there...
 CN PLACEHOLDER
-Точняк. По крайней мере, я знаю где искать...
+Точняк. По крайней мере, я знаю, где искать...
 
 武「…………」%K%P
 .........
@@ -1131,7 +1131,7 @@ CN PLACEHOLDER
 『そうだ、倉成さん。ここから脱出できたら、まず何がしたいですか？』%K%P
 “Tell me, Kuranari-san, after you escape from here, what's the first thing you want to do?”
 CN PLACEHOLDER
-«Кстати, Куранари-сан... а что ты будешь делать, когда выберешься отсюда?»
+«Кстати, Куранари-сан... А что ты будешь делать, когда выберешься отсюда?»
 
 …………。%K%P
 .........
@@ -1146,12 +1146,12 @@ CN PLACEHOLDER
 『人が生きるということに、改めて触れている気がしているんです』%K%P
 “I feel like I've gained a new perspective on human life.”
 CN PLACEHOLDER
-«Мне кажется, я смогла взглянуть на человеческую жизнь под новым ракурсом.»
+«Мне кажется, я смогла взглянуть на человеческую жизнь под другим углом.»
 
 『みんな、明日を信じて、生きてるんですよね……』%K%P
 “Come on, everybody! Believe in tomorrow so you can live today...”
 CN PLACEHOLDER
-«...люди верят в завтрашний день, чтобы прожить сегодняшний...»
+«Ведь все живут, веря в завтрашний день...»
 
 すべてただの、プログラムされた言葉だと……。%K%P
 Were those words just robotic, programmed phrases...?

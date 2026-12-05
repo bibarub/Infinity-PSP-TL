@@ -1136,7 +1136,7 @@ CN PLACEHOLDER
 空「ですが、今すぐに圧潰してもオカシクない状況です！」%K%P
 But it could implode at any time!
 CN PLACEHOLDER
-Однако я не уверена. Стены могут разрушиться в любую секунду!
+Но разрушение может начаться в любую секунду!
 
 ちらりと少女の背中が見える。%K%P
 For one instant, I saw the back of the girl.
@@ -1181,7 +1181,7 @@ CN PLACEHOLDER
 狭い通路の突き当たり――小さな扉の前。%K%P
 I ran to the end of the narrow corridor in front of a small door.
 CN PLACEHOLDER
-Я добежал до конца узкого коридора, заканчивающегося маленькой дверью.
+Конец узкого коридора – перед маленькой дверью.
 
 そこでぼくはココに追いついた。%K%P
 It was there that I caught up to her.
@@ -1231,7 +1231,7 @@ CN PLACEHOLDER
 扉の中に吸い込まれるように消えて行く……。%K%P
  As if being absorbed into the door, the girl disappeared...
 CN PLACEHOLDER
- Словно поглощённая дверью, девочка исчезла...
+Словно поглощённая дверью, девочка исчезла...
 
 優が息を切らしながらやってきた。%K%P
 Out of breath, You closed in on me.
@@ -1281,7 +1281,7 @@ CN PLACEHOLDER
 ドンドンと扉をたたくぼく。%K%P
 I pounded on the door.
 CN PLACEHOLDER
-Я стукнул о дверь.
+Я колочу в дверь.
 
 少年「ココーッ！」%K%P
 Coco!
