@@ -4071,7 +4071,7 @@ CN PLACEHOLDER
 ――Ｂ＞Ｙöｉｃｈｉさんが亡くなられたのって１９年前でしょ？%K%P
 —B > But Yöichi-san died 19 years ago, right?
 CN PLACEHOLDER
-- B > But Yöichi-san died 19 years ago, right?%N(но Йоити умер 19 лет назад, так ведь?)
+– B > But Yöichi-san died 19 years ago, right?%N(но Йоити умер 19 лет назад, так ведь?)
 
 少年「あっ！　これ……『ｏ』が『ö』になってる……？」%K%P
 Oh! The... 'o' is an 'ö'...?
