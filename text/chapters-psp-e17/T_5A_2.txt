@@ -21,7 +21,7 @@ CN PLACEHOLDER
 比べるべきものは、一切見つからない。%T030%K%N
 There was nothing else for me to look at.
 CN PLACEHOLDER
-Это ни с чем не может сравниться.
+Не за что зацепиться взглядом – ни единого ориентира.
 
 光を求めて辺りを見回したが、まったく身動きができなかった。%K%O
 I searched for light, but I couldn't even see the movement of my body.
@@ -551,7 +551,7 @@ CN PLACEHOLDER
 つぐみ「そんなところにいても、エレベーターは来るわけないわよ」%K%P
 There's no point waiting around. That elevator's not coming.
 CN PLACEHOLDER
-Лифт не приедет, если просто будешь стоять рядом.
+Зря ждёшь, лифт сюда не приедет.
 
 武「…………」%K%P
 .........

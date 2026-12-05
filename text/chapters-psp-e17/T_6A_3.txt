@@ -1588,7 +1588,7 @@ CN PLACEHOLDER
 ２階の避難用通路に出た。%K%P
 We emerged at the second floor emergency corridor.
 CN PLACEHOLDER
-Мы добрались до аварийного коридора второго этажа.
+Мы выбежали в аварийный коридор на втором этаже.
 
 武「右か左か？　どっちだ！？」%K%P
 Which way is it, left or right!?
