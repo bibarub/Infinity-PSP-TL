@@ -126,7 +126,7 @@ CN PLACEHOLDER
 空「各フロアの間隔は１７ｍです。フロアをひとつ下りれば、１７ｍ深くなります」%K%P
 There are seventeen meters between each floor. If you go down a floor, then you go seventeen meters deeper.
 CN PLACEHOLDER
-Все этажи расположены на расстоянии примерно 17 метров друг от друга. Когда вы спускаетесь на этаж, то фактически погружаетесь ещё на 17 метров.
+Все этажи расположены на расстоянии 17 метров друг от друга. Когда вы спускаетесь на этаж, то фактически погружаетесь ещё на 17 метров.
 
 空「従って３階――ドリットシュトックは、水深５１ｍの位置に沈んでいることになりますね」%K%P
 Thus, the third floor, Dritter Stock, is 51 meters deep.

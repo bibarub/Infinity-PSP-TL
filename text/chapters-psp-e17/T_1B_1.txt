@@ -302,7 +302,7 @@ CN PLACEHOLDER
 係員「このＬｅＭＵでは、水圧の関係で、鉄の隔壁がゴトゴトと鳴るようなことは珍しくありませんから」%K%P
 Due to all of the water pressure here at LeMU, it isn't uncommon for the metal partitions to rattle occasionally.
 CN PLACEHOLDER
-Из-за возросшего давления воды металлические переборки LeMU сотрясает.
+Из-за возросшего давления воды гремят металлические конструкции LeMU.
 
 そうだな……空耳だろう。%K%P
 Yeah. It must've just been my imagination.
@@ -353,12 +353,12 @@ CN PLACEHOLDER
 係員「聞き間違いではないですか？」%K%P
 Are you sure you didn't mishear?
 CN PLACEHOLDER
-Может, вам послышалось?
+Может, вам показалось?
 
 係員「このＬｅＭＵでは、水圧の関係で、鉄の隔壁がゴトゴトと鳴るようなことは珍しくありませんから」%K%P
 Due to all of the water pressure here at LeMU, it isn't uncommon for the metal partitions to rattle occasionally.
 CN PLACEHOLDER
-Из-за возросшего давления воды металлические конструкции LeMU сотрясает.
+Из-за возросшего давления воды гремят металлические конструкции LeMU.
 
 武「いや、そういう音じゃなかったと思う」%K%P
 Nah, it didn't sound like that.
@@ -3371,7 +3371,7 @@ CN PLACEHOLDER
 ――とまぁ、ただそれだけである。%K%P
 —And with that, here we were.
 CN PLACEHOLDER
-Вот так всё и началось.
+...Вот, собственно, и всё.
 
 しかし理由はともかく、一息つきたいところだったのでちょうど良かった。%K%P
 But reason aside, we all needed a breather, so it worked out.

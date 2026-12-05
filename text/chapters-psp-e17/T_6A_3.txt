@@ -501,7 +501,7 @@ CN PLACEHOLDER
 優「その名は……」%K%P
 It's called...
 CN PLACEHOLDER
-Называется...
+Она называется...
 
 優「『キュレイ』」%K%P
 Curé.
@@ -841,7 +841,7 @@ Curé?
 キュレイ……。%K%P
 Curé.
 CN PLACEHOLDER
-Curé.
+Curé...
 
 その言葉を、俺は口の中で反芻してみる……。%K%P
 I pondered the word for a moment.
@@ -1548,7 +1548,7 @@ CN PLACEHOLDER
 ピピは心配そうにココを見上げている。%K%P
 Pipi looked up at Coco worriedly.
 CN PLACEHOLDER
-Пипи взволнованно посмотрел на Коко.
+Пипи встревоженно задирает морду, глядя на Коко.
 
 武「ツヴァイトの救護室に行くぞ」%K%P
 We're going to the infirmary on Zweiter.
@@ -1583,7 +1583,7 @@ CN PLACEHOLDER
 空が先導し、少年は後ろから続いた。%K%P
 Sora led the way, and the Kid brought up the rear.
 CN PLACEHOLDER
-Сора бежит впереди, показывая дорогу, а Малой следует чуток позади.
+Сора показывает дорогу, а Малой бежит за нами.
 
 ２階の避難用通路に出た。%K%P
 We emerged at the second floor emergency corridor.

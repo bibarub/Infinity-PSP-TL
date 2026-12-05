@@ -411,7 +411,7 @@ CN PLACEHOLDER
 空「通常は非常灯の点灯とシステムの保持に使われている程度のものですが……２時間くらいは持つものと思います」%K%P
 This is generally meant for supporting the emergency lighting and the maintenance on LeMU's system... It should last for about two hours.
 CN PLACEHOLDER
-В частности это означает, что аварийного питания хватит для поддержки слабого освещения и работы компьютерной подсистемы LeMU... примерно в течение двух часов.
+В частности, это означает, что аварийного питания хватит для поддержки слабого освещения и работы компьютерной подсистемы LeMU... примерно в течение двух часов.
 
 淡々と語る空に、こちらも緊迫感を覚える。%K%P
 Sora's matter-of-fact way of speaking only raised the tension in our minds.
@@ -446,7 +446,7 @@ CN PLACEHOLDER
 真っ直ぐに、前を見据えている。%K%P
 Instead, Tsugumi just stared blankly in front of her.
 CN PLACEHOLDER
-Вместо этого, Цугуми потухшими глазами смотрит перед собой.
+Вместо этого Цугуми потухшими глазами смотрит перед собой.
 
 どうすればいいのか……。%K%P
 Perhaps that was for the best...
@@ -456,12 +456,12 @@ CN PLACEHOLDER
 いや、しかし……%K%P
 But...
 CN PLACEHOLDER
-Нет, не в этом дело...
+Нет, не в этом дело, но...
 
 今はそればかりを気にしていられない。%K%P
 I had other things to worry about.
 CN PLACEHOLDER
-...что-то ещё не даёт мне покоя.
+Сейчас не время зацикливаться на этом.
 
 話の続きに、耳を傾ける。%K%P
 I turned back to the situation at hand, listening carefully to Sora's report.
@@ -486,17 +486,17 @@ CN PLACEHOLDER
 空「館内レミシステムは全力をあげて、皆さんの生命維持を最優先事項とし、その為の環境保全に努めます」%K%P
 I have made protecting you my top priority, and LeMMIH is devoting all of its resources to that objective.
 CN PLACEHOLDER
-Я сделала вашу защиту своим наивысшим приоритетом, а LeMMIH отдаёт все свои мощности для выполнения этой цели.
+Система LeMMIH сделает всё возможное. Поддержание вашей жизни – её первоочередная задача, и ради этого она будет сохранять в LeMU пригодные условия.
 
 空「また、館外で操作可能なセンサー、ライト、マニピュレーターなどを総動員し……」%K%P
 I am also using all sensors, lights, manipulators, and means at my disposal outside of the complex...
 CN PLACEHOLDER
-Также я использую все сенсоры, источники освещения, манипуляторы и средства управления вне стен сооружения...
+Кроме того, задействованы все внешние сенсоры, прожекторы, манипуляторы и прочие наружные устройства...
 
 空「それらを使っての、光波・電波・音波による通信の送受信の可能性を、改めて検証中です」%K%P
 And I am still investigating whether there are any means of communicating with the outside using light, radio, or sound.
 CN PLACEHOLDER
-Также я по-прежнему ищу способы связи со внешним миром, включая наружное освещение, радио и ультразвуковой сонар.
+...чтобы заново проверить, удастся ли установить двустороннюю связь светом, радиоволнами или звуком.
 
 空は顔をあげ、姿勢を正して、俺達を静かに見つめ直した。%K%P
 Sora nodded her head, straightened her back, and surveyed the room. We were all silent.
@@ -741,7 +741,7 @@ CN PLACEHOLDER
 武「よーし！　聞けい！　皆の衆！！」%K%P
 Alright! Listen up, everyone!
 CN PLACEHOLDER
-Значит так, слушайте все!
+Значит так, слушайте!
 
 いきなり立ち上がって、全員を見回しながら叫んだ。%K%P
 I rose to my feet and shouted to everyone.
@@ -751,7 +751,7 @@ CN PLACEHOLDER
 武「いいか、みんなここでおとなしく待ってろ！」%K%P
 Listen, just stay where you all are!
 CN PLACEHOLDER
-Будьте там, где вы есть!
+Всем сидеть здесь тихо и ждать!
 
 武「俺はちょっくら、２階の売店に行ってくる！」%K%P
 I'm going to check the kiosk on the second floor!
@@ -771,7 +771,7 @@ CN PLACEHOLDER
 半ば呆れられているのかもしれない。%K%P
 They may have been half put off by me.
 CN PLACEHOLDER
-Может один мой вид их отталкивает.
+Может, они уже слегка обалдели от меня.
 
 それでも俺は、意に介さず続けることにした。%K%P
 Still, I didn't concern myself with that.
@@ -1081,7 +1081,7 @@ CN PLACEHOLDER
 ココ「ぱっぴぷっぺぽー♪」%K%P
 Laaaalala... lalalala〜
 CN PLACEHOLDER
-Па-пи-пу-пи-по-о!
+Па-пи-пу-пе-по-о!
 
 ココ「ぽっぺぱっぺぽー♪」%K%P
 Falalalala... lalalala〜
@@ -1351,7 +1351,7 @@ CN PLACEHOLDER
 それから約１時間後――%T030%K%N
 One hour later—
 CN PLACEHOLDER
-Час спустя –
+Около часа спустя...
 
 憩いの間の円の上で、宴会は開始された。%T030%K%N
 We began our party in an elevated part of the rest area.
@@ -1361,7 +1361,7 @@ CN PLACEHOLDER
 確かに酒はなかったが、それなりに盛り上がった。%T030%K%N
 Even without alcohol, the party was lively.
 CN PLACEHOLDER
-Даже без алкоголя, вечеринка удалась.
+Выпивки, правда, не было, но повеселились неплохо.
 
 少年と俺は、お菓子とドリンクを皆に配る。%T030%K%N
 The Kid and I distributed the snacks and drinks to everyone.
@@ -1416,7 +1416,7 @@ CN PLACEHOLDER
 俺と少年は即興で、掛け合い漫才をした。%T030%K%N
 Then Kid and I performed a comedy skit.
 CN PLACEHOLDER
-Затем мы с Малым исполнили комедийный скетч.
+Затем мы с Малым экспромтом исполнили комедийный скетч.
 
 炸裂する俺のノリツッコミと、容赦ない少年の天然ボケは、人知を超えたスケールで笑いを取っていた。%K%O
 We pulled out one-liners and impromptu gags which got huge laughter from everyone.
@@ -1496,7 +1496,7 @@ CN PLACEHOLDER
 武「あら、残念……メモくらいしろよなぁ、お前。メモ」%K%P
 Well, that's too bad... You should at least take notes. Notes!
 CN PLACEHOLDER
-Ну да, плохо однако... Сколько раз повторять, делай заметки! Нафиг вообще тебе блокнот?!
+Ох, какая жалость... Ты бы хоть записывал, что ли. В блокнот!
 
 武「って、なんでやねん！　まだ何も教えとらんぞ！」%K%P
 But never fear! I ain't taught you nothin' yet!
@@ -1636,12 +1636,12 @@ CN PLACEHOLDER
 武「昨日のことなんだけど……」%K%P
 About yesterday...
 CN PLACEHOLDER
-Вчера...
+На счёт вчерашнего...
 
 武「すまん、何と言ったらいいかまだわからない。でも……」%K%P
 I'm sorry. I don't know what to say, but...
 CN PLACEHOLDER
-Прости. Я не знал, что сказать... но...
+Прости. Я до сих пор не знаю, что сказать. Но...
 
 つぐみ「なんのこと？」%K%P
 What is it?
@@ -1671,7 +1671,7 @@ CN PLACEHOLDER
 武「忘れるわけないだろう？」%K%P
 There's no way you could've forgotten.
 CN PLACEHOLDER
-Ты не могла забыть.
+Ты же не могла забыть?
 
 武「俺だって、忘れていないんだ」%K%P
 I know I haven't.
@@ -1901,7 +1901,7 @@ CN PLACEHOLDER
 武「え？　……お、おいっ、ちょっと待てよつぐみ。空も……」%K%P
 Huh...? Hey, Tsugumi, hold on. Sora is...
 CN PLACEHOLDER
-Э-э?... П-погоди, постой, Цугуми. Сора и я...
+А?.. Эй, п-погоди, Цугуми. И ты, Сора...
 
 つぐみ「武は黙ってて」%K%P
 Shut up, Takeshi.
@@ -1921,7 +1921,7 @@ CN PLACEHOLDER
 つぐみ「私は空と、ふたりだけで話したいの」%K%P
 I want to speak to Sora. Alone.
 CN PLACEHOLDER
-Я должна поговорить с Сорой... наедине.
+Я хочу поговорить с Сорой наедине.
 
 つぐみ「構わないでしょう？」%K%P
 Surely you don't mind?
@@ -1936,7 +1936,7 @@ CN PLACEHOLDER
 つぐみ「そうね。行きましょうか」%K%P
 Alright. Let's go then.
 CN PLACEHOLDER
-Хорошо... пойдём.
+Хорошо. Пойдём.
 
 ふたりとも真剣な顔をして、連れ立って舞台を降りて行く。%K%P
 The two got down from the stage and set off with very serious looks on their faces.
@@ -1946,12 +1946,12 @@ CN PLACEHOLDER
 武「おい待てよ！　ふたりとも！　勝手なことすんな！」%K%P
 Hey, wait, you two! What about us!?
 CN PLACEHOLDER
-Эй! Постойте! Не держите нас в неведении!
+Эй, постойте! Вы обе! Не решайте без нас!
 
 武「話なら別に、ここでやったって――」%K%P
 Why can't you just talk here!?
 CN PLACEHOLDER
-Может всё-таки лучше здесь поговорить?!
+Может, всё-таки лучше поговорить здесь...
 
 つぐみ「武……！」%K%P
 Takeshi...!
@@ -1966,12 +1966,12 @@ CN PLACEHOLDER
 冷たく凍るような目つきだった。%K%P
 Her eyes were like ice.
 CN PLACEHOLDER
-Её глаза как лёд.
+Взгляд её холоден.
 
 つぐみ「黙っててって、言ったでしょ？」%K%P
 I told you to shut up, didn't I?
 CN PLACEHOLDER
-Кажется, я просила... помолчать.
+Я, кажется, просила помолчать.
 
 武「…………」%K%P
 .........
@@ -1991,12 +1991,12 @@ CN PLACEHOLDER
 武「なんだよ」%K%P
 What the hell.
 CN PLACEHOLDER
-Какого чёрта?
+Чёрт возьми.
 
 武「なんだってんだよ……」%K%P
 What the hell is going on here...?
 CN PLACEHOLDER
-Что здесь происходит?..
+Какого хрена это щас было?..
 
 何か疎外されたような気になって、俺はサンドの包装紙を丸めて放り投げた。%K%P
 I felt alone. Balling up the sandwich wrapper, I threw it as hard as I could.

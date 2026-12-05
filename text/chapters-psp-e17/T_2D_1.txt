@@ -391,7 +391,7 @@ CN PLACEHOLDER
 俺は勢いをつけて立ち上がった。%K%P
 I stood up energetically.
 CN PLACEHOLDER
-Я встал с угрожающим видом.
+Я рывком поднялся.
 
 優「お、倉成選手、参加表明かっ？」%K%P
 Oh, does that mean Kuranari wants to plaaaay now?
@@ -461,7 +461,7 @@ CN PLACEHOLDER
 俺は勢いをつけて立ち上がった。%K%P
 I stood up energetically.
 CN PLACEHOLDER
-Я встал с энтузиазмом.
+Я рывком поднялся.
 
 優「お、倉成選手、参加表明です」%K%P
 Oh, does that mean Kuranari wants to plaaaay?
@@ -2492,7 +2492,7 @@ CN PLACEHOLDER
 他の部屋も捜してみようか？%K%p
 I thought I'd check some other rooms.
 CN PLACEHOLDER
-И опять, я решил проверить оставшиеся помещения.
+И опять я решил проверить оставшиеся помещения.
 
 そんな感じで残りの奴も見つけ出し、俺は『缶踏んだ』を完了した。%K%P
 Just like that, I rounded up everyone, stepped on the can, and ended the game.

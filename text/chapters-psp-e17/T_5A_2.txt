@@ -1096,7 +1096,7 @@ CN PLACEHOLDER
 珍しいことだった。彼女のほうから、俺に何か語り出そうとしている。%K%P
 It was strange that Tsugumi would have something she wanted to say just to me.
 CN PLACEHOLDER
-Не понимаю, почему Цугуми хочет сказать что-то лишь мне.
+Редкий случай – она сама хочет мне что-то рассказать.
 
 だが何か、様子が変だ。%K%P
 Her behavior seemed extremely odd.
@@ -2131,7 +2131,7 @@ CN PLACEHOLDER
 あれから俺は、すぐに会議室に戻った。%K%P
 Afterward, I went straight back to the conference room.
 CN PLACEHOLDER
-Чуток погодя я направился прямо в Комнату переговоров.
+Сразу после я направился прямо в Комнату переговоров.
 
 頭も身体も疲れきっていたのだ……。%K%P
 Both my mind and body were exhausted...

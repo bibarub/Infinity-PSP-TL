@@ -526,7 +526,7 @@ CN PLACEHOLDER
 それに手を伸ばしてみようかとも考えたが、やめておいた。%K%P
 Still, I thought about reaching out to push it again, but decided against it.
 CN PLACEHOLDER
-И всё же хоть я и хотел вновь нажать её... решил этого не делать.
+И всё же, хоть я и хотел вновь нажать её... решил этого не делать.
 
 つぐみ「こんばんは……」%K%P
 Hi.
@@ -1121,7 +1121,7 @@ CN PLACEHOLDER
 珍しいことだった。彼女のほうから、俺に何か語り出そうとしている。%K%P
 It was strange that Tsugumi would have something she wanted to say just to me.
 CN PLACEHOLDER
-Сейчас её манера разговора кажется мне весьма странной.
+Редкий случай – она сама хочет мне что-то рассказать.
 
 真っ直ぐな目で、つぐみは俺を見据える。%K%P
 Tsugumi fixed her eyes firmly on mine.
@@ -1286,7 +1286,7 @@ CN PLACEHOLDER
 つぐみ「ねぇ？　あなたはどこにいるの？」%K%P
 Takeshi, where are you?
 CN PLACEHOLDER
-Эй... где ты?
+Слушай... где ты?
 
 突然、つぐみは話題を変えた。%K%P
 She suddenly changed the topic.
@@ -2156,7 +2156,7 @@ CN PLACEHOLDER
 あれから俺は、すぐに会議室に戻った。%K%P
 Afterward, I went straight back to the conference room.
 CN PLACEHOLDER
-Чуток погодя, я направился прямо в Комнату переговоров.
+Сразу после я направился прямо в Комнату переговоров.
 
 頭も身体も疲れきっていたのだ……。%K%P
 Both my mind and body were exhausted...
