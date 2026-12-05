@@ -21,7 +21,7 @@ CN PLACEHOLDER
 比べるべきものは、一切見つからない。%T030%K%N
 There was nothing else for me to look at.
 CN PLACEHOLDER
-Не за что зацепиться взглядом – ни единого ориентира.
+Не с чем даже сравнить.
 
 光を求めて辺りを見回したが、まったく身動きができなかった。%K%O
 I searched for light, but I couldn't even see the movement of my body.
@@ -221,7 +221,7 @@ CN PLACEHOLDER
 ココはピピと寄り添うようにして、幸せそうな寝顔を浮かべていた。%K%P
 Coco and Pipi were nestled together, comfortably asleep.
 CN PLACEHOLDER
-Коко прижалась к Пипи. На лице у неё счастливое выражение.
+Коко прижалась к Пипи. Лицо у неё счастливое.
 
 俺は音を立てないようそっと起き上がると、会議室の扉を開けて外へ出た。%K%P
 Trying not to wake them, I opened the conference room door and sneaked out.
@@ -2261,7 +2261,7 @@ CN PLACEHOLDER
 空「それで、私の記憶や反応が、ちょっと変になってしまうことがあるんです。そういうのが、思考ノイズなんです」%K%P
 And because of that, my memories or programmed responses get a little out of alignment. It tends to cause issues in my thought processing.
 CN PLACEHOLDER
-Из-за этого моя память и реакции на какое-то время становятся слегка неадекватными. Это я и называю помехами в мышлении.
+Из-за этого моя память и реакции иногда немного сбиваются. Вот это и называется помехами в мышлении.
 
 空「予め持っている知識と、新しい情報と、どちらが正しいのか、判断できなくなってしまって……」%K%P
 Sometimes older data gets mixed with newer information, making it difficult to determine which is correct.
