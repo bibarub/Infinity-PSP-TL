@@ -3961,12 +3961,12 @@ CN PLACEHOLDER
 ――Ａ＞え？　まさか、知らないとか？%K%P
 —A > What? Oh, you mean you didn't know?
 CN PLACEHOLDER
-–A > What? Oh, you mean you didn't know?%N(в смысле? погоди, так ты не знала?)
+– A > What? Oh, you mean you didn't know?%N(в смысле? погоди, так ты не знала?)
 
 ――Ｂ＞そうだったの！？%K%P
 —B > Is that so?
 CN PLACEHOLDER
-–B > Is that so?%N(вот как?)
+– B > Is that so?%N(вот как?)
 
 少年「会話のつながり方が、なんか不自然だね」%K%P
 The flow of the conversation seems unnatural.
@@ -4101,7 +4101,7 @@ CN PLACEHOLDER
 少年「『陽一／ヨウイチ／Ｙｏｉｃｈｉ』などが含まれる記述については、片っ端から全部抹消して行ったんだ」%K%P
 'Yoichi' in Japanese and in English, erasing everything it found.
 CN PLACEHOLDER
-...и подряд стирали все записи, где было имя „Ёити“ на японском..
+...и подряд стирали все записи, где было имя „Ёити“ на японском.
 
 空「ところが、このＢさんの発言だけはなぜか見逃されることになった」%K%P
 However, B's comments were overlooked for some reason.
