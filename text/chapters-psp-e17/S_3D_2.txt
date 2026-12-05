@@ -616,7 +616,7 @@ CN PLACEHOLDER
 ……クラゲゴンドラの搭乗ゲートまでやってきた。%K%P
 ...We were at the gate for boarding the Jellyfish Gondola.
 CN PLACEHOLDER
-...рядом со входом в гондолу Медузу.
+...рядом со входом в гондолу-медузу.
 
 そこで、ようやくつぐみは立ち止まる。%K%P
 Finally, Tsugumi stopped there.

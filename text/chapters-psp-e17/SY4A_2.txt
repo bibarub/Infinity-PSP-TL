@@ -4021,7 +4021,7 @@ CN PLACEHOLDER
 少年「『陽一／ヨウイチ』などが含まれる記述については、片っ端から全部抹消して行ったんだ」%K%P
 'Yoichi' in Japanese, erasing everything it found.
 CN PLACEHOLDER
-...и подряд стирали все записи, где было имя „Ёити“ на японском или латиницей.
+...и подряд стирали все записи, где было имя „Ёити“ на японском.
 
 少年「ところが、このＢさんの発言だけはなぜか見逃されることになった」%K%P
 However, B's comments were overlooked for some reason.

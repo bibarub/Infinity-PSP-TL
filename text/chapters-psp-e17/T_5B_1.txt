@@ -116,7 +116,7 @@ CN PLACEHOLDER
 クラゲのゴンドラに乗って、彼女は俺に秘密を打ち明けた。%K%P
 She had confided her secrets to me on the Jellyfish Gondola.
 CN PLACEHOLDER
-В гондоле Медузе она посвятила меня в свои тайны.
+В гондоле-медузе она посвятила меня в свои тайны.
 
 ウイルスキャリア。%K%P
 Virus carrier.

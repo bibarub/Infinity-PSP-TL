@@ -3181,7 +3181,7 @@ CN PLACEHOLDER
 つぐみはクラゲゴンドラに飛び乗る。%K%P
 Tsugumi jumped onto the Jellyfish Gondola.
 CN PLACEHOLDER
-Цугуми запрыгнула в гондолу Медузу.
+Цугуми запрыгнула в гондолу-медузу.
 
 俺もすぐ後に続いて、扉を閉めた。%K%P
 I got on soon after her and closed the door.
