@@ -161,7 +161,7 @@ CN PLACEHOLDER
 ココ「その別の世界にいる人の『視点』を借りれば、過去も未来もいっぺんにわかるんだよ？」%K%P
 If I borrow the sight from the people in the other world, I can see everything from the past and future.
 CN PLACEHOLDER
-Когда я смотрю из глаз людей другого мира, то вижу всё, из прошлого и будущего.
+Вот возьмёшь „перспективу“ у человека из того, другого мира – и сразу видно и прошлое, и будущее!
 
 武「ふ、ふ〜ん、すごいね？」%K%P
 Oh really. Wooow...
@@ -171,7 +171,7 @@ CN PLACEHOLDER
 ココ「例えば、２次元平面に住んでる人達には、その世界の全体像は見えないでしょ？」%K%P
 Like, the people in the second dimension, they can't really see the whole world, right?
 CN PLACEHOLDER
-Например, двумерные существа. Они же не могут видеть весь мир целиком, верно?
+Вот, например, те, кто живёт на двумерной плоскости, – они ведь не видят свой мир целиком, так?
 
 武「？」%K%P
 ?
@@ -186,7 +186,7 @@ CN PLACEHOLDER
 ココ「ディスプレイに描いたかっちょい〜メカの絵も、その絵の中の１ドットさんには、理解できないわけだし……」%K%P
 And let's say you have a really cool drawing of a robot on your computer display. One of the dots on the screen, they can't see the whole drawing...
 CN PLACEHOLDER
-Или, скажем, забавная картинка с кошечкой, что стоит у тебя на рабочем столе... точки, из которых она состоит, её целиком не видят...
+Или, скажем, забавная картинка с кошечкой, что стоит у тебя на рабочем столе... Точки, из которых она состоит, её целиком не видят...
 
 武「は、はあ……」%K%P
 Uh, yeah...?
@@ -216,22 +216,22 @@ CN PLACEHOLDER
 ココ「ココ達がいる世界は３次元空間でしょ？」%K%P
 We're in the third dimension, right?
 CN PLACEHOLDER
-А мы, сами по себе, находимся в третьем измерении, ведь так?
+Мы-то с тобой живём в трёхмерном пространстве, ведь так?
 
 ココ「３次元空間が、時間軸方向に移動してるんだ」%K%P
 Only the third dimension keeps moving on forward in time.
 CN PLACEHOLDER
-Только третье измерение движется вперёд во времени.
+А трёхмерное пространство всё время едет вдоль оси времени.
 
 ココ「で、その様子を見るには、３次元空間内にいたんじゃ無理じゃない？」%K%P
 So, in order to see it moving, you can't just stay in the third dimension.
 CN PLACEHOLDER
-Значит, чтобы увидеть его движение, нельзя оставаться в трёх измерениях.
+А чтобы это увидеть, внутри трёхмерного пространства сидеть без толку, так ведь?
 
 ココ「４次元空間の中から、ココ達の世界を見下ろさなくちゃいけないの」%K%P
 You'd have to look down at everything from the fourth dimension.
 CN PLACEHOLDER
-Поэтому я должна взглянуть на всё из четвёртого.
+Надо смотреть на наш мир сверху – из четырёхмерного пространства.
 
 あっ、そう言えば、空が『話し逃げ』をしたときにも、同じような話題が……。%K%P
 (Come to think of it, didn't Sora mention something like this...?)
@@ -241,12 +241,12 @@ CN PLACEHOLDER
 ココ「でも、ココは人間だし、時間の流れから脱出することはできないし……」%K%P
 But I'm human, and I can't get out of the flow of time...
 CN PLACEHOLDER
-Но я всего лишь человек и не могу выйти из течения времени...
+Но я же человек, и вырваться из течения времени я не могу...
 
 ココ「だから、４次元空間の世界に住んでる人から、視点を借りるんだ」%K%P
 So I just borrow the viewpoint of the people from the fourth dimension.
 CN PLACEHOLDER
-Поэтому я просто заимствую перспективу людей из четвёртого измерения.
+Поэтому я заимствую перспективу у жителей четырёхмерного пространства.
 
 武「じゃあ、別の世界にいる人って言うのは、その４次元人間のことを言ってるのか？」%K%P
 Then what you're trying to say is that the people from the other side are really people from the fourth dimension?
@@ -306,7 +306,7 @@ CN PLACEHOLDER
 ココ「う〜ん、ホクたんの場合は、ココのとは少し違うのかも」%K%P
 Umm, well, I don't really think I can help you, Hokutan.
 CN PLACEHOLDER
-Хм-м-м... Хокутан, сомневаюсь, что я могу чем-то тебе помочь.
+Хм-м... Хокутан, сомневаюсь, что я могу чем-то тебе помочь.
 
 少年「えっ？」%K%P
 Eh?
@@ -346,7 +346,7 @@ CN PLACEHOLDER
 少年「……えっ？」%K%P
 ...What?
 CN PLACEHOLDER
-..Э-э?
+...Э-э?
 
 ココ「ブリックヴィンケルさんなら、全部知ってると思うよ？」%K%P
 I'm pretty sure Blick Winkel-san knows everything.

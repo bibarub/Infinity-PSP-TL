@@ -1416,7 +1416,7 @@ CN PLACEHOLDER
 沙羅「全生活史健忘、だっけ？」%K%P
 What was it he had? Life amnesia or something?
 CN PLACEHOLDER
-Так что же с ним? У него жизненная амнезия или что?
+Так что же с ним? У него автобиографическая амнезия?
 
 沙羅「それって、本人に直接関係のある記憶だけ、失われちゃう症状のことでしょ？」%K%P
 That has to do only with the loss of memories that are directly related to the person, right?
@@ -2376,7 +2376,7 @@ CN PLACEHOLDER
 空「各フロアの間隔は１７ｍです。フロアをひとつ下りれば、１７ｍ深くなります」%K%P
 There are seventeen meters between each floor. If you go down a floor, then you go seventeen meters deeper.
 CN PLACEHOLDER
-Все этажи расположены на расстоянии примерно 17 метров друг от друга. Когда вы спускаетесь на этаж, то фактически погружаетесь ещё на 17 метров.
+Все этажи расположены на расстоянии 17 метров друг от друга. Когда вы спускаетесь на этаж, то фактически погружаетесь ещё на 17 метров.
 
 空「従って３階――ドリットシュトックは、水深５１ｍの位置に沈んでいることになりますね」%K%P
 Thus, the third floor, Dritter Stock, is 51 meters deep.
@@ -2716,5 +2716,5 @@ CN PLACEHOLDER
 空はそう言って、ゆっくりと深く頷いた。%K%P
 Saying that, Sora gave a big nod.
 CN PLACEHOLDER
-С этими словами Cора глубоко кивнула.
+С этими словами Сора глубоко кивнула.
 

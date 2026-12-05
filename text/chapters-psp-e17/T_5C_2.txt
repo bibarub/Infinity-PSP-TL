@@ -888,7 +888,7 @@ CN PLACEHOLDER
 つぐみが以前語った、ウイルスのことも。%K%P
 Or what she had told me about the virus earlier.
 CN PLACEHOLDER
-Ни в «вирус бессмертия»...
+Ни в вирус, о котором рассказала Цугуми...
 
 今、目の前で起こったことも。%K%P
 Or what had happened right in front of me then.
@@ -1083,7 +1083,7 @@ CN PLACEHOLDER
 赤く染まったクヴァレの床に、彼女の雨は少しずつ降った。%K%P
 Like raindrops falling one by one onto the red-stained floor of Qualle.
 CN PLACEHOLDER
-Словно капли дождя, одна за одной, они орошают пятнисто-красный пол Qualle.
+Словно капли дождя, одна за одной, они орошают пятнисто-красный пол Квалле.
 
 武「…………」%K%P
 .........
@@ -2383,7 +2383,7 @@ CN PLACEHOLDER
 もうクヴァレは何周したのか、わからなくなっていた。%K%P
 I had no idea how many times we'd passed by Qualle.
 CN PLACEHOLDER
-Я не знаю, сколько мы проехали по маршруту Qualle.
+Я не знаю, сколько мы проехали по маршруту Квалле.
 
 いきなり扉が開く。%K%P
 The door opened suddenly.

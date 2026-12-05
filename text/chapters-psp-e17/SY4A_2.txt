@@ -2526,7 +2526,7 @@ CN PLACEHOLDER
 空「あっ、あああっ……はぁはぁ……ううぅぅぅっ……！！！」%K%P
 Aaaah... Arrrghhh... Oooooowww!
 CN PLACEHOLDER
-Ах.... А-г-г-гх... О-о-о-ох!
+Ах... А-г-г-гх... О-о-о-ох!
 
 苦しみ、悶える空。%K%P
 Sora struggled in pain.
@@ -2836,7 +2836,7 @@ CN PLACEHOLDER
 沙羅「いざ！　科学忍法……」%K%P
 Okay! Ninja Technology Technique...
 CN PLACEHOLDER
-Есть! Ка-га-ку-ни-пооо!
+Есть! Научное ниндзюцу...
 
 沙羅「――どんでん返し！！」%K%P
 Time to turn the tables!
@@ -3801,7 +3801,7 @@ A > TB?
 Ｂ＞ティーフブラウ%K%N
 B > Tief Blau
 CN PLACEHOLDER
-B > tief blau
+B > %TS131tief blau%TE
 
 Ａ＞またあれか……%K%N
 A > That again...
@@ -4011,7 +4011,7 @@ CN PLACEHOLDER
 ウムラウトが含まれているから
 It was because it had an umlaut
 CN PLACEHOLDER
-Потому что собеседница была безграмотна
+Потому что в нём был умляут
 
 少年「きっと、陽一さんに関するデータを探すときに、コンピューターが自動的に検索をかけて……」%K%P
 What probably happened is that when the computer was searching, it automatically looked for...

@@ -401,7 +401,7 @@ CN PLACEHOLDER
 優「『第３視点』って概念の本当の意味、教えてなかったよね？」%K%P
 I didn't really tell you about the meaning of the concept behind the third eye, did I?
 CN PLACEHOLDER
-Я ведь так и не рассказала тебе о смысле, лежащим за идеей третьего глаза.
+Я ведь так и не рассказала тебе о смысле, лежащем за идеей третьего глаза.
 
 少年「あ、ああ……うん」%K%P
 Uh... No.
@@ -781,7 +781,7 @@ CN PLACEHOLDER
 優「ひとつの視点だけでは『立体』を認識することがいかに難しいことなのか、御理解いただけたと思うのですが……」%K%P
 I think you've seen how hard it is to be aware of the different dimensions of things from just one perspective...
 CN PLACEHOLDER
-Думаю, теперь ты понял, насколько тяжело воспринимать различные измерения из одной перспективы...
+Итак, полагаю, ты имел возможность убедиться, насколько трудно воспринять „объём“ с одной-единственной точки зрения...
 
 少年「で？」%K%P
 So?
@@ -796,22 +796,22 @@ CN PLACEHOLDER
 優「ひとつの視点から得られる情報は『平面・２次元』的な情報だけ」%K%P
 The information that you get from one point is flat, or two-dimensional, information.
 CN PLACEHOLDER
-Данные, которые ты получаешь из одной точки – плоская или двумерная.
+Информация, полученная с одной точки зрения, ограничивается „плоскими“, двумерными данными.
 
 優「『立体・３次元』的な情報を獲得する為には、その視点が最低でもふたつ以上は必要なの」%K%P
 To get enough information for a three-dimensional view, you have to have at least two perspectives.
 CN PLACEHOLDER
-Чтобы иметь достаточное количество данных о трёхмерном пространстве, необходимо иметь хотя бы две проекции.
+А чтобы получить „объёмную“, трёхмерную, нужны хотя бы две точки зрения.
 
 優「つまり、右目と左目……」%K%P
 That is, your right and left eyes...
 CN PLACEHOLDER
-То есть твои правый и левый глаза...
+То есть правый и левый глаза...
 
 優「このふたつの視点を使わない限り、私達は瞬間的に『３次元』を認識することはできないのよ」%K%P
 If you don't use two viewpoints, then you won't be able to register what's going on around you in three dimensions.
 CN PLACEHOLDER
-Если у тебя нет этих двух точек зрения, значит, ты не сможешь замечать, что происходит вокруг тебя, в трёх измерениях.
+Не используя обе эти точки зрения, мы не можем сразу, в один миг, воспринять „три измерения“.
 
 少年「？」%K%P
 ?
@@ -831,7 +831,7 @@ CN PLACEHOLDER
 少年「それと第３視点に、どんな関係が？」%K%P
 What does this have to do with the third eye?
 CN PLACEHOLDER
-Как это относится к Третьему Глазу?
+Как это относится к третьему глазу?
 
 優「どんな関係もなにもないって」%K%P
 It doesn't have anything to do with it.
@@ -856,37 +856,37 @@ CN PLACEHOLDER
 優「ひとつの視点から得られる情報は？」%K%P
 What kind of information can you get from one perspective?
 CN PLACEHOLDER
-Какой вид данных ты можешь получить из одной проекции?
+Какого рода информацию можно получить с одной точки зрения?
 
 少年「『２次元的』な情報、だったよね」%K%P
 You said two-dimensional information, right?
 CN PLACEHOLDER
-Данные о двух измерениях, верно?
+„Двумерную“, да?
 
 優「次に、ふたつの視点から得られる情報は？」%K%P
 And what kind of information can you get from two perspectives?
 CN PLACEHOLDER
-Хорошо, а из двух проекций?
+Хорошо, а из двух?
 
 少年「『３次元的』な情報、だと思ったけど」%K%P
 I think you said three-dimensional information.
 CN PLACEHOLDER
-Трёхмерные... кажется.
+Наверное „трёхмерную“...
 
 優「では、３つの視点から得られる情報は？」%K%P
 And from three perspectives, what kind of information could you get?
 CN PLACEHOLDER
-Ну, а из трёх проекций?
+Ну, тогда какую информацию можно получить из трёх точек зрения?
 
 少年「う〜ん……４次元的な、情報かな？」%K%P
 Hmmm... four-dimensional information, maybe?
 CN PLACEHOLDER
-Хм-м-м... четырёхмерные?
+Хм-м... „Четырёхмерную“?
 
 少年「えっ！？　４次元！？」%K%P
 Huh? The fourth dimension!
 CN PLACEHOLDER
-Стоп! Ну конечно! Четвёртое измерение!
+Погоди... Четвёртое измерение?!
 
 それを聞いて、優はゆっくりと頷いた。%K%P
 You nodded slowly, listening to me.
@@ -1053,7 +1053,7 @@ CN PLACEHOLDER
 少年「要するに、第３視点を獲得することによって、４次元的な情報を入手することができるようになるわけだ」%K%P
 So basically, if you're able to gain the third eye, then you have enough information to experience four dimensions.
 CN PLACEHOLDER
-Короче говоря, если завладеть третьим глазом, то можно получить достаточно сведений о четырёх измерениях.
+Короче говоря, завладев третьим глазом, можно получить четырёхмерную информацию.
 
 優「そう、空間＋時間」%K%P
 Yup. It's space plus time.
@@ -1068,7 +1068,7 @@ CN PLACEHOLDER
 少年「３つめの視点を使えば、そこに横たわる時間の流れさえ知覚することができるんだ」%K%P
 So with three perspectives, we can also be aware of the cross-cutting element of time.
 CN PLACEHOLDER
-Получается... с тремя проекциями... мы смогли бы знать и о параллельном элементе, что зовётся „временем“?
+Получается, с тремя точками зрения можно ощутить даже течение времени, пронизывающее это пространство.
 
 優「うむ、そういうことであ〜る」%K%P
 Yup. That's it.
@@ -1133,7 +1133,7 @@ CN PLACEHOLDER
 優「どうして少年は、いきなり第３視点を開眼することになったの？」%K%P
 Why would your third eye suddenly open?
 CN PLACEHOLDER
-С чего это вдруг он у тебя взял и открылся?
+И с чего это у тебя вдруг взял и открылся третий глаз?
 
 優「その理由は？　方法は？」%K%P
 For what reason? By what method?
@@ -1418,7 +1418,7 @@ CN PLACEHOLDER
 少年「とても羨ましかったのに……とても、嬉しかったのに」%K%P
 I was so jealous... and so happy for you.
 CN PLACEHOLDER
-Я так ревновал... я был так за тебя счастлив.
+Я так завидовал... но был за тебя так счастлив.
 
 少年「どうして……」%K%P
 Why...?
@@ -1723,7 +1723,7 @@ CN PLACEHOLDER
 少年「第３視点……このひとつの言葉によって、両者は強く結びつくような気がっ」%K%P
 I get the feeling that... the third eye ties them together somehow.
 CN PLACEHOLDER
-Не знаю почему, но мне кажется... что этот „Третий глаз“ имеет отношение и к первому, и ко второму.
+Не знаю, почему, но мне кажется... что этот „третий глаз“ имеет отношение и к первому, и ко второму.
 
 優「ねえ？　なに言ってるの？　この状況わかってる？」%K%P
 What're you talking about? Do you know what kind of situation we're in right now?
@@ -1748,12 +1748,12 @@ CN PLACEHOLDER
 少年「だって確かに、優のお母さんは第３視点をっ」%K%P
 But you said that your mom said the third eye...
 CN PLACEHOLDER
-Ты сама сказала, что твоя мама...
+Но ведь твоя мама и правда... про третий глаз...
 
 優「――お母さんなんて言わないで！！」%K%P
 Don't you talk to me about my mom!
 CN PLACEHOLDER
-Не смей говорить о моей маме!
+Не называй её мамой!
 
 優「あの人は……私のお母さんなんかじゃ……」%K%P
 That person... is not my...!

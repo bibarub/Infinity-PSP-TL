@@ -86,7 +86,7 @@ CN PLACEHOLDER
 空「ティーフブラウ……！」%K%P
 Tief Blau...!
 CN PLACEHOLDER
-Tief Blau!..
+%TS131Tief Blau%TE!..
 
 優「……えっ？」%K%P
 ...Huh?

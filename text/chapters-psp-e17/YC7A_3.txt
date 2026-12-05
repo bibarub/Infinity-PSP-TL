@@ -1131,7 +1131,7 @@ CN PLACEHOLDER
 そういうことがない限り、研究所は安全なのだ。%K%P
 Such as a giant piece of partition from LeMU falling on it.
 CN PLACEHOLDER
-...вроде здоровенного куска отсека, оторвавшегося от LeMU....
+...вроде здоровенного куска отсека, оторвавшегося от LeMU...
 
 武はホクトの説明を聞いて、頷いた。%K%P
 Takeshi nodded upon hearing Hokuto's explanation.
@@ -2576,7 +2576,7 @@ CN PLACEHOLDER
 船内へと視点を潜り込ませたが、すでにつぐみは消えた後だった。%K%P
 I searched inside of it, but Tsugumi had already disappeared.
 CN PLACEHOLDER
-Я залетел вовнутрь, но Цугуми там уже нет.
+Я перенёс перспективу внутрь подлодки, но Цугуми там уже нет.
 
 浮島の上のどこかに、きっといるはずなのだが……。%K%P
 She must be somewhere on the floating island...
@@ -2586,12 +2586,12 @@ CN PLACEHOLDER
 視角を広げ、人工島の全体を俯瞰する。%K%P
 I expanded my sight and looked down at the entire artificial island.
 CN PLACEHOLDER
-Я растянул угол обзора на весь остров.
+Расширяю поле зрения – весь искусственный остров теперь как на ладони.
 
 いた……。%K%P
 I saw someone...
 CN PLACEHOLDER
-И заметил кого-то...
+И замечаю кого-то...
 
 だけどそれはつぐみではなかった。%K%P
 But it wasn't Tsugumi.
