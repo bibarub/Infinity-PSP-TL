@@ -506,7 +506,7 @@ CN PLACEHOLDER
 沙羅「あの、先輩……そのマグロ、持ってきたんですか？」%K%P
 Uh, Senpai... You brought along the fish?
 CN PLACEHOLDER
-Э-э, сэмпай... Ты прихватила с собой эту рыбину?
+Э-э, Сэмпай... Ты прихватила с собой эту рыбину?
 
 優「大切な食糧なんだから当然でしょ？　食べ物を粗末にするとバチがあたるよ？」%K%P
 Of course. It's food, after all. Waste not, want not, right?
