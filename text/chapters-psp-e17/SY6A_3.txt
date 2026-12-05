@@ -266,7 +266,7 @@ CN PLACEHOLDER
 空「旧来の通信回路については、依然不通」%K%P
 The normal communication channels are still not functioning.
 CN PLACEHOLDER
-Стандартные каналы связи по-прежнему не функционируют.
+Связи по штатным каналам по-прежнему нет.
 
 空「脱出方法も見つかっていません」%K%P
 Nor have I found an escape route.

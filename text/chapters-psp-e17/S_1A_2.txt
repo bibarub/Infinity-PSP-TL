@@ -2191,12 +2191,12 @@ CN PLACEHOLDER
 沙羅「ほら、例えばさぁ……闇の組織に追われてる、暗殺者みたいな」%K%P
 Like maybe... You could be being hunted by an underground organization, or assassins, or something.
 CN PLACEHOLDER
-Может быть... за тобой охотится какая-нибудь подпольная организация или наёмные убийцы?
+Ну, например... ассассин, за которым охотится какая-нибудь тайная организация?
 
 少年「暗殺者……」%K%P
 Assassins...
 CN PLACEHOLDER
-;Мальчик«Наёмные убийцы?..»%K%P
+;Мальчик«Ассассин?..»%K%P
 
 少年「ぼ、ぼくは人殺しなんか、してないよ！」%K%P
 I-I wouldn't kill anybody!

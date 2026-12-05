@@ -166,7 +166,7 @@ CN PLACEHOLDER
 空「センサーの突発的な故障によって、調査結果判明までの想定時間は通常の３倍になっています」%K%P
 Due to a sudden sensor failure, the results of my investigation will take approximately three times longer than usual.
 CN PLACEHOLDER
-Из-за неожиданного отказа нескольких сенсоров на получение результатов расследования уйдёт примерно в три раза больше времени, чем обычно.
+Из-за внезапного отказа сенсоров результаты проверки ожидаются в три раза позже обычного.
 
 武「…………」%K%P
 .........

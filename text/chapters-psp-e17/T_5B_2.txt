@@ -386,7 +386,7 @@ CN PLACEHOLDER
 通路からすぐに、クラゲ乗り場の前に出た。%K%P
 I came out near the entrance to the Jellyfish Gondola.
 CN PLACEHOLDER
-Я вышел рядом со входом в гондолу «Медуза».
+Я вышел рядом со входом в гондолу-медузу.
 
 （こっちに来たと思ったんだが……）%K%P
 (I thought she came this way...)

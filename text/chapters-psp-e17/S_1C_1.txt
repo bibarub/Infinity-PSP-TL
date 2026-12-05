@@ -196,7 +196,7 @@ CN PLACEHOLDER
 クラゲゴンドラへ
 To the Jellyfish Gondola
 CN PLACEHOLDER
-Гондола «Медуза»
+Гондола-медуза
 
 倉庫へ
 To the warehouse
@@ -861,7 +861,7 @@ CN PLACEHOLDER
 ――クラゲゴンドラ。%K%P
 —The Jellyfish Gondola.
 CN PLACEHOLDER
-Затем я пришёл к гондоле „Медуза“.
+Затем я пришёл к гондоле-медузе.
 
 そこに、つぐみの姿があった。%K%P
 Tsugumi was there.

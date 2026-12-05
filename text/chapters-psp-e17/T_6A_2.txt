@@ -461,7 +461,7 @@ CN PLACEHOLDER
 空「旧来の通信回路については、依然不通」%K%P
 The normal communication channels are still not functioning.
 CN PLACEHOLDER
-Стандартные каналы связи по-прежнему не функционируют.
+Связи по штатным каналам по-прежнему нет.
 
 空「脱出方法も見つかっていません」%K%P
 Nor have I found an escape route.
@@ -1476,7 +1476,7 @@ CN PLACEHOLDER
 武「って、なんでやねん！　まだ何も教えとらんぞ！」%K%P
 But never fear! I ain't taught you nothin' yet!
 CN PLACEHOLDER
-Но, что бы ни случилось, не бойся! Тебе ещё учиться и учиться!
+Стоп, а чего это я?! Я ж тебя ещё ничему не учил!
 
 少年「そうだっけ？」%K%P
 Is that true?
