@@ -1371,7 +1371,7 @@ CN PLACEHOLDER
 沙羅「私が今まで試したのは、正攻法的なクラッキングなんです」%K%P
 Everything I tried up until now has been cracking this using orthodox methods.
 CN PLACEHOLDER
-Всё, что я испробовала для взлома – сплошь традиционные методы.
+Всё, что я испробовала для взлома, – сплошь традиционные методы.
 
 少年「あの、クラッキングに正攻法も何もないんじゃ……」%K%P
 Uh, there's no such thing as orthodox cracking, is there...?
@@ -2786,7 +2786,7 @@ CN PLACEHOLDER
 ぼくらは、ただ黙ってそれを見守ることしかできない。%K%P
 All we could do was stand helplessly and watch.
 CN PLACEHOLDER
-Всё, что мы с Ю сейчас можем – беспомощно стоять и смотреть.
+Всё, что мы с Ю сейчас можем, – беспомощно стоять и смотреть.
 
 空「『――リセットまで、あと１７秒』」%K%P
 Seventeen seconds to reset.
@@ -3726,12 +3726,12 @@ CN PLACEHOLDER
 ……などなどが次から次へと画面に現れては消えて行った。%K%P
 ...The screen kept changing from one image to the next.
 CN PLACEHOLDER
-...изображения на экране сменяются одно за другим.
+...Эти и другие документы мелькали на экране, сменяя друг друга.
 
 それらがサーバー上にＵＰされた日時は、%K%P
 The next thing that was uploaded to the server read...
 CN PLACEHOLDER
-Следующее, что отобразилось на мониторе сервера – дата сохранения этих записей...
+Эти материалы загрузили на сервер...
 
 確かに『０２／０７／１９』……。%K%P
 02/07/19...

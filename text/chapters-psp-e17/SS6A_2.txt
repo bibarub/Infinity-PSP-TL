@@ -26,7 +26,7 @@ CN PLACEHOLDER
 いじめっ子達は、子供特有の残酷さで沙羅をあざけり、はやし立てる。%K%P
 The kids were being cruel, jeering at her and making fun of her in only the way that kids could.
 CN PLACEHOLDER
-Эти мелкие подонки не скупились на выражения, издеваясь над ней так, как только могут дети – зло и беспощадно.
+Эти мелкие подонки не скупились на выражения, издеваясь над ней так, как только могут дети, – зло и беспощадно.
 
 ぼくは沙羅に駆け寄った。%K%P
 I ran up to Sara.
@@ -213,7 +213,7 @@ CN PLACEHOLDER
 覚えているのは毎日通った通路の扉に打ち付けられたライプリヒのロゴ。%K%P
 The only things I remembered were the Leiblich logos on the doors we passed every day.
 CN PLACEHOLDER
-Единственное, что я помню чётко – логотипы Лейблих на дверях, через которые нас водили день за днём.
+Единственное, что я помню чётко, – логотипы Лейблих на дверях, через которые нас водили день за днём.
 
 研究所の職員の白衣。%K%P
 And the white frocks of the research employees.
@@ -479,7 +479,7 @@ CN PLACEHOLDER
 最初に、ジェネレータの前で中の温度がわかったのは、赤外線視力のためだった。%K%P
 The reason I had known that it was too hot inside the generator room was my infrared vision.
 CN PLACEHOLDER
-Причина, по которой я знал, что в Генераторной было адское%Nпекло – инфразрение.
+Причина, по которой я знал, что в Генераторной было адское%Nпекло, – инфразрение.
 
 小部屋のインバータから月光が漏れているように感じたのもそうだ。%K%P
 And the “moonlight” coming from the inverter unit had been the same thing.
@@ -859,7 +859,7 @@ CN PLACEHOLDER
 沙羅から、過去から、逃げだし何もすることができないまま。%K%P
 All I could do was just keep running away from Sara and my past.
 CN PLACEHOLDER
-Всё, что я смог сделать – продолжать убегать прочь от Сары и прошлого.
+Всё, что я смог сделать, – продолжать убегать прочь от Сары и прошлого.
 
 ぼくは弱虫だ。%K%P
 I was such a coward.
@@ -904,7 +904,7 @@ CN PLACEHOLDER
 沙羅に……、妹に向き合うこともできずに、ただ無為に時間だけが過ぎていく。%K%P
 I couldn't face Sara... My own sister... All I could do was let the time pass by.
 CN PLACEHOLDER
-Я не смог выстоять с Сарой лицом к лицу... с собственной сестрой... всё, что я смог – наблюдать за тем, как бежит время.
+Я не смог выстоять с Сарой лицом к лицу... с собственной сестрой... всё, что я смог, – наблюдать за тем, как бежит время.
 
 …………………。%K%P
 ...
@@ -1031,7 +1031,7 @@ CN PLACEHOLDER
 それでは、ごく最近のことや、名前だけが思い出せないこの状況はいったいなんなんだ？%K%P
 I couldn't imagine why only my name and recent events wouldn't come back to me.
 CN PLACEHOLDER
-Не понимаю, почему единственное, что не торопится ко мне возвращаться – имя и недавние события.
+Не понимаю, почему единственное, что не торопится ко мне возвращаться, – имя и недавние события.
 
 沙羅の事はもう思い出したんだ……。%K%P
 I had already remembered Sara...

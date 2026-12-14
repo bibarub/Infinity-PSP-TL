@@ -661,7 +661,7 @@ CN PLACEHOLDER
 空「肉体に残ったままの人格が、本当のあなた？」%K%P
 The 'you' who stays in your body, is that the real 'you'?
 CN PLACEHOLDER
-„Ты“, что остался в этом теле – настоящий „Ты“?
+„Ты“, что остался в этом теле, – настоящий „Ты“?
 
 空「それとも、複製した人格が、本当のあなた？」%K%P
 Or is the duplicate character, in fact, 'you'?
@@ -726,7 +726,7 @@ CN PLACEHOLDER
 空「そして、Ａの道のあなたも、Ｂの道のあなたも、あなたであることに変わりはない」%K%P
 And both the 'you' on path A and the 'you' on path B are still 'you'.
 CN PLACEHOLDER
-И тот „Ты“, что на пути A, и тот „Ты“, что на пути Б – оба остаются тобой.
+И тот „Ты“, что на пути A, и тот „Ты“, что на пути Б, – оба остаются тобой.
 
 空「ただ、Ａの道にいるあなたは、Ｂの道にいるあなたのことを知りません」%K%P
 Except that the 'you' on path A doesn't know about the 'you' on path B.
@@ -1256,7 +1256,7 @@ CN PLACEHOLDER
 少年「とにかく、今は背中以外に痛いところはないし……」%K%P
 Anyway, the only thing that hurts right now is my back.
 CN PLACEHOLDER
-Как бы там ни было, единственное, что сейчас болит – моя спина.
+Как бы там ни было, единственное, что сейчас болит, – моя спина.
 
 『それは俺が踏んづけたからだ』とは、やはり言わなかった。%K%P
 (Yeah... I just can't bring myself to tell him I've stepped on it...)

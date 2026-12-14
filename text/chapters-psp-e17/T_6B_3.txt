@@ -761,7 +761,7 @@ CN PLACEHOLDER
 つぐみ「私達は彼女をポッドに入れて、あとは祈るしかない」%K%P
 We've brought her to the treatment pod, so all we can do now is hope.
 CN PLACEHOLDER
-Мы донесли её до лечебного модуля. Всё, что нам остаётся – надеяться на лучшее.
+Мы донесли её до лечебного модуля. Всё, что нам остаётся, – надеяться на лучшее.
 
 優「そうだね、そういうことになる」%K%P
 Yeah, that's all we can do.
@@ -861,7 +861,7 @@ CN PLACEHOLDER
 優「今は信じて、待つしかないの」%K%P
 All we can do is have faith and wait.
 CN PLACEHOLDER
-Всё, что нам остаётся – верить и ждать.
+Всё, что нам остаётся, – верить и ждать.
 
 つぐみ「…………」%K%P
 .........

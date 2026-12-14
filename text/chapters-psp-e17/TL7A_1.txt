@@ -386,7 +386,7 @@ CN PLACEHOLDER
 非常灯だけが点る暗がりの中、空は呟く。%K%P
 Sora murmured quietly in the darkness. The only light to illuminate us was coming from the emergency lights.
 CN PLACEHOLDER
-Тихо, во тьме, пробормотала Сора. Единственное, что нас%Nосвещает – тусклое сияние аварийных огней.
+Тихо, во тьме, пробормотала Сора. Единственное, что нас%Nосвещает, – тусклое сияние аварийных огней.
 
 口調は穏やかだった。%K%P
 Her tone was peaceful.
@@ -711,7 +711,7 @@ CN PLACEHOLDER
 空「恋をするには、ただ真っ直ぐに、恋すればいいんです」%K%P
 The only thing you need to do is to love. Just that, and nothing else.
 CN PLACEHOLDER
-Единственное, что тебе нужно делать – любить. И ничего другого.
+Единственное, что тебе нужно делать, – любить. И ничего другого.
 
 空「私はそう、気づいたから」%K%P
 That is what I realized.

@@ -326,7 +326,7 @@ CN PLACEHOLDER
 優「記憶操作……消去は、勝手にはできない。情報の優先度が変わるだけなの」%K%P
 She isn't able to manipulate or delete memories... by herself. The only thing that can change is the priority she puts on information in her database.
 CN PLACEHOLDER
-Она не может изменять или удалять воспоминания... сама. Единственное, что она может изменить – приоритет информации, к которой она обращается в базе данных.
+Она не может изменять или удалять воспоминания... сама. Единственное, что она может изменить, – приоритет информации, к которой она обращается в базе данных.
 
 優「思考修復は、システムが壊れたときの最後の手段……」%K%P
 The only way to perform a system recovery is when the system crashes. As a last resort...
@@ -811,7 +811,7 @@ CN PLACEHOLDER
 優「わかってるのは、そのデータと、ウイルスの名前だけ」%K%P
 All I know is that data and the name of the virus.
 CN PLACEHOLDER
-Во всяком случае, всё, что я знаю о вирусе – его описание и название.
+Во всяком случае, всё, что я знаю о вирусе, – его описание и название.
 
 武「ウイルスの……名前？」%K%P
 The name of the... virus?

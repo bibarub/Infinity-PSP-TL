@@ -406,7 +406,7 @@ CN PLACEHOLDER
 少年「そのお父さんが最後に目撃されたのが、このＬｅＭＵの中だったんだよね？」%K%P
 You said that the last place he was seen was in LeMU, right?
 CN PLACEHOLDER
-Ты говорила, что последнее место, где его видели – LeMU, так?
+Ты говорила, что последнее место, где его видели, – LeMU, так?
 
 少年「あっ！　もしかして、優の調べものって……」%K%P
 Oh. Are you investigating that...?
@@ -2843,7 +2843,7 @@ CN PLACEHOLDER
 少年「でも、見方を変えて考えれば、きっとわかるはずだよ」%K%P
 But if we just change our way of looking at things, I think we'll figure it out.
 CN PLACEHOLDER
-Но знаешь, если посмотреть на это с другой стороны – у нас всё получится.
+Но знаешь, если посмотреть на это с другой стороны, – у нас всё получится.
 
 （――ん？？）%K%P
 (Huh?)

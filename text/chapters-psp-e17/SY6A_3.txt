@@ -556,7 +556,7 @@ CN PLACEHOLDER
 残されたぼくらは、ひとまず会議室のホログラムを睨みながら作戦会議、ということで落ち着いた。%K%P
 Those of us left stared at the hologram in the conference room and settled down to plotting a strategy to save ourselves.
 CN PLACEHOLDER
-Те из нас, кто остался в Комнате переговоров – Ю, Сара, Такэси и я – собрались за столом и уставились на голограмму...
+Те из нас, кто остался в Комнате переговоров, – Ю, Сара, Такэси и я – собрались за столом и уставились на голограмму...
 
 ぼく・優・沙羅・武の４人は、テーブルを囲む。%K%P
 The four of us (You, Sara, Takeshi, and I) gathered around the table.
@@ -888,7 +888,7 @@ CN PLACEHOLDER
 やむを得ず、ドアを開ける。%K%P
 My only choice was to open the door.
 CN PLACEHOLDER
-Единственное, что остаётся – открыть дверь.
+Единственное, что остаётся, – открыть дверь.
 
 ドアを開けると、つぐみの怒声が響いてきた。%K%P
 When I did, I heard Tsugumi shouting.

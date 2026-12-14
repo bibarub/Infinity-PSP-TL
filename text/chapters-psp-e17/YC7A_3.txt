@@ -31,7 +31,7 @@ CN PLACEHOLDER
 ボクにできることと言えば、ただ見るだけ……。%K%P
 The only thing that I can do is look...
 CN PLACEHOLDER
-Единственное, что я могу – смотреть...
+Единственное, что я могу, – смотреть...
 
 見守るだけ……。%K%P
 Just look on...
@@ -531,7 +531,7 @@ CN PLACEHOLDER
 武の靴音だけがひっそりと響いている。%K%P
 The only sound was the echo of Takeshi's shoes against the floor.
 CN PLACEHOLDER
-Единственное, что раздаётся в тишине – стук ботинок Такэси о металлический пол.
+Единственное, что раздаётся в тишине, – стук ботинок Такэси о металлический пол.
 
 左へ右へと通路を折れ、しばらく歩き続けたが、人の気配はどこにもなかった。%K%P
 The corridor wound left and right. He searched around but didn't find any signs of anyone.
@@ -1316,7 +1316,7 @@ CN PLACEHOLDER
 武「よしっ、今はとにかく時間だ、時間さえあれば、きっとなんとかなる……」%K%P
 Alright! All we need now is a little more time. If we have time, I'm sure it'll work...
 CN PLACEHOLDER
-Ништяк! Всё, что нам нужно – выгадать немного времени, и всё пойдёт как по маслу...
+Ништяк! Всё, что нам нужно, – выгадать немного времени, и всё пойдёт как по маслу...
 
 少年「１分でも１秒でもいいから、ウイルスの侵攻速度を遅くできれば……それに越したことはないし」%K%P
 If we can slow down that virus even for a minute, or a second... it'll be better than nothing.
@@ -2496,7 +2496,7 @@ CN PLACEHOLDER
 取り残された『視点』――。%K%N
 All that remained there was a “perspective”...
 CN PLACEHOLDER
-Всё, что там осталось – «перспектива».
+Всё, что там осталось, – «перспектива».
 
 ボクとホクトは考え始めた。%K%O
 Hokuto and I started to think.
@@ -2761,7 +2761,7 @@ CN PLACEHOLDER
 少年「助かったのはあと、つぐみと、桑古木だけで……」%K%P
 And the only others who were rescued were Tsugumi and Kaburaki...
 CN PLACEHOLDER
-Единственные, кто спаслись – ты, Цугуми и Кабураки...
+Единственные, кто спаслись, – ты, Цугуми и Кабураки...
 
 ピピ「わんわんっ！」%K%P
 *Woof*, *woof*!

@@ -316,7 +316,7 @@ CN PLACEHOLDER
 規則的に繰り返される呼吸の音だけが、ひっそりと響いていた。%K%P
 The only sound was her steady measured breaths.
 CN PLACEHOLDER
-Единственное, что было слышно – её ровное дыхание.
+Единственное, что было слышно, – её ровное дыхание.
 
 やがて……%K%P
 Eventually...
@@ -1606,7 +1606,7 @@ CN PLACEHOLDER
 ココ「ひよこの真似をして、ぴよぴよと歩きまわればよい」%K%P
 All you have to do is to imitate a chick and walk around.
 CN PLACEHOLDER
-Всё, что надо делать – изображать цыплёнка.
+Всё, что надо делать, – изображать цыплёнка.
 
 ココ「このゲームの勝敗は、いかにひよこになりきれるかにかかっている」%K%P
 The winner is the one that mimics a chick or becomes most like a chick.

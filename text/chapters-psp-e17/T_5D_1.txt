@@ -586,7 +586,7 @@ CN PLACEHOLDER
 空「目に見えているもの、音に聞こえているものは、現実……」%K%P
 Everything you see and everything you hear is reality...
 CN PLACEHOLDER
-Всё, что ты видишь и слышишь – реальность...
+Всё, что ты видишь и слышишь, – реальность...
 
 空「でも、それは真実なのかどうか……？」%K%P
 But is it true or not...?
@@ -981,7 +981,7 @@ CN PLACEHOLDER
 空「そもそも、ＬｅＭＵの天井も、壁も、すべてが私の目なんです」%K%P
 LeMU's ceiling, walls, everything, are my eyes.
 CN PLACEHOLDER
-Потолки, стены, всё, что есть в LeMU – это мои глаза.
+Потолки, стены, всё, что есть в LeMU, – это мои глаза.
 
 空「目を背けることは、できません」%K%P
 I can't turn them off.

@@ -61,7 +61,7 @@ CN PLACEHOLDER
 スキャン装置とレミシステムが的確な答えを返すのを期待して、待つしかなかった。%K%P
 All we could do was wait for the scanning equipment and LeMMIH's system to give us an answer.
 CN PLACEHOLDER
-Всё, что нам остаётся – ждать завершения процедуры и оглашения результата LeMMIH.
+Всё, что нам остаётся, – ждать завершения процедуры и оглашения результата LeMMIH.
 
 刻々と変わる画面を祈りつつ見つめる。%K%P
 We stared as the images that flashed by on the screen and prayed.
@@ -746,7 +746,7 @@ CN PLACEHOLDER
 時折、『Ｌ−ＭＲＩ』のリードセンサーがココの生体反応音を鳴らし、その音だけが響いている。%K%P
 Every once in a while, the sensor from the L-MRI would sound out Coco's vital signs, the only noise to echo through the room.
 CN PLACEHOLDER
-Лишь изредка сенсор L-MRI пищит, отображая показатели состояния организма Коко – это единственный звук, что раздаётся во всём помещении.
+Лишь изредка сенсор L-MRI пищит, отображая показатели состояния организма Коко, – это единственный звук, что раздаётся во всём помещении.
 
 空「ティーフブラウ（ＴＢ）……」%K%P
 Tief Blau, or TB, was...
@@ -1026,7 +1026,7 @@ CN PLACEHOLDER
 つぐみ「治療法の手がかりはその研究所――ＩＢＦにしかないわ」%K%P
 The only lead we have for treating her is that research facility—IBF.
 CN PLACEHOLDER
-Единственная ниточка, ведущая к её спасению – лаборатория IBF.
+Единственная ниточка, ведущая к её спасению, – лаборатория IBF.
 
 つぐみ「理由を探るのは、後回し」%K%P
 We'll have to look for reasons afterward.
@@ -1036,7 +1036,7 @@ CN PLACEHOLDER
 つぐみ「もっとも、空の言うことを全面的に信じれば、の話だけど」%K%P
 All we can do is trust what Sora tells us for now.
 CN PLACEHOLDER
-Всё, что мы сейчас можем – довериться словам Соры.
+Всё, что мы сейчас можем, – довериться словам Соры.
 
 空「…………」%K%P
 .........

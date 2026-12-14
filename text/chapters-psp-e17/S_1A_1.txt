@@ -2422,7 +2422,7 @@ CN PLACEHOLDER
 ただ、きらびやかな電飾だけが、寂しげに灯っていた。%K%P
 Only its bright lights glowed in a lonely sort of way.
 CN PLACEHOLDER
-Всё, что здесь осталось – её яркий одиноко горящий свет.
+Всё, что здесь осталось, – её яркий одиноко горящий свет.
 
 優「ねえ？」%K%P
 Hey.
@@ -2885,7 +2885,7 @@ CN PLACEHOLDER
 誰かが『ぼく』をごっそりと奪い去って行き、残された『ぼく』はただの抜け殻で……。%K%P
 Like someone had stolen “me” away. And the “me” who was left was just an empty shell.
 CN PLACEHOLDER
-Будто кто-то выкрал моё «Я». А «Я», что остался – лишь пустая оболочка.
+Будто кто-то выкрал моё «Я». А «Я», что остался, – лишь пустая оболочка.
 
 ここにいる『ぼく』は、本当の『ぼく』じゃ……ないのかもしれない。%K%P
 The “me” that was there... Who knew if it was even the real me?

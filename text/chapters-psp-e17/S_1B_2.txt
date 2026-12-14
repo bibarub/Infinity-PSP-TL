@@ -716,7 +716,7 @@ CN PLACEHOLDER
 少年「つまり、ぼくらが見てる空の姿は、幻像のようなものなんだ」%K%P
 In other words, the Sora that we're seeing is just an image.
 CN PLACEHOLDER
-Другими словами, Сора, которую мы видим – лишь изображение.
+Другими словами, Сора, которую мы видим, – лишь изображение.
 
 沙羅と武はぽかーんと口を開けながら、まばたきを何度も繰り返していた。%K%P
 Sara and Takeshi's jaws dropped, and they blinked again and again.
@@ -2591,7 +2591,7 @@ CN PLACEHOLDER
 少年「結局は、おとなしく救助を待つしかないんだ」%K%P
 I guess in the end, all we can do is wait for help to arrive.
 CN PLACEHOLDER
-Выходит, всё, что мы сейчас можем сделать – ждать спасательную команду.
+Выходит, всё, что мы сейчас можем сделать, – ждать спасательную команду.
 
 空「そういうことに、なります」%K%P
 That's what it comes down to.

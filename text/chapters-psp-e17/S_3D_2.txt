@@ -421,7 +421,7 @@ CN PLACEHOLDER
 気がつくと、すでにつぐみは背を向け、部屋を出て行こうとしている。%K%P
 The next thing I knew, Tsugumi had turned to leave the room.
 CN PLACEHOLDER
-Следующее, что я понял – Цугуми развернулась, чтобы выйти из комнаты.
+Я и заметить не успел, как Цугуми уже развернулась, чтобы выйти из комнаты.
 
 沙羅は今も、つぐみに睨みをきかせている。%K%P
 Sara still focused her glare on Tsugumi.
@@ -931,7 +931,7 @@ CN PLACEHOLDER
 明らかに動揺の色がうかがえる。%K%P
 I could clearly see that she was flustered.
 CN PLACEHOLDER
-Единственное, что видно – она взволнованна.
+Точно можно сказать – она взволнована.
 
 少年「ねえ？　話を聞かせてよ」%K%P
 Hey. Tell me your story.

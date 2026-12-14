@@ -921,7 +921,7 @@ CN PLACEHOLDER
 武「この鏡には、俺以外の男の顔は映ってないよ」%K%P
 The only face showing in this mirror is mine.
 CN PLACEHOLDER
-Единственное лицо, что я вижу в зеркале – моё собственное.
+Единственное лицо, что я вижу в зеркале, – моё собственное.
 
 武「いこーる、俺が沙羅の彼氏ってこと」%K%P
 That means I must be Sara's guy.

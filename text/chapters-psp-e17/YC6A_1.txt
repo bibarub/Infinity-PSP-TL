@@ -106,7 +106,7 @@ CN PLACEHOLDER
 視覚と意識のリンクは途絶え、ただ目の前で繰り広げられる光景を、淡々と見つめ続けることしかできなかった。%K%P
 The link between my sight and consciousness had been broken, and all I could do was continually gaze at the scene unfolding before me.
 CN PLACEHOLDER
-Связь между тем, что я вижу, и сознанием, оборвалась. Всё, что я могу – смотреть на разворачивающиеся передо мной события.
+Связь между тем, что я вижу, и сознанием, оборвалась. Всё, что я могу, – смотреть на разворачивающиеся передо мной события.
 
 悲しみも憎しみも覚えず……。焦燥も絶望も無く……。%K%P
 I felt neither sadness nor anger... Neither impatience nor despair...
@@ -1251,7 +1251,7 @@ CN PLACEHOLDER
 つぐみ「私達は彼女をポッドに入れて、あとは祈るしかない」%K%P
 We've brought her to the treatment pod, so all we can do now is hope.
 CN PLACEHOLDER
-Мы донесли её до лечебного модуля. Всё, что нам остаётся – надеяться на лучшее.
+Мы донесли её до лечебного модуля. Всё, что нам остаётся, – надеяться на лучшее.
 
 優「そうだね、そういうことになる」%K%P
 Yeah, that's all we can do.
@@ -1341,7 +1341,7 @@ CN PLACEHOLDER
 優「今は信じて、待つしかないの」%K%P
 All we can do is have faith and wait.
 CN PLACEHOLDER
-Всё, что нам остаётся – верить и ждать.
+Всё, что нам остаётся, – верить и ждать.
 
 つぐみ「…………」%K%P
 .........
@@ -5581,7 +5581,7 @@ CN PLACEHOLDER
 無心に近い状態で、ただひたすらのぼり続ける、のぼり続ける、のぼり続ける……。%K%P
 It was a state almost free of thought. All I could do was climb and climb and keep climbing...
 CN PLACEHOLDER
-Это состояние... практически свободное от мыслей.%NВсё, что я делаю – взбираюсь, взбираюсь и взбираюсь...
+Это состояние... практически свободное от мыслей.%NВсё, что я делаю, – взбираюсь, взбираюсь и взбираюсь...
 
 キリキリと鋭い金属音が鼓膜を突き刺す。%K%P
 A sharp metallic sound echoed painfully in my ears.

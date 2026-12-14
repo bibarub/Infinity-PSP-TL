@@ -2426,7 +2426,7 @@ CN PLACEHOLDER
 アナログの圧力計器類だけが、まともに動いている。%K%P
 The only thing still working was the analog pressure gauge.
 CN PLACEHOLDER
-Единственное, что ещё работает – аналоговый датчик давления.
+Единственное, что ещё работает, – аналоговый датчик давления.
 
 現在の水深――６３ｍ。%K%P
 Depth—63 meters.

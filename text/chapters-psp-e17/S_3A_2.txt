@@ -1501,7 +1501,7 @@ CN PLACEHOLDER
 武「おーい！　どこ行っても構わねーけど、何かあったら、すぐ戻ってこいよー！」%K%P
 Hey, I don't care where you go, but if something happens, you come right back!
 CN PLACEHOLDER
-Эй, мне всё равно, куда ты идёшь, но если что-то случится – немедленно возвращайся!
+Эй, мне всё равно, куда ты идёшь, но если что-то случится, – немедленно возвращайся!
 
 そう呼びかける武に対して、優は右手でＯＫサインをつくって返答した。%K%P
 You shot Takeshi a thumbs up on the way out the door.

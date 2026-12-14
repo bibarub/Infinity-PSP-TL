@@ -346,7 +346,7 @@ CN PLACEHOLDER
 嫌でも溜め息をつくしかなかった。%K%P
 All I could do was sigh in frustration.
 CN PLACEHOLDER
-Всё, что я могу – вздохнуть от досады.
+Мне только и остаётся, что вздохнуть от досады.
 
 武「道理で、それじゃここに救助隊が来ないのも……？」%K%P
 That's the reason that no rescue team is coming here...?
@@ -436,7 +436,7 @@ CN PLACEHOLDER
 武「ここであったことを、マスコミを通じて洗いざらいぶちまけてやるんだ！」%K%P
 So that we can tell the media all about what's happened here, that's why!
 CN PLACEHOLDER
-Чтобы рассказать СМИ обо всём, что здесь случилось – вот почему!
+Чтобы рассказать СМИ обо всём, что здесь случилось, – вот почему!
 
 武「ライプリヒ製薬に、ひと泡吹かせてやらないと！」%K%P
 We're going to put it to Leiblich!
@@ -4812,7 +4812,7 @@ CN PLACEHOLDER
 ただ、今は、空の最後の言葉を信じるしかなかった。%K%P
 All I could do was trust her last words to me.
 CN PLACEHOLDER
-Всё, что мне осталось – верить её последним словам.
+Всё, что мне осталось, – верить её последним словам.
 
 空「…………」%K%P
 .........

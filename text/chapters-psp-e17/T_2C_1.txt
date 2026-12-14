@@ -2511,7 +2511,7 @@ CN PLACEHOLDER
 空「ほとんどどこにいても、私の姿を見る、見せることは可能なはずです」%K%P
 So, almost no matter where you are, I can be displayed.
 CN PLACEHOLDER
-Поэтому не важно, где ты находишься – я могу быть отображена.
+Поэтому не важно, где ты находишься, – я могу быть отображена.
 
 武「つまり、死角は存在しない……」%K%P
 So there are no blind spots...
@@ -2986,7 +2986,7 @@ CN PLACEHOLDER
 月の存在は、微弱な引力と、その青白い光によってしか知ることはできないのだ。%K%P
 The only way to be sure of the existence of the moon was through its small gravitational pull and its blue-white light.
 CN PLACEHOLDER
-Единственное, что подтверждает её существование – слабая гравитационная тяга и голубовато-белый свет.
+Единственное, что подтверждает её существование, – слабая гравитационная тяга и голубовато-белый свет.
 
 そう考えてみると、月も、空と同じようにはかなくて、神秘的な魅力に満ち溢れているように思えた。%K%P
 Thinking of it in that way, the mysterious charm of the moon and its transience were things that Sora shared.

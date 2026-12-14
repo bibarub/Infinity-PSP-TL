@@ -1081,7 +1081,7 @@ CN PLACEHOLDER
 武「このサンドと、上の売店の菓子しかまともな食い物はないって、お前だって知ってるだろ！」%K%P
 The only food we have to eat are these sandwiches and what's in the snack shop upstairs! You know that!
 CN PLACEHOLDER
-Единственное, что у нас есть – сэндвичи и закуски в паршивом киоске!
+Единственное, что у нас есть, – сэндвичи и закуски в паршивом киоске!
 
 少年「…………」%K%P
 .........

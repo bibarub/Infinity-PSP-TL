@@ -312,7 +312,7 @@ CN PLACEHOLDER
 空の言う通り、ＬｅＭＵの隔壁が軋んだのかもしれない。%K%P
 Probably the partitions creaking, like she said.
 CN PLACEHOLDER
-Может, всё именно так, как она и сказала, и единственное, что издаёт звуки – переборки LeMU.
+Может, всё именно так, как она и сказала, и единственное, что издаёт звуки, – переборки LeMU.
 //к этому моменту она еще даже не представилась
 
 気を取り直し、先へ進むことにする。%K%P
@@ -2768,7 +2768,7 @@ CN PLACEHOLDER
 つぐみ「関係ないでしょう、たまたまここに一緒にいるだけなんだから」%K%P
 I don't know any of you. We just happen to be stuck here together.
 CN PLACEHOLDER
-Я никого из вас не знаю. То, что мы оказались вместе – чистая случайность.
+Я никого из вас не знаю. То, что мы оказались вместе, – чистая случайность.
 
 つぐみ「そうよ、みんな関係ない……」%K%P
 Yes, we don't have any connection to each other...
@@ -3476,7 +3476,7 @@ CN PLACEHOLDER
 ココはココアとアップル、どちらにするか迷ったあげく、両方持っていった。%K%P
 After agonizing over whether to drink apple juice or cocoa, Coco finally decided on both.
 CN PLACEHOLDER
-После мучительных раздумий о том, что лучше – яблочный сок или какао – Коко в конце концов налила себе оба напитка.
+После мучительных раздумий о том, что лучше – яблочный сок или какао, – Коко в конце концов налила себе оба напитка.
 
 しかしココは飲み物そっちのけで、ピピの両前足を持って一緒にダンスを踊っている。%K%P
 But she proceeded to forget about her drinks immediately, and took hold of Pipi's front legs and started dancing around.
@@ -3702,7 +3702,7 @@ CN PLACEHOLDER
 優「ま、ひとまず、助けを待つしかないってことでしょ？」%K%P
 Well, all we can do for now is just wait for help, right?
 CN PLACEHOLDER
-Ну, всё, что мы сейчас можем делать – ждать помощь. Так?
+Ну, всё, что мы сейчас можем делать, – ждать помощь. Так?
 
 武「気安く言ってくれるじゃないか」%K%P
 You sure are taking this lightly, aren't you?
@@ -3712,7 +3712,7 @@ CN PLACEHOLDER
 優「あら、暗く重たーく絶望的なほうがいいの？」%K%P
 Oh, sorry. Would you prefer my dark, despondent, and desperate approach?
 CN PLACEHOLDER
-Ой, извини. Значит, я должна каждую секунду повторять „мы обречены, нам крышка“?
+Ой, извини. Может, мне тогда каждую секунду повторять „мы обречены, нам крышка“?
 
 武「そうは言ってない……」%K%P
 I didn't say that...

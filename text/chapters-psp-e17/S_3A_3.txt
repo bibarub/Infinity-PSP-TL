@@ -286,7 +286,7 @@ CN PLACEHOLDER
 武「ごまかすんじゃねーよ！　そのネズミってのはお前のことだろ！」%K%P
 You pathetic liar! The only rat here is you!
 CN PLACEHOLDER
-Жалкая притвора! Единственная крыса, что здесь обитает – ТЫ!
+Жалкая притвора! Единственная крыса, что здесь обитает, – ТЫ!
 
 加熱する武に対して、つぐみは至って冷静だった。%K%P
 Takeshi's fury only grew while Tsugumi stayed calm.
@@ -751,7 +751,7 @@ CN PLACEHOLDER
 気がつけば、もう部屋の中には誰もいない。%K%P
 The next thing I noticed, we were the only people left in the room.
 CN PLACEHOLDER
-Следующее, что я понял – мы оказались единственными, кто остался в комнате.
+И тут я осознал – мы оказались единственными, кто остался в комнате.
 
 ぼくと沙羅は、みんなを追って駆け出した。%K%P
 Sara and I chased after everyone.

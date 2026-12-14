@@ -2656,7 +2656,7 @@ CN PLACEHOLDER
 少年「もちろん、ここに映っているのが『ぼく自身の姿だ』って言うのは、ちゃんとわかってる」%K%P
 Of course, I understand that the person reflected in the mirror is 'me'.
 CN PLACEHOLDER
-Конечно, я понимаю, что человек, отражающийся в зеркале – „я“.
+Конечно, я понимаю, что человек, отражающийся в зеркале, – „я“.
 
 少年「だけど……なんて言うか……実感が、わかなくて……」%K%P
 But... how can I say it...? It doesn't feel real...
@@ -3256,7 +3256,7 @@ CN PLACEHOLDER
 ところが、昨夜はそうではなかった。%K%P
 The previous night's experience, however, was entirely different.
 CN PLACEHOLDER
-То, что я пережил прошлой ночью – совсем другая песня.
+То, что я пережил прошлой ночью, – совсем другая песня.
 
 ぼくは鏡の中の自分を見て、明らかに別人の顔だ、と思った。%K%P
 When I saw my own face in the mirror, I thought it was clearly a different person.
@@ -3281,7 +3281,7 @@ CN PLACEHOLDER
 ただ鏡に映ったその顔を、肯定する以外になかっただろうと思われる。%K%P
 The only choice left to me would be to accept the face I saw.
 CN PLACEHOLDER
-Единственное, что мне оставалось – принять себя таким, какой я есть.
+Единственное, что мне оставалось, – принять себя таким, какой я есть.
 
 沙羅の言葉――。%K%P
 Sara's words to me...
@@ -3506,7 +3506,7 @@ CN PLACEHOLDER
 少年「そのお父さんが最後に目撃されたのが、このＬｅＭＵの中だったんだよね？」%K%P
 You said that the last place he was seen was in LeMU, right?
 CN PLACEHOLDER
-Ты говорила, что последнее место, где его видели – LeMU, так?
+Ты говорила, что последнее место, где его видели, – LeMU, так?
 
 少年「あっ！　もしかして、優の調べものって……」%K%P
 Oh. Are you investigating that...?
@@ -5346,7 +5346,7 @@ CN PLACEHOLDER
 規則的に繰り返される呼吸の音だけが、ひっそりと響いていた。%K%P
 The only sound was her steady measured breaths.
 CN PLACEHOLDER
-Единственное, что было слышно – её ровное дыхание.
+Единственное, что было слышно, – её ровное дыхание.
 
 やがて……%K%P
 Eventually...

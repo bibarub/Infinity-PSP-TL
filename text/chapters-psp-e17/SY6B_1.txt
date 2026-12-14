@@ -955,7 +955,7 @@ CN PLACEHOLDER
 『長さ（縦）』……ひとつの概念によって表わされるもの。%K%O
 This is depicted by one concept... length.
 CN PLACEHOLDER
-Единственное, что здесь существует – длина.
+Единственное, что здесь существует, – длина.
 
 %FS▼『２次元』%FE%N
 Two-dimensional.
