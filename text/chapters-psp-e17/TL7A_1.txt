@@ -1161,7 +1161,7 @@ CN PLACEHOLDER
 俺達は、指切りをする。%K%P
 We crossed our hearts.
 CN PLACEHOLDER
-Мы дали клятву на мизинцах.
+Мы сцепили мизинцы.
 
 約束。%K%P
 Promise.
@@ -1321,17 +1321,17 @@ CN PLACEHOLDER
 忘れない。%K%P
 I swore I wouldn't forget.
 CN PLACEHOLDER
-Я клянусь, что не забуду...
+Я не забуду...
 
 絶対、忘れない。%K%P
 I swore I would never...
 CN PLACEHOLDER
-Я клянусь, что никогда не забуду...
+Ни за что не забуду...
 
 永遠に、忘れない……。%K%P
 In all eternity... forget...
 CN PLACEHOLDER
-Я буду помнить... вечно...
+Я буду помнить... всегда...
 
 周囲はいつしか深い、深い青の世界。%K%P
 All around us was a world of deep, deep blue.

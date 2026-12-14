@@ -106,7 +106,7 @@ CN PLACEHOLDER
 ぼくの指先には、あの指切りの温もりが残っている。%K%P
 The memory of that pledge remained stark in my mind.
 CN PLACEHOLDER
-Память об этой клятве не покидает меня.
+Я всё ещё чувствую тепло её мизинца.
 
 少年「あのさ、空……」%K%P
 Uh, Sora...?
@@ -121,7 +121,7 @@ CN PLACEHOLDER
 少年「悪いんだけど、ちょっとの間、優とふたりきりにさせてもらえるかな？」%K%P
 I'm sorry to ask, but could you leave me alone with You for a second?
 CN PLACEHOLDER
-Прости, но... не могла бы ты оставить нас с Ю наедине... ненадолго?
+Прости, но... не могла бы ты оставить нас с Ю ненадолго наедине?
 
 空「はい、わかりました」%K%P
 Certainly.

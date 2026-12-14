@@ -906,12 +906,12 @@ CN PLACEHOLDER
 ぼくは右手の小指を差し出す。%K%P
 I held up my hand up as if taking an oath.
 CN PLACEHOLDER
-Я вытянул вверх свою руку, словно даю клятву на Библии.
+Я протянул ей мизинец правой руки.
 
 優も右手を近づけ……けれど、そこで手をとめる。%K%P
 I approached You... but then she spoke.
 CN PLACEHOLDER
-Я подошёл поближе... но, Ю ответила...
+Ю тоже протянула руку... и замерла.
 
 優「もし……約束破ったら？」%K%P
 And what if... you break it?
@@ -941,7 +941,7 @@ CN PLACEHOLDER
 そっと、小指を絡めてくる優。%K%P
 I pointed my finger at my heart and promised You.
 CN PLACEHOLDER
-Я ухватился своим мизинцем за её.
+Ю легонько зацепила мой мизинец своим.
 
 優「こんな自信過剰な約束、聞いたこともないけど……」%K%P
 Talk about promising more than you can deliver...
@@ -951,7 +951,7 @@ CN PLACEHOLDER
 ゆびきりげんまん……%K%P
 I crossed my heart and hoped to die...
 CN PLACEHOLDER
-Это клятва на мизинцах...
+Даю слово...
 
 優「仕方ない、付き合ってあげるとしますか」%K%P
 Oh well. I suppose I'll have to trust you.
@@ -961,5 +961,5 @@ CN PLACEHOLDER
 ――ゆびきった！%K%P
 ...And stick a needle in my eye... I wouldn't break my word to You.
 CN PLACEHOLDER
-...клятва скреплена!
+...и сдержу его!
 
