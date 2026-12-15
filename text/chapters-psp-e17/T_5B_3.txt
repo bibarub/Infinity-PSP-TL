@@ -591,7 +591,7 @@ CN PLACEHOLDER
 優「そのプロテクトを解く為の鍵……レミのセキュリティロックを外せる、緊急用の最終パスワード――それを、探してるのよ」%K%P
 And so I'm hunting for the key to unlock that protection—an emergency override.
 CN PLACEHOLDER
-Ключ к снятию этой хреновы защиты... Аварийный мастер-пароль, позволяющий разблокировать LeMMIH, – вот что я ищу.
+Ключ к снятию этой хреновой защиты... Аварийный мастер-пароль, позволяющий разблокировать LeMMIH, – вот что я ищу.
 
 武「ほぅ、そうだったのか……」%K%P
 Oh, so that's what you've been up to...
