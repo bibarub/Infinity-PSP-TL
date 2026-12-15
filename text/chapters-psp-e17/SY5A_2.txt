@@ -1009,7 +1009,7 @@ CN PLACEHOLDER
 ？？「それに、あのね……」%K%P
 And anyway, I was...
 CN PLACEHOLDER
-И, всё-таки, мне...
+И ещё, ну...
 
 ？？「悔しいの……」%K%P
 ...Feeling sad...
@@ -1044,7 +1044,7 @@ CN PLACEHOLDER
 少年「あ、危ない！！」%K%P
 L-Look out!
 CN PLACEHOLDER
-Б... берегись!
+Б-берегись!
 
 ぼくはダッシュする。%K%P
 I ran toward her.

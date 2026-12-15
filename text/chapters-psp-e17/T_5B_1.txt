@@ -31,12 +31,12 @@ CN PLACEHOLDER
 定期的にスプリンクラーから散水を受けているらしく、花は瑞々しさを保っていた。%K%P
 Apparently, the flowers were watered periodically by mist from the sprinkler system, helping them maintain their freshness.
 CN PLACEHOLDER
-Очевидно, что цветы периодически поливаются из разбрызгивателей, что поддерживает их в хорошем состоянии.
+Цветы по-прежнему выглядели свежими – видимо, разбрызгиватели регулярно их поливали.
 
 空の姿は見えないが、まだセンサーのデータチェックが終わっていないと言っていたから……%K%P
 I didn't see Sora anywhere, but then again, she did say she hadn't finished checking the sensor data...
 CN PLACEHOLDER
-Соры нигде не видно, и всё же... она говорила, что не закончила проверку данных с сенсоров...
+Соры нигде не видно. Хотя она говорила, что не закончила проверку данных с сенсоров...
 
 恐らく、制御室に行ったのだろう。部屋で作業したほうが集中できるようだ。%K%P
 She had probably gone to the control room. It seemed that she could concentrate on performing operations better there.
@@ -46,7 +46,7 @@ CN PLACEHOLDER
 優は先程まで空と話していたが、今は部屋の中央の円形の舞台の上をひとり、ゆっくり廻るように歩いている。%K%P
 You, who had been talking with Sora earlier, was strolling alone around the top of the circular stage in the middle of the room.
 CN PLACEHOLDER
-Ю, что чуть раньше успела поговорить с Сорой, в одиночестве бродит вокруг верхушки круглой платформы посреди помещения.
+Ю, что чуть раньше успела поговорить с Сорой, неспешно ходит вокруг платформы в центре помещения.
 
 少年とココとピピは、水面を蹴りながら追いかけっこをしている。%K%P
 The Kid, Coco, and Pipi were playfully chasing each other through the water.
@@ -96,7 +96,7 @@ CN PLACEHOLDER
 それにしても……つぐみはまだ俺達の前に現れない。%K%P
 And at any rate... Tsugumi had yet to make an appearance that morning.
 CN PLACEHOLDER
-Да и в любом случае... Цугуми сегодня так и не объявилась.
+А Цугуми всё ещё не видно...
 
 売店には一応、サンドをひとつ残しておいた。%K%P
 Just in case, I had left a sandwich for her at the kiosk.
@@ -151,7 +151,7 @@ CN PLACEHOLDER
 俺はまだ、つぐみのことを信じきれずにいた。%K%P
 I was still unable to completely believe her.
 CN PLACEHOLDER
-Я всё ещё не могу до конца ей поверить.
+Я всё ещё слабо в это верю.
 
 なんとなく顔を合わせ辛い。%K%P
 So talking to her again would be awkward.
@@ -201,7 +201,7 @@ CN PLACEHOLDER
 ふと見ると、ココ達の追いかけっこは終了していた。%K%P
 I glanced up and noticed Coco and the others had stopped playing.
 CN PLACEHOLDER
-Вернувшись из собственных раздумий, я понял, что Коко и остальные уже не играют.
+Тут я заметил, что Коко и остальные уже не играют.
 
 （ん……？　何やってんだ、あいつ……？）%K%P
 (Huh...? What is she doing...?)
@@ -211,17 +211,17 @@ CN PLACEHOLDER
 少年が何やらハラハラした表情でココのことを眺めている。%K%P
 With a worried look on his face, the Kid was watching Coco intently.
 CN PLACEHOLDER
-Малой взволнованным взглядом внимательно следит за Коко.
+Малой почему-то с тревогой наблюдает за Коко.
 
 ピピもハラハラして見ていた。%K%P
 Pipi, too, had his eyes on her.
 CN PLACEHOLDER
-Пипи также приковал к ней свой взгляд.
+Пипи тоже с тревогой смотрит на неё.
 
 ココはおもむろに、憩いの間の４体の石像のうちひとつに近づくと、その台座に手をかけ……%K%P
 In the middle of the rest area stood four stone statues. Coco was deliberately attempting to scale one of the pedestals...
 CN PLACEHOLDER
-Посреди мини-парка стоят четыре каменные статуи. Коко неторопливо подошла к одной из них, положив руку на её пьедестал...
+Коко неторопливо подошла к одной из четырёх каменных статуй в мини-парке, ухватилась за её пьедестал...
 
 ココ「よいしょ！」%K%P
 Here I go!
@@ -246,7 +246,7 @@ CN PLACEHOLDER
 俺は、立ち尽くす少年のもとへと走り寄った。%K%P
 I ran to the Kid as he stood frozen, watching her.
 CN PLACEHOLDER
-Я подбежал к Малому. Он застыл как столбик и не сводит с неё глаз.
+Я подбежал к Малому. Он застыл столбиком и не сводит с неё глаз.
 
 ココ「うんせ、うんせっ……」%K%P
 Okay... Hmmmmmph...
@@ -281,7 +281,7 @@ CN PLACEHOLDER
 ココ「うーん……正確には、６８ｃｍ、ってとこかなぁ？」%K%P
 Let's see... To be exact, 68 centimeters higher, don't you think?
 CN PLACEHOLDER
-Так... если быть точной, на 68 сантиметров выше.
+Так... если точнее, на 68 сантиметров выше.
 
 台座の上に立ったココは、得意満面で言った。%K%P
 Perched on top of the pedestal, Coco said that while smiling triumphantly.
@@ -336,7 +336,7 @@ CN PLACEHOLDER
 ココ「背中が寂しいかなぁ、と思ったの」%K%P
 I kind of thought its back looked lonely.
 CN PLACEHOLDER
-Я подумала, что её спина какая-то пустая.
+Я подумала, что ей на спинке чего-то не хватает.
 
 石像の背を、ココは小さな手の平でいたわるように撫でた。%K%P
 Coco stroked the statue's back sympathetically with her tiny hand.
@@ -411,7 +411,7 @@ CN PLACEHOLDER
 ごりごりごり……。%K%P
 Cut, cut, carve, carve...
 CN PLACEHOLDER
-Цап, цап, царап, царап...
+Цап-царап, цап-царап...
 
 みるみる、背中は傷だらけになっていく。%K%P
 And within moments, the back of the statue was covered with gashes.
@@ -436,7 +436,7 @@ CN PLACEHOLDER
 寂しいと言って、彼女は傷をつける……。%K%P
 First, she said the back looked “lonely”, and then she started gouging it.
 CN PLACEHOLDER
-Сначала она сказала, что спина статуи выглядит «скучно», затем стала долбить её.
+Сначала говорит, что на спине статуи «чего-то не хватает», а затем берёт и царапает её...
 
 しばし、俺と少年はココの姿をぼんやりと見つめる。%K%P
 For a while, the Kid and I just gazed at her with our jaws dropped.
@@ -506,7 +506,7 @@ CN PLACEHOLDER
 ココ「それに、あのね……」%K%P
 And anyway, I was...
 CN PLACEHOLDER
-И, всё-таки, мне...
+И ещё, ну...
 
 ココ「悔しいの……」%K%P
 ...Feeling sad...
@@ -541,7 +541,7 @@ CN PLACEHOLDER
 ココ「今日まで誰も助けに来てくれないってことは、ココ達、見捨てられちゃったってことでしょ？」%K%P
 Well, nobody's coming to rescue us, right? We've been abandoned.
 CN PLACEHOLDER
-Нас ведь никто не спасёт? Мы никому не нужны. Нас бросили.
+Раз до сих пор никто не пришёл нас спасать, значит, нас бросили, да?
 
 ココ「だから、ちょっとイタズラしてやれぇ〜って、そう思って♪」%K%P
 So what harm is there in wrecking the place a little〜
@@ -596,7 +596,7 @@ CN PLACEHOLDER
 ココ「で、こっちがピピとチャミ」%K%P
 And look, this is Pipi and Chami.
 CN PLACEHOLDER
-Смотри, а это Пипи с Чами.
+А вот это Пипи с Чами.
 
 よく見ると、人間の形をした傷のそばに、見たこともない獣の姿がふたつ、刻み込まれていた。%K%P
 Looking more carefully, I could see two unusual animal figures beside the human forms.
@@ -716,7 +716,7 @@ CN PLACEHOLDER
 少年「あ、危ない！！」%K%P
 L-Look out!
 CN PLACEHOLDER
-Б... берегись!
+Б-берегись!
 
 咄嗟に少年が後ろから、ココの身体を支えた。%K%P
 Without hesitating, the Kid jumped forward, steadying her body.
@@ -771,7 +771,7 @@ CN PLACEHOLDER
 ココ「はい。ドライバー、１個貸したげる」%K%P
 Okay? Here's one of my screwdrivers.
 CN PLACEHOLDER
-Вот. Держи одну из отвёрток.
+Вот. Держи отвёртку.
 
 少年「あ、うん。サンキュー……」%K%P
 Well okay. Thanks...
@@ -856,7 +856,7 @@ CN PLACEHOLDER
 ここに閉じ込められた６人と２匹の像が、そこに傷として残った。%K%P
 What was left in the stone was the carved images of six people and two animals.
 CN PLACEHOLDER
-На статуе остались изображения шестерых людей и двух животных.
+На статуе появились изображения шестерых людей и двух животных.
 
 それは俺達がここに存在したことの、確かな証だった。%K%P
 It was evidence of our existence.
