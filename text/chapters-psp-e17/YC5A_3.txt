@@ -806,12 +806,12 @@ CN PLACEHOLDER
 白いゴンドラの上。%K%P
 Inside the white gondola.
 CN PLACEHOLDER
-Внутри белой гондолы...
+Внутри белой гондолы.
 
 俺の身体に、つぐみの身体が覆い被さっている。%K%P
 Tsugumi's body was covering mine.
 CN PLACEHOLDER
-...тело Цугуми на моём.
+Цугуми лежит на мне, накрыв меня всем телом.
 
 彼女の息吹を感じる。%K%P
 I felt her breath.
@@ -831,7 +831,7 @@ CN PLACEHOLDER
 彼女の首筋から、何かが香っていた。%K%P
 A fragrant smell wafted from her neck.
 CN PLACEHOLDER
-Её запах.
+От её шеи исходит какой-то аромат.
 
 ジャコウの匂い。%K%P
 A musky smell.
@@ -1216,7 +1216,7 @@ CN PLACEHOLDER
 俺はつぐみを求め、つぐみは俺を求めた。%K%P
 I wanted Tsugumi, and she wanted me.
 CN PLACEHOLDER
-Я хотел Цугуми, и Цугуми хотела меня
+Я хотел Цугуми, и Цугуми хотела меня.
 
 つぐみは俺のすべてを受け入れ、俺はつぐみのすべてを受け入れた。%K%P
 She accepted all of me, and I accepted all of her.
