@@ -1131,17 +1131,17 @@ CN PLACEHOLDER
 真剣だった。%K%P
 Her eyes were serious.
 CN PLACEHOLDER
-Серьёзный взгляд.
+Она была совершенно серьёзна.
 
 偽りではない。%K%P
 With no sign of mischief in them.
 CN PLACEHOLDER
-Без малейшего намёка на злость.
+Никакого притворства.
 
 どういう話であれ、これは聞くしかあるまい……。%K%P
 Whatever the consequences, I had to listen...
 CN PLACEHOLDER
-Чем бы это ни кончилось, мне придётся выслушать...
+О чём бы она ни хотела рассказать, придётся выслушать...
 
 つぐみ「１２年前――」%K%P
 Twelve years ago...
@@ -1161,12 +1161,12 @@ CN PLACEHOLDER
 つぐみ「私は感染した」%K%P
 I was infected.
 CN PLACEHOLDER
-Меня заразили.
+Я заразилась.
 
 つぐみ「とある、ウイルスに……感染した……」%K%P
 ...I was infected with a virus...
 CN PLACEHOLDER
-Заразили... вирусом...
+Заразилась... вирусом...
 
 つぐみ「そう、２００５年。１２年前」%K%P
 Yes, 2005. Twelve years ago.
@@ -1241,7 +1241,7 @@ CN PLACEHOLDER
 つぐみ「私は２４年前――１９９３年の７月に生まれたの」%K%P
 You see... I was born 24 years ago. In July of 1993.
 CN PLACEHOLDER
-Я родилась 24 года назад. В июле 1993-го, понимаешь?
+Я родилась 24 года назад. В июле 1993-го.
 
 俺はまじまじと、つぐみの顔を見つめた。%K%P
 I scrutinized Tsugumi's face.
@@ -1256,12 +1256,12 @@ CN PLACEHOLDER
 けれど、彼女は嘘をついていたわけではなかった。%K%P
 But then again, I knew she wasn't lying.
 CN PLACEHOLDER
-И всё же я знаю, что Цугуми говорит правду.
+Хотя я не могу сказать, что она меня пытается обмануть.
 
 自分の年齢について、彼女はひと言も触れたことはない。%K%P
 We had never touched upon the subject of her age.
 CN PLACEHOLDER
-Тем более, раньше темы её возраста никто не затрагивал.
+Тем более, раньше тему её возраста никто не затрагивал.
 
 ただ俺が勝手に『高校生ぐらいだろう』と推測していただけで……。%K%P
 But I had assumed her to be a high school student at most.
@@ -1281,7 +1281,7 @@ CN PLACEHOLDER
 俺より３つも歳上だったとは。%K%P
 To think... she was three years older than me...
 CN PLACEHOLDER
-Если подумать... она на три года старше меня...
+Подумать только... она на целых три года старше меня...
 
 つぐみ「ねぇ？　あなたはどこにいるの？」%K%P
 Takeshi, where are you?
@@ -1301,12 +1301,12 @@ CN PLACEHOLDER
 つぐみ「ここって、どこ？」%K%P
 Yeah, but where is here?
 CN PLACEHOLDER
-Да, но... где здесь?
+А „здесь“ – это где именно?
 
 武「だから、ここはここだよ」%K%P
 You know, here is 'here', right?
 CN PLACEHOLDER
-Ну, здесь значит „здесь“... разве нет?
+Ну, здесь значит „здесь“...
 
 俺は自分の胸を手の平で叩いた。%K%P
 I beat the palm of my hand against my chest.
@@ -1331,7 +1331,7 @@ CN PLACEHOLDER
 その瞳には、妖しい光が宿っている。%K%P
 In her eyes, I could see something like a distant light.
 CN PLACEHOLDER
-В её глазах проступило нечто, похожее на далёкий свет.
+В её глазах горит какой-то загадочный огонёк.
 
 唇から、滑らかな舌先が少しだけ覗くのが見えた。%K%P
 I could just glimpse the tip of her tongue, wet and smooth.
@@ -1356,7 +1356,7 @@ CN PLACEHOLDER
 つぐみ「じゃあ、その切り取られた爪に、あなたはいる？」%K%P
 Well then, is the nail that's been cut away still you?
 CN PLACEHOLDER
-Тогда, ноготь что отрезают, это всё ещё ты?
+Тогда скажи, в том кусочке ногтя, который ты состриг, есть ты?
 
 武「は？」%K%P
 What do you mean?
@@ -1366,7 +1366,7 @@ CN PLACEHOLDER
 つぐみ「爪に、あなたはいるの？」%K%P
 I mean, are you there in the nail?
 CN PLACEHOLDER
-То есть ты в нём есть?
+Ты есть в этом ногте?
 
 武「いや……俺の肉体を離れたら、それはもう俺じゃないよ」%K%P
 No... I guess once it's gone from my body, it's not me anymore.
@@ -1411,7 +1411,7 @@ CN PLACEHOLDER
 指先に摘まんだ髪の毛を、つぐみはひらひらと振ってみせた。%K%P
 Tsugumi held the hair up, waving it around.
 CN PLACEHOLDER
-С этими словами она помахала ими перед моим носом.
+Она помахала ими передо мной.
 
 武「う〜ん、微妙だな」%K%P
 Hmm... That's tough.
@@ -1461,12 +1461,12 @@ CN PLACEHOLDER
 白いゴンドラの上。%K%P
 Inside the white gondola.
 CN PLACEHOLDER
-Внутри белой гондолы...
+Цугуми лежит на мне, накрыв меня всем телом.
 
 俺の身体に、つぐみの身体は覆い被さっている。%K%P
 Tsugumi's body was covering mine.
 CN PLACEHOLDER
-...тело Цугуми на моём.
+Внутри белой гондолы.
 
 彼女の息吹を感じる。%K%P
 I felt her breath.
@@ -1506,7 +1506,7 @@ CN PLACEHOLDER
 つぐみはじっと、俺のことを見つめながら続ける。%K%P
 Gazing intensely at me, Tsugumi continued shooting me questions.
 CN PLACEHOLDER
-Пристально глядя на меня, Цугуми продолжила свой допрос, теперь уже с пристрастием.
+Цугуми продолжает задавать вопросы, не отрывая от меня взгляда.
 
 武「…………」%K%P
 .........
@@ -1541,7 +1541,7 @@ CN PLACEHOLDER
 目を見開きながら、つぐみはその手で俺の首を掴まえる。%K%P
 Still gazing at me, she moved her hands and put them on my neck.
 CN PLACEHOLDER
-Широко раскрыв глаза, Цугуми протянула свои руки к моей шее.
+Широко раскрыв глаза, Цугуми обхватила руками мою шею.
 
 このまま、俺は狩られるのではないか。%K%P
 It felt like I was being hunted.
@@ -1551,7 +1551,7 @@ CN PLACEHOLDER
 そのような錯覚さえ起こす。%K%P
 The illusion was intense.
 CN PLACEHOLDER
-Столь чёткая иллюзия.
+Такое ощущение у меня возникло.
 
 彼女は俺を見た。%K%P
 She looked straight at me.
@@ -1561,7 +1561,7 @@ CN PLACEHOLDER
 目を逸らすことはできない。%K%P
 I couldn't shake myself away from her gaze.
 CN PLACEHOLDER
-Я не могу избавиться от её взгляда.
+Я не могу отвести взгляд.
 
 俺は、彼女の瞳の奥をじっと見つめた。%K%P
 I peered deeply into her eyes.
@@ -1571,12 +1571,12 @@ CN PLACEHOLDER
 このまま吸い込まれてしまうのではないか。%K%P
 I felt like I was being sucked inside her.
 CN PLACEHOLDER
-Меня затягивает в них, словно в колдовское озеро.
+Ещё немного – и меня затянет в их глубину.
 
 奥底に光を宿した瞳。%K%P
 ...Those eyes, full of that distant light.
 CN PLACEHOLDER
-...в озеро, сияющее далёким-далёким светом.
+Глаза, таящие в своих глубинах свет.
 
 この光の源は、いったいどこにあるというのか……。%K%P
 I wondered where the light originated from...
@@ -1596,7 +1596,7 @@ CN PLACEHOLDER
 武「どこに、いるんだろう？」%K%P
 ...Where am I?
 CN PLACEHOLDER
-...где я?
+...Где я?
 
 俺――倉成武は、誕生した瞬間から、ひとつの個体として、線形な、連続的な繋がりを保ちながら存在し続けてきた。%T030%K%N
 Me... Kuranari Takeshi. Since the moment I was born, I had existed as one person. One continuous, linear, cohesive individual.
@@ -1611,17 +1611,17 @@ CN PLACEHOLDER
 アルバムに載っている赤ん坊の俺も、小学校の運動会で走っている俺も、そして、ここにいる俺も……同じ『倉成武』という個体である。%K%O
 The “me” as a baby in the photo album, the “me” running around in elementary school, and finally, the “me” sitting there... they were all the same organism called “Kuranari Takeshi”.
 CN PLACEHOLDER
-«Я», что ребёнок в фотоальбоме; «я», валяющий дурака в началке; и, наконец, «я», что едет в этой гондоле... все они – один и тот же организм по имени «Куранари Такэси».
+И «я», младенец на фото в альбоме, и «я», что носится на спортивном фестивале в началке, и, наконец, «я», что сейчас прямо здесь... все они – один и тот же человек – Куранари Такэси.
 
 しかし、その実体はどこに存在するのか？%T030%K%N
 So where exactly did the entity called “me” exist?
 CN PLACEHOLDER
-Тогда... где же обитель сущности, именуемой «я»?
+Но где же находится то, что делает меня мной?
 
 大昔の人は、それはハート、つまり心臓に宿ると信じていた。%T030%K%N
 In the past, people thought the soul existed in a person's heart.
 CN PLACEHOLDER
-В былые времена люди думали, что душа живёт в сердце.
+В древности люди верили, что наше «я» обитает в сердце.
 
 デカルトは、脳内の松果体に魂の座があると言った。%K%O
 Descartes believed the soul inhabited the pineal gland in the brain.
@@ -1721,17 +1721,17 @@ CN PLACEHOLDER
 つぐみ「あなたはただの概念、だから」%K%P
 All you are is a concept.
 CN PLACEHOLDER
-Ты всего лишь понятие.
+Ведь ты всего лишь концепция.
 
 武「概念？」%K%P
 A concept?
 CN PLACEHOLDER
-Понятие?
+Концепция?
 
 つぐみ「情報――ソフトウェアと言ってもいいかもしれない」%K%P
 You are just a packet of information... 'software'.
 CN PLACEHOLDER
-Ты просто набор данных... „программа“.
+Информация... или даже программа.
 
 つぐみ「ＣＤに焼かれた情報に、実体はある？」%K%P
 The information written on a CD has no physical body, right?
@@ -1741,12 +1741,12 @@ CN PLACEHOLDER
 つぐみ「ＣＤは、ただのプラスチック、ポリカーボネイトという物質の塊」%K%P
 The CD itself is just plastic, a hard mass of polycarbonate.
 CN PLACEHOLDER
-Диск – это просто кусок пластика, твёрдое поликарбонатное тело.
+Диск – это просто кусок пластика, вещества под названием поликарбонат.
 
 つぐみ「それは、情報とはなんの関連もない」%K%P
 But that mass has nothing to do with the information it holds.
 CN PLACEHOLDER
-Но это тело не имеет ничего общего с информацией, что на нём записана.
+Но это вещество не имеет никакого отношения к информации.
 
 つぐみ「情報の実体なんかであるはずもない」%K%P
 Information can't have a physical body. That's impossible.
@@ -1761,12 +1761,12 @@ CN PLACEHOLDER
 つぐみ「ただ専用のアプリケーションを用いることによってのみ、情報は具現化される」%K%P
 The embodiment of information only takes place through its application.
 CN PLACEHOLDER
-Воплощение информации происходит только при её выполнении.
+Лишь с помощью специальной программы информация обретает конкретную форму.
 
 つぐみ「しかし、具現化されたその情報の形さえ、本質ではない」%K%P
 However, the embodied information itself has no actual body.
 CN PLACEHOLDER
-Однако воплощённая информация сама по себе не имеет тела.
+Однако даже эта форма не является сущностью этой информации.
 
 つぐみ「本質は、情報、それ自体を指すのだから……」%K%P
 The essence of information is the information itself...
@@ -1781,17 +1781,17 @@ CN PLACEHOLDER
 つぐみ「武も同じ」%K%P
 Takeshi, it's the same for you.
 CN PLACEHOLDER
-Такэси, и ты – не исключение.
+И ты, Такэси, – не исключение.
 
 つぐみ「武という本質に、実体はない」%K%P
 There is no physical substance to your 'essence'.
 CN PLACEHOLDER
-Твоя „сущность“ не имеет физической субстанции.
+Твоя „сущность“ не имеет материальной формы.
 
 つぐみ「なぜなら『倉成武』という人間の本質は、ただの概念、情報、ソフトウェアに過ぎない」%K%P
 Instead, the human called 'Kuranari Takeshi' is no more than a concept, information, software.
 CN PLACEHOLDER
-Человек, что зовётся „Куранари Такэси“ – не что иное, как концепт, информация, программа.
+Человек по имени „Куранари Такэси“ – не что иное, как концепт, информация, программа.
 
 つぐみ「それは肉体というハードによってのみ、再現される」%K%P
 And that essence is realized only through your body, the hardware.
@@ -1921,7 +1921,7 @@ CN PLACEHOLDER
 つぐみ「私の免疫機能、並びに代謝効率は、著しく能力向上し……」%K%P
 My immune system and my metabolic rate were remarkably improved...
 CN PLACEHOLDER
-Мои иммунная система и уровень обмена веществ значительно улучшились...
+Мой иммунитет значительно усилился, а эффективность обмена веществ возросла...
 
 つぐみ「テロメアは回復し続けるようになった……」%K%P
 My telomeres began to regenerate themselves...
@@ -1956,7 +1956,7 @@ CN PLACEHOLDER
 『免疫機能並びに代謝効率は著しく能力向上し』%K%P
 “Highly improved immune system and increased metabolic efficiency”.
 CN PLACEHOLDER
-«Имунная система и уровень обмена веществ значительно улучшились.»
+«Мой иммунитет значительно усилился, а эффективность обмена веществ возросла.»
 
 『テロメアは回復し続ける』%K%P
 “Telomeres that continue to rejuvenate”.
@@ -1976,12 +1976,12 @@ CN PLACEHOLDER
 身体が順調にエネルギーを消費し続けられる間は死なない。%K%P
 As long as her body had the energy to continue, it would not die.
 CN PLACEHOLDER
-Пока в её теле будет достаточно энергии, оно не умрёт.
+Пока её организм способен нормально расходовать энергию, она не умрёт.
 
 自らの生命力を機能として維持できる限りは決して死ぬことがない。%K%P
 As long as she continued to have the will to live, her body would be sustained forever.
 CN PLACEHOLDER
-Пока у неё будет желание жить...
+Пока её тело способно поддерживать свои жизненные функции, она никогда не умрёт.
 
 半永久的に死は訪れない。%K%P
 Semi-eternal life.
@@ -2001,12 +2001,12 @@ CN PLACEHOLDER
 生命は何故、老いるのか……それは、自らの消耗と機能低下による変質を避ける為のはずだ。%K%P
 Why did living creatures age...? Essentially, it was to protect against exhaustion and deterioration of function.
 CN PLACEHOLDER
-Почему вообще стареют живые существа?%K%PПо существу, это природный механизм защиты от перенаселения и вырождения.
+Почему живые существа стареют?%K%PВероятно, чтобы избежать пагубных изменений, вызванных износом организма и снижением его функциональности.
 
 世代を変えて生命が継承されていくのは、その為のはずだ。%K%P
 The life cycle needed aging so it could have succession and renewal through subsequent generations.
 CN PLACEHOLDER
-Без старения не было бы смены поколений и обновления генофонда.
+Должно быть, именно поэтому жизнь продолжается из поколения в поколение.
 
 俺は、思わず笑い出していた。%K%P
 I couldn't help but laugh.
@@ -2056,7 +2056,7 @@ CN PLACEHOLDER
 武「当たり前だろ？　そんなバカバカしい話」%K%P
 What else would you expect? Crazy talk like that.
 CN PLACEHOLDER
-Интересно, а чего ты ожидала? Тем более, заводя столь безумный разговор.
+А ты чего ожидала? Кто вообще поверит в такую чушь...
 
 つぐみ「なんだ、武……」%K%P
 Well, Takeshi...
@@ -2081,17 +2081,17 @@ CN PLACEHOLDER
 滑らかな太腿のライン。%K%P
 And a glimpse of her sleek thighs.
 CN PLACEHOLDER
-Я мельком взглянул на её гладкие голени.
+Плавные очертания её бёдер.
 
 瑞々しく、すべやかな肌。%K%P
 Her clean satin skin.
 CN PLACEHOLDER
-На глянец её кожи.
+Свежая, шелковистая кожа.
 
 ――傷跡。%K%P
 ...And a scar.
 CN PLACEHOLDER
-...и на шрам.
+...Шрам.
 
 武「えっ！？」%K%P
 What the...?
