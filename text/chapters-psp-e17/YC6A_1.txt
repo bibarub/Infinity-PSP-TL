@@ -2521,7 +2521,7 @@ CN PLACEHOLDER
 武「『免疫機能並びに代謝効率はいちじるしく向上し……テロメアは……回復し続ける……』」%K%P
 'The functioning of your immune system and metabolic efficiency are remarkable... and your telomeres... never stop regenerating.'
 CN PLACEHOLDER
-„Мои иммунная система и уровень обмена веществ значительно улучшились. Мои теломеры стали самовоспроизводиться“.
+„Мой иммунитет значительно усилился, а эффективность обмена веществ возросла. Мои теломеры стали самовоспроизводиться“.
 
 武「つまり……」%K%P
 Meaning...

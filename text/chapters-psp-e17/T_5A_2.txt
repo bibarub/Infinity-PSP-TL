@@ -1306,12 +1306,12 @@ CN PLACEHOLDER
 白いゴンドラの上。%K%P
 Inside the white gondola.
 CN PLACEHOLDER
-Цугуми лежит на мне, накрыв меня всем телом.
+Внутри белой гондолы.
 
 俺の身体に、つぐみの身体は覆い被さっている。%K%P
 Tsugumi's body was covering mine.
 CN PLACEHOLDER
-Внутри белой гондолы.
+Цугуми лежит на мне, накрыв меня всем телом.
 
 彼女の息吹を感じる。%K%P
 I felt her breath.
@@ -1456,7 +1456,7 @@ CN PLACEHOLDER
 アルバムに載っている赤ん坊の俺も、小学校の運動会で走っている俺も、そして、ここにいる俺も……同じ『倉成武』という個体である。%K%O
 The “me” as a baby in the photo album, the “me” running around in elementary school, and finally, the “me” sitting there... they were all the same organism called “Kuranari Takeshi”.
 CN PLACEHOLDER
-И «я», младенец на фото в альбоме, и «я», что носится на спортивном фестивале в началке, и, наконец, «я», что сейчас прямо здесь... все они – один и тот же человек – Куранари Такэси.
+И «я», младенец на фото в альбоме, и «я», что принял участие в забеге на фестивале в началке, и, наконец, «я», что сейчас прямо здесь... все они – один и тот же человек – Куранари Такэси.
 
 しかし、その実体はどこに存在するのか？%T030%K%N
 So where exactly did the entity called “me” exist?
@@ -1586,7 +1586,7 @@ CN PLACEHOLDER
 つぐみ「あなたはただの概念、だから」%K%P
 All you are is a concept.
 CN PLACEHOLDER
-Ведь ты всего лишь концепция.
+Ведь ты всего лишь понятие.
 
 武「…………？」%K%P
 .........?
@@ -1656,7 +1656,7 @@ CN PLACEHOLDER
 つぐみ「なぜなら『倉成武』という人間の本質は、ただの概念、情報、ソフトウェアに過ぎない」%K%P
 Instead, the human called 'Kuranari Takeshi' is no more than a concept, information, software.
 CN PLACEHOLDER
-Человек по имени „Куранари Такэси“ – не что иное, как концепт, информация, программа.
+Сущность человека по имени „Куранари Такэси“ – всего лишь понятие, информация, программа.
 
 つぐみ「それは肉体というハードによってのみ、再現される」%K%P
 And that essence is realized only through your body, the hardware.

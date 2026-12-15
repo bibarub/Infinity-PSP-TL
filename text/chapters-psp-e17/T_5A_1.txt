@@ -1256,12 +1256,12 @@ CN PLACEHOLDER
 けれど、彼女は嘘をついていたわけではなかった。%K%P
 But then again, I knew she wasn't lying.
 CN PLACEHOLDER
-Хотя я не могу сказать, что она меня пытается обмануть.
+Впрочем, она ведь меня и не обманывала.
 
 自分の年齢について、彼女はひと言も触れたことはない。%K%P
 We had never touched upon the subject of her age.
 CN PLACEHOLDER
-Тем более, раньше тему её возраста никто не затрагивал.
+Ведь о своём возрасте она ни разу и словом не обмолвилась.
 
 ただ俺が勝手に『高校生ぐらいだろう』と推測していただけで……。%K%P
 But I had assumed her to be a high school student at most.
@@ -1461,12 +1461,12 @@ CN PLACEHOLDER
 白いゴンドラの上。%K%P
 Inside the white gondola.
 CN PLACEHOLDER
-Цугуми лежит на мне, накрыв меня всем телом.
+Внутри белой гондолы.
 
 俺の身体に、つぐみの身体は覆い被さっている。%K%P
 Tsugumi's body was covering mine.
 CN PLACEHOLDER
-Внутри белой гондолы.
+Цугуми лежит на мне, накрыв меня всем телом.
 
 彼女の息吹を感じる。%K%P
 I felt her breath.
@@ -1611,7 +1611,7 @@ CN PLACEHOLDER
 アルバムに載っている赤ん坊の俺も、小学校の運動会で走っている俺も、そして、ここにいる俺も……同じ『倉成武』という個体である。%K%O
 The “me” as a baby in the photo album, the “me” running around in elementary school, and finally, the “me” sitting there... they were all the same organism called “Kuranari Takeshi”.
 CN PLACEHOLDER
-И «я», младенец на фото в альбоме, и «я», что носится на спортивном фестивале в началке, и, наконец, «я», что сейчас прямо здесь... все они – один и тот же человек – Куранари Такэси.
+И «я», младенец на фото в альбоме, и «я», что принял участие в забеге на фестивале в началке, и, наконец, «я», что сейчас прямо здесь... все они – один и тот же человек – Куранари Такэси.
 
 しかし、その実体はどこに存在するのか？%T030%K%N
 So where exactly did the entity called “me” exist?
@@ -1721,12 +1721,12 @@ CN PLACEHOLDER
 つぐみ「あなたはただの概念、だから」%K%P
 All you are is a concept.
 CN PLACEHOLDER
-Ведь ты всего лишь концепция.
+Ведь ты всего лишь понятие.
 
 武「概念？」%K%P
 A concept?
 CN PLACEHOLDER
-Концепция?
+Понятие?
 
 つぐみ「情報――ソフトウェアと言ってもいいかもしれない」%K%P
 You are just a packet of information... 'software'.
@@ -1791,7 +1791,7 @@ CN PLACEHOLDER
 つぐみ「なぜなら『倉成武』という人間の本質は、ただの概念、情報、ソフトウェアに過ぎない」%K%P
 Instead, the human called 'Kuranari Takeshi' is no more than a concept, information, software.
 CN PLACEHOLDER
-Человек по имени „Куранари Такэси“ – не что иное, как концепт, информация, программа.
+Сущность человека по имени „Куранари Такэси“ – всего лишь понятие, информация, программа.
 
 つぐみ「それは肉体というハードによってのみ、再現される」%K%P
 And that essence is realized only through your body, the hardware.
@@ -1846,12 +1846,12 @@ CN PLACEHOLDER
 つぐみ「そのウイルスのおかげで、ウイルスのせいで……」%K%P
 Because of that virus... The virus...
 CN PLACEHOLDER
-Этот вирус... он...
+Благодаря этому вирусу... Нет, из-за него...
 
 つぐみ「私の遺伝子のコードは書き換えられてしまった」%K%P
 It rewrote my genetic code.
 CN PLACEHOLDER
-Перезаписал мой генетический код.
+...мой генетический код был переписан.
 
 武「遺伝子の、コード？」%K%P
 What? Your genetic code?
@@ -2076,7 +2076,7 @@ CN PLACEHOLDER
 はだけた着衣の向こうに、白い下着が覗いていた。%K%P
 Her disheveled clothes showed just a peek of her legs.
 CN PLACEHOLDER
-Через её растрёпанную одежду виднеются её ноги.
+Из-под задравшейся одежды выглядывало белое бельё.
 
 滑らかな太腿のライン。%K%P
 And a glimpse of her sleek thighs.
