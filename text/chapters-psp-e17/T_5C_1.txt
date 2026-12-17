@@ -11,7 +11,7 @@ CN PLACEHOLDER
 それから全員、揃って憩いの間に移動する。%K%P
 Everyone moved with them to the rest area.
 CN PLACEHOLDER
-Все вместе мы пошли с ними в мини-парк.
+Все вместе мы пошли в мини-парк.
 
 中央の円形の舞台に集まり、そこで食事をすることになった。%K%P
 We gathered on the circular stage in the center of the room and began eating.
@@ -391,7 +391,7 @@ CN PLACEHOLDER
 あれから、吹っ切れたのだろうか？%K%P
 I wondered if she had resolved her feelings.
 CN PLACEHOLDER
-Может, после того раза ей таки отпустило?
+Может, после того раза её таки отпустило?
 
 だとしたら、俺も彼女の話を聞いた甲斐があったというものだ。%K%P
 If that was the case, then it seemed like talking with her had been the right thing to do.
@@ -431,7 +431,7 @@ CN PLACEHOLDER
 あの夜のことは、すっかり忘れてしまったのだろうか。%K%P
 Had she totally forgotten about the events of the other night? I had to wonder.
 CN PLACEHOLDER
-Неужели она совершенно забыла, что произошло между нами прошлой ночи?
+Неужели она совершенно забыла, что произошло между нами прошлой ночью?
 
 （まぁ、気にしてないのなら、いいか……）%K%P
 (Well, if she doesn't care, then I suppose that's best...)
@@ -1391,7 +1391,7 @@ CN PLACEHOLDER
 少年は俺を見て、小さくなって震えていた。%K%P
 The Kid looked up at me, all hunched up and trembling.
 CN PLACEHOLDER
-Малой посмотрел на меня. Он весь съёжился и дрожит. 
+Малой посмотрел на меня. Он весь съёжился и дрожит.
 
 そんな奴を殴ろうとした俺自身も哀れだ。%K%P
 I was disappointed in myself for having tried to hit someone like him.
@@ -1476,7 +1476,7 @@ CN PLACEHOLDER
 少年「みんな、同じじゃないんだ」%K%P
 We're not all the same.
 CN PLACEHOLDER
-Мы слишком разные...
+Мы же все разные.
 
 少年「ぼくには、無理だ……」%K%P
 I can't do it...
@@ -1531,7 +1531,7 @@ CN PLACEHOLDER
 少年がそれを言うことの辛さだって、わかっていたつもりだった。%K%P
 I knew how hard it would be for him to say.
 CN PLACEHOLDER
-Я знаю, КАК тяжело для него будет сказать такое.
+Я знаю, как тяжело для него будет сказать такое.
 
 俺だって、そんなに強くなかったのだ。%K%P
 Even I wasn't that strong.
@@ -1636,7 +1636,7 @@ CN PLACEHOLDER
 空は穏やかに、微笑を作りながら言った。%K%P
 Sora smiled slightly as she said that.
 CN PLACEHOLDER
-Сока сказала это спокойно, с лёгкой улыбкой.
+Сора сказала это спокойно, с лёгкой улыбкой.
 
 空「だから、あんなことをつい、してしまっただけで……そうですよね？」%K%P
 He really didn't mean it... Okay?
@@ -2146,7 +2146,7 @@ CN PLACEHOLDER
 天井のパネルラインの隙間のノズルから、水が噴き出していた。%K%P
 Water was blowing out of nozzles in the crevice between panel lines on the ceiling.
 CN PLACEHOLDER
-Вода бурным потоком сочится из сопел между панелями потолка.
+Из сопел между панелями потолка хлещет вода.
 
 水位はほんの僅かずつだが、上昇しつつあった。%K%P
 The water level was rising, a little at a time, but still noticeably.
@@ -2206,7 +2206,7 @@ CN PLACEHOLDER
 武「見ればわかるだろ？　この状況が！」%K%P
 Can't you tell? This situation is...!
 CN PLACEHOLDER
-Может сама скажешь, что не так?!
+Ты что, сама не видишь, что здесь творится?!
 
 空「…………？」%K%P
 ...?
@@ -2221,7 +2221,7 @@ CN PLACEHOLDER
 ミリ単位にも満たないセンサー・アイが、光を反射していた。%K%P
 The sensor eyes, probably not even a millimeter large, were flashing light.
 CN PLACEHOLDER
-Сенсорные глаза, диаметром не более миллиметра, моргают светодиодами.
+В крошечных глазках сенсоров размером меньше миллиметра отражался свет.
 
 空「…………」%K%P
 .........
@@ -2236,12 +2236,12 @@ CN PLACEHOLDER
 武「お、おい、まさか……わからないのか、空？」%K%P
 Hey, come on... Don't tell me you don't understand, Sora?
 CN PLACEHOLDER
-Х-Хорош придуриваться... Сора, не говори, будто не понимаешь...
+Х-хорош придуриваться... Сора, не говори, будто не понимаешь...
 
 空はじっと、俺の様子を観察している……。%K%P
 Sora was observing the situation leisurely...
 CN PLACEHOLDER
-Сора лишь отвлечённо наблюдает за ситуацией...
+Сора пристально наблюдает за мной...
 
 空「どうか……したんですか？」%K%P
 Is... something wrong?
@@ -2271,17 +2271,17 @@ CN PLACEHOLDER
 水密扉はレミが自動で閉めていて、開ける為のパネルがそこになかった。%K%P
 Looking around, I couldn't find one of the panels used to automatically open and close the watertight doors.
 CN PLACEHOLDER
-Приглядевшись, я не заметил ни одной панели для экстренного открытия и закрытия водоупорной двери.
+LeMMIH автоматически закрыла водоупорную дверь, а панели, чтобы её открыть, рядом не было.
 
 スプリンクラーの勢いは衰えるどころか、より強さを増しているようだった。%K%P
 The sprinklers seemed to be even increasing their output, if that was possible.
 CN PLACEHOLDER
-Кажется, будто разбрызгиватели усилили напор воды, если такое вообще возможно.
+Вода из разбрызгивателей била, кажется, ещё сильнее.
 
 水煙で辺りがよく見えない。%K%P
 It was hard to see anything because of the mist.
 CN PLACEHOLDER
-Из-за тумана, стало практически ничего не видно.
+За пеленой брызг почти ничего не видно.
 
 武「空……」%K%P
 Sora...
@@ -2336,7 +2336,7 @@ CN PLACEHOLDER
 空「私は有機物を摂取する必要がありません」%K%P
 I have no need to consume organic matter.
 CN PLACEHOLDER
-Мне не нужно уничтожать органические формы жизни.
+Мне не нужно потреблять органические вещества.
 
 空「生命を維持する為に食事をとることは、ありません」%K%P
 It is unnecessary for me to eat to continue life.
@@ -2346,22 +2346,22 @@ CN PLACEHOLDER
 武「な、何言ってるんだよっ！」%K%P
 Wh-What are you talking about!?
 CN PLACEHOLDER
-О чём ты говоришь?!
+О-о чём ты говоришь?!
 
 武「空っ！！」%K%P
 Soraaa!!
 CN PLACEHOLDER
-Сора-а-а!
+Сора!
 
 武「やめてくれ！　スプリンクラーを止めろ！！」%K%P
 Stop it! Stop the sprinklers!
 CN PLACEHOLDER
-Останови! Останови воду!
+Да прекрати же! Выключи разбрызгиватели!
 
 扉へ体当たりを食らわすが、びくともしない。%K%P
 I slammed my body against the door, but it didn't budge.
 CN PLACEHOLDER
-Я ударил о дверь всем телом, но та даже не шелохнулась.
+Бросаюсь всем телом на дверь – та и с места не сдвинулась.
 
 突如、目の前が霞んだ。%K%P
 Suddenly, everything grew dim.
@@ -2436,7 +2436,7 @@ CN PLACEHOLDER
 武「大手術も受けた……俺だったらそれだけで滅入っちまいそうだけど、それでもあいつは、めげずにやってんだよ」%K%P
 She had surgery... If it was me, I'd have probably died, but she pulled through it.
 CN PLACEHOLDER
-Перенесла операцию... на её месте, я бы уже давно помер, но она смогла протащить себя сквозь весь этот ужас.
+И это после такой операции... У меня бы на её месте уже руки опустились, а она всё равно не сдаётся.
 
 俺はつぐみを指差した。%K%P
 I pointed at Tsugumi.
@@ -2466,17 +2466,17 @@ CN PLACEHOLDER
 少年「武が、そんなこと言ったってさぁっ……」%K%P
 Takeshi, you can say that, but...
 CN PLACEHOLDER
-Такэси, может, и так, но...
+Такэси, говори что хочешь...
 
 少年「ぼくは、つぐみじゃないんだ……」%K%P
 I'm not Tsugumi...
 CN PLACEHOLDER
-Но... Цугуми – не я...
+Но... я – не Цугуми...
 
 少年「みんな、同じじゃないんだからっ」%K%P
 We're not all the same.
 CN PLACEHOLDER
-Мы... разные люди.
+Мы же все разные!
 
 つぐみ「…………」%K%P
 .........
@@ -2496,12 +2496,12 @@ CN PLACEHOLDER
 少年「ぼくには、無理だ……」%K%P
 I can't do it...
 CN PLACEHOLDER
-Просто не могу...
+Мне это не по силам...
 
 少年「そんなに強くないんだよ」%K%P
 I'm just not that strong.
 CN PLACEHOLDER
-Я не столь силён.
+Я не такой сильный.
 
 少年「そんなに強くなれないよ……！」%K%P
 And I never will be...!
@@ -2511,12 +2511,12 @@ CN PLACEHOLDER
 少年「生きてなんか、いられない」%K%P
 I can't go on living.
 CN PLACEHOLDER
-Я не хочу... жить дальше.
+Я не могу... жить дальше.
 
 少年「生きていられないんだよ……！」%K%P
 I don't want to go on living...!
 CN PLACEHOLDER
-Я не хочу продолжения!..
+Не могу я дальше жить!..
 
 少年「だから、だったら…………」%K%P
 So then...
@@ -2546,7 +2546,7 @@ CN PLACEHOLDER
 少年がそれを言うことの辛さだって、わかっていたつもりだった。%K%P
 I knew how hard it would be for him to say.
 CN PLACEHOLDER
-Я знаю, КАК тяжело для него будет сказать такое.
+Я знаю, как тяжело для него будет сказать такое.
 
 俺自身も、そんなに強くなかったのだ。%K%P
 Even I wasn't that strong.
@@ -2556,7 +2556,7 @@ CN PLACEHOLDER
 皆、何も言えぬまま、少年の次の言葉を待つ……。%K%P
 Everyone waited for the Kid's next words in silence...
 CN PLACEHOLDER
-Все лишь ждут, в бездонном вакууме тишины, что дальше скажет Малой...
+Все лишь ждут в бездонном вакууме тишины, что дальше скажет Малой...
 
 恐らくそれは、禁句だった。%K%P
 They were probably unthinkable.
@@ -2606,7 +2606,7 @@ CN PLACEHOLDER
 感情のない、静かな瞳だった。%K%P
 Those eyes were unfeeling and quiet.
 CN PLACEHOLDER
-Спокойным... и равнодушным взглядом.
+В её спокойном взгляде не читалось никаких чувств.
 
 つぐみ「ねぇ、教えてよ？」%K%P
 Come on, you can tell me.
@@ -2616,7 +2616,7 @@ CN PLACEHOLDER
 つぐみ「少年がどうしたいのか、知りたいわ……」%K%P
 I want to know what you want to do...
 CN PLACEHOLDER
-Малой, чего ты... хочешь?..
+Малой, я хочу услышать, что ты хочешь сделать...
 
 静かに、一歩一歩、彼女は少年へと近づいていく。%K%P
 Softly, she approached the Kid one step at a time.
@@ -2651,7 +2651,7 @@ CN PLACEHOLDER
 彼は後ずさることも忘れた。%K%P
 He had also forgotten how to back away.
 CN PLACEHOLDER
-Он забыл, как отступать.
+Он и шагу назад не сделал.
 
 つぐみは少年に、そっと触れた。%K%P
 Tsugumi went up to the Kid and touched him.
@@ -2696,7 +2696,7 @@ CN PLACEHOLDER
 つぐみ「私には、よくわかんないよ……？」%K%P
 I don't know what you mean...
 CN PLACEHOLDER
-Я... не понимаю...
+Я не совсем понимаю...
 
 少年「…………」%K%P
 .........
@@ -2706,12 +2706,12 @@ CN PLACEHOLDER
 淡々と、つぐみは少年に尋ねる。%K%P
 Tsugumi asked the Kid, her tone neutral.
 CN PLACEHOLDER
-Цугуми спросила Малого нейтральным тоном.
+Цугуми спокойно спрашивает Малого.
 
 つぐみ「ねぇ、どっちなの……？」%K%P
 So which is it...?
 CN PLACEHOLDER
-Что же... скажи...
+Ну, так чего же ты хочешь?..
 
 つぐみ「あなたは、死にたいの？」%K%P
 Do you want to die?
@@ -2736,7 +2736,7 @@ CN PLACEHOLDER
 つぐみ「そう……答えられないんだ？」%K%P
 So... you can't answer?
 CN PLACEHOLDER
-Значит... не отвечаешь...
+Значит... не можешь ответить...
 
 つぐみ「だったら……」%K%P
 Well then...
@@ -2761,7 +2761,7 @@ CN PLACEHOLDER
 少年はその場で泣き崩れ、海水で満ちた床にしゃがみ込んだ。%K%P
 The Kid broke down in tears and fell to the submerged floor.
 CN PLACEHOLDER
-Малой горестно зарыдал и свалился на пол, устланый водой.
+Малой не выдержал и зарыдал, опустившись на корточки прямо в воду, залившую пол.
 
 少年「あああ……」%K%P
 Aaaagh...
@@ -2776,12 +2776,12 @@ CN PLACEHOLDER
 少年「ごめん、なさ……い……っ……」%K%P
 I'm so... sorryyy...
 CN PLACEHOLDER
-Про... стите!..
+Прос... тите!..
 
 ハッと弾かれたように優が少年に駆け寄り、その肩を抱く。%K%P
 You, suddenly spurred into action, ran over to the Kid and wrapped her arms around his shoulders.
 CN PLACEHOLDER
-Ю, выйдя из оцепенения, подбежала к Малому и обняла его за дрожащие плечи своими хрупкими руками.
+Ю вздрогнула, подбежала к Малому и обняла его за плечи.
 
 空はうつむいて自分の顔を、手で覆った。震えている。%K%P
 Sora looked down and covered her face with her hands. She was trembling.
@@ -2801,17 +2801,17 @@ CN PLACEHOLDER
 俺も何と言ったらいいかわからないまま、立ち尽くしていた。%K%P
 Not knowing what else to say, I just stood there.
 CN PLACEHOLDER
-Потеряв дар речи, я смог произнести лишь её имя. Стою как зомби.
+Я так и стоял на месте, не находя слов.
 
 つぐみの顔を見た。%K%P
 I looked at her face.
 CN PLACEHOLDER
-И смотрю ей в лицо.
+И смотрел ей в лицо.
 
 表情からは、彼女の考えがうまく読めない。%K%P
 But I couldn't read what she was thinking from her expression.
 CN PLACEHOLDER
-Но не могу прочесть, что сейчас у неё на уме.
+Но не мог прочесть, что сейчас у неё на уме.
 
 つぐみ「武……」%K%P
 Takeshi...
@@ -2831,7 +2831,7 @@ CN PLACEHOLDER
 俺が戸惑っていると、突然、つぐみはこっちに走り寄って来る。%K%P
 Seeing that I was confused, Tsugumi ran over to me.
 CN PLACEHOLDER
-Поняв, что я не соображаю, Цугуми подбежала ко мне.
+Я ещё не успел опомниться, как Цугуми подбежала ко мне.
 
 彼女はうって変わり、眉をつり上げて俺をきつく睨んだ。%K%P
 Eyebrows raised, she glared at me strongly.
@@ -2856,12 +2856,12 @@ CN PLACEHOLDER
 つぐみ「いいから、来なさい！」%K%P
 Stop whining and get over here!
 CN PLACEHOLDER
-Заткнись и пошли!
+Просто иди за мной!
 
 つぐみ「さぁ、早く！」%K%P
 Come on, hurry up!
 CN PLACEHOLDER
-НУ, КОМУ ГОВОРЯТ!
+НУ, ЖИВО!
 
 わけもわからず、俺は連行されて行く。%K%P
 Totally clueless, I followed along behind her.
@@ -2901,17 +2901,17 @@ CN PLACEHOLDER
 武「耳がもげるーっ！　取れちまうよーっ！」%K%P
 You'll rip my ear off! It's seriously going to come off!
 CN PLACEHOLDER
-Ухи, ухи-ухи!
+Ухо же оторвёшь! Точно оторвёшь!
 
 武「ひいぃー、お代官様ぁー……」%K%P
 Aaaaaagh, officer...
 CN PLACEHOLDER
-А-а-а-а-а-а-ай...
+Ай-ай-ай! Госпожа надзиратель!..
 
 武「とっても痛いですぅ。放してください。お願いしますぅ……」%K%P
 This is killing meeee. Let go of me. Pleeease...
 CN PLACEHOLDER
-Больно. Мне больно! Пощади!
+Очень бо-о-ольно! Прошу, хватит...
 
 つぐみ「…………」%K%P
 ..........
@@ -2926,7 +2926,7 @@ CN PLACEHOLDER
 どうしても放してくれないので、俺はやがて文句を言うのをやめた。%K%P
 She wouldn't let go no matter how I pleaded, so I finally shut up.
 CN PLACEHOLDER
-Как бы я ни молил о пощаде, она не отпустит меня. Поэтому я замолчал.
+Она упорно не отпускала меня, так что я в конце концов замолчал.
 
 ２階に着くと、ようやく俺の耳はつぐみの手から解放された。%K%P
 And when we finally made it to the second floor, she let go of my ear.
@@ -2941,12 +2941,12 @@ CN PLACEHOLDER
 武「て言うか、いきなりなにすんだよっ！！　コノヤローッ！！」%K%P
 I mean... What are you doing!? Are you crazy!?
 CN PLACEHOLDER
-То есть... какого чёрта?! Ты что, сбрендила?!
+Да какого чёрта ты вдруг схватила меня за ухо?! Ты что, сбрендила?!
 
 つぐみ「うるさいわねぇ……」%K%P
 Quit your bitching...
 CN PLACEHOLDER
-Помолчи, а?..
+Какой же ты шумный...
 
 つぐみ「やっと黙ったと思ったのに……」%K%P
 Just when I thought you'd FINALLY shut up...
@@ -2961,17 +2961,17 @@ CN PLACEHOLDER
 武「な、なんだよ、その顔は」%K%P
 Wh-What's that face supposed to mean!?
 CN PLACEHOLDER
-П-почему ты так на меня уставилась?!
+Ч-что у тебя с лицом?
 
 つぐみ「見てのとおり……」%K%P
 Just what it looks like...
 CN PLACEHOLDER
-Да потому...
+А то не видно...
 
 つぐみ「ガッカリしてるのよ、あなたに」%K%P
 I'm so disappointed in you.
 CN PLACEHOLDER
-Я разочарована... в тебе.
+Ты меня разочаровал.
 
 眉をしかめて俺を見る。%K%P
 She furrowed her brow and looked at me.
@@ -2981,7 +2981,7 @@ CN PLACEHOLDER
 鼻の付け根を手で軽く押さえて、首を振った。%K%P
 She pinched the bridge of her nose and shook her head.
 CN PLACEHOLDER
-Затем почесала переносицу и тряхнула головой.
+Она слегка сжала переносицу пальцами и покачала головой.
 
 確かに、呆れ返っているようだった。%K%P
 She looked completely fed up.
@@ -2991,7 +2991,7 @@ CN PLACEHOLDER
 それからくるりと背を向け、つぐみは俺から離れて歩き出す。%K%P
 Tsugumi turned, and she started walking away from me.
 CN PLACEHOLDER
-Отвернувшись, Цугуми начала уходить.
+Тут Цугуми резко отворачивается и уходит.
 
 武「お、おい！　ちょっと待てよ！」%K%P
 H-Hey! Wait a second!
@@ -3021,12 +3021,12 @@ CN PLACEHOLDER
 つぐみ「違う、違う……あなたはまるでわかってない」%K%P
 No, it's not like that... You don't understand anything.
 CN PLACEHOLDER
-Нет... нет! Ты ни черта не понимаешь!
+Нет, нет... Ты совсем ничего не понимаешь.
 
 つぐみは肩を怒らせながら、歩みを速めて行く。%K%P
 And throwing back her shoulders, she picked up her pace.
 CN PLACEHOLDER
-Откинув назад своими плечами, она пошла дальше.
+Цугуми шагает всё быстрее, сердито вскинув плечи.
 
 武「何がだよ？」%K%P
 What don't I understand?
@@ -3041,12 +3041,12 @@ CN PLACEHOLDER
 武「さっき、あの場の収拾をつけられなくって……お前のひと言がなければ、どうなってたかわからなかった」%K%P
 Things were getting out of hand back there... If you hadn't said something, I don't know how it would have turned out.
 CN PLACEHOLDER
-Ситуация едва не вышла из-под контроля... если бы ты не сказала то, что сказала, и думать боюсь, чем бы всё это кончилось.
+Я тогда не справился... Если бы не твои слова, не знаю, чем бы всё это закончилось.
 
 武「それは感謝してる。マジで……すまん。それに、サンキュー……」%K%P
 I'm glad you did. I'm... really sorry. And thanks...
 CN PLACEHOLDER
-Поэтому... я прошу у тебя прощения и... спасибо тебе, Цугуми...
+За это я тебе правда благодарен... Извини. И спасибо тебе...
 
 つぐみ「…………」%K%P
 .........
@@ -3066,7 +3066,7 @@ CN PLACEHOLDER
 武「今の状況、お前にだってわかってるはずだろ？　なんでこんな……」%K%P
 You of all people know how serious this situation is, right? So how come you're...
 CN PLACEHOLDER
-Ты же как никто другой знаешь, в КАКОЙ беде мы все оказались. Так зачем же ты...
+Ты ведь и сама понимаешь, что сейчас происходит, да? Почему ты так...
 
 武「いや、そうじゃない……」%K%P
 No, that's not it...
@@ -3076,7 +3076,7 @@ CN PLACEHOLDER
 武「そうじゃなくて……そうじゃないんだ！」%K%P
 That's not it... That's not it!
 CN PLACEHOLDER
-Чёрт... чёрт, что я несу!
+Не то хотел сказать... Совсем не то!
 
 武「お前は俺に、腹を立ててるんだろ？」%K%P
 You're angry at ME, right?
@@ -3136,7 +3136,7 @@ CN PLACEHOLDER
 武「……頭に血が上ってたからな……あまり細かくは……」%K%P
 ...I was fairly angry... so I really don't remember that well...
 CN PLACEHOLDER
-...Я был довольно-таки зол... поэтому не шибко и помню...
+...Я тогда вспылил... Подробностей особо не помню...
 
 武「それに時々、支離滅裂になってたかもしれないし……」%K%P
 And might not have been all 'there' at the time...
@@ -3151,12 +3151,12 @@ CN PLACEHOLDER
 武「俺は少年に、間違ったことを言ったとは思ってない！」%K%P
 I really don't think I said anything wrong to the Kid!
 CN PLACEHOLDER
-Не думаю, что я сказал Малому что-то в корне не верное!
+Я не считаю, что сказал Малому что-то неправильное!
 
 武「それは、確かだ……」%K%P
 And I'm sure about that...
 CN PLACEHOLDER
-По крайней мере, мне так думается...
+В этом я уверен...
 
 つぐみ「そう……」%K%P
 Yeah...
@@ -3166,7 +3166,7 @@ CN PLACEHOLDER
 つぐみ「間違っては、なかったみたいね」%K%P
 I guess it looks like you weren't wrong.
 CN PLACEHOLDER
-Видимо, ты действительно не был не прав.
+Похоже, ты и правда был прав.
 
 つぐみ「だからよ……」%K%P
 That's why...
@@ -3191,5 +3191,5 @@ CN PLACEHOLDER
 ゴンドラは海中のチューブへと躍り出る。%K%P
 The gondola zipped into the tube and out into the ocean.
 CN PLACEHOLDER
-Гондола покатилась в трубе и оказалась в океане.
+Гондола выскакивает в подводный тоннель.
 
