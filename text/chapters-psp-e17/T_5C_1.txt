@@ -301,7 +301,7 @@ CN PLACEHOLDER
 つぐみ「そうねぇ……じゃ、パンを半分食べる？」%K%P
 Well... How about some bread?
 CN PLACEHOLDER
-Ну... Тогда хочешь кусочек хлеба?
+Ну... Тогда хочешь половинку хлеба?
 
 ココ「うん。ココ、そうするよ！」%K%P
 Okay, sounds good!
@@ -311,7 +311,7 @@ CN PLACEHOLDER
 ココ「たけぴょん、パン半分くださーいっ♪」%K%P
 Takepyon, I'd like some bread please〜
 CN PLACEHOLDER
-Такэпён, булку хлеба, пожалуйста!
+Такэпён, мне половинку хлеба, пожалуйста!
 
 武「ＯＫ、ＯＫ。了解だ」%K%P
 Okay, okay. Gotcha.
@@ -386,7 +386,7 @@ CN PLACEHOLDER
 今のつぐみは、『死』なんて間違っても口にしそうにない。%K%P
 The Tsugumi right then seemed like she would never talk about “dying”, even by accident.
 CN PLACEHOLDER
-Глядя на Цугуми, кажется, что она больше никогда не заговорит о смерти, даже ненароком.
+Сейчас по Цугуми и не скажешь, что она вообще способна заговорить о смерти, даже ненароком.
 
 あれから、吹っ切れたのだろうか？%K%P
 I wondered if she had resolved her feelings.
@@ -426,7 +426,7 @@ CN PLACEHOLDER
 どんな顔して会ったらいいのか……と、少々気をもんでいたのだが。%K%P
 Every time we met, I never know how to react... and it bothered me some.
 CN PLACEHOLDER
-Всякий раз при наших встречах я никогда не знал, как себя вести... Это не давало мне покоя.
+Я немного переживал, как держаться при встрече с ней.
 
 あの夜のことは、すっかり忘れてしまったのだろうか。%K%P
 Had she totally forgotten about the events of the other night? I had to wonder.
@@ -441,7 +441,7 @@ CN PLACEHOLDER
 今のつぐみは、『死』なんて間違っても口にしそうにない。%K%P
 The Tsugumi right then seemed like she would never talk about “dying”, even by accident.
 CN PLACEHOLDER
-Глядя на Цугуми, кажется, что она больше никогда не заговорит о смерти, даже ненароком.
+Сейчас по Цугуми и не скажешь, что она вообще способна заговорить о смерти, даже ненароком.
 
 彼女のその笑顔を、信じてみることにした。%K%P
 I decided to believe that her smile was real.
@@ -1531,7 +1531,7 @@ CN PLACEHOLDER
 少年がそれを言うことの辛さだって、わかっていたつもりだった。%K%P
 I knew how hard it would be for him to say.
 CN PLACEHOLDER
-Я знаю, как тяжело для него будет сказать такое.
+Мне казалось, я понимаю, как трудно ему это сказать.
 
 俺だって、そんなに強くなかったのだ。%K%P
 Even I wasn't that strong.
@@ -2236,7 +2236,7 @@ CN PLACEHOLDER
 武「お、おい、まさか……わからないのか、空？」%K%P
 Hey, come on... Don't tell me you don't understand, Sora?
 CN PLACEHOLDER
-Х-хорош придуриваться... Сора, не говори, будто не понимаешь...
+П-постой... Неужели ты и правда не понимаешь, Сора?
 
 空はじっと、俺の様子を観察している……。%K%P
 Sora was observing the situation leisurely...
@@ -2546,7 +2546,7 @@ CN PLACEHOLDER
 少年がそれを言うことの辛さだって、わかっていたつもりだった。%K%P
 I knew how hard it would be for him to say.
 CN PLACEHOLDER
-Я знаю, как тяжело для него будет сказать такое.
+Мне казалось, я понимаю, как трудно ему это сказать.
 
 俺自身も、そんなに強くなかったのだ。%K%P
 Even I wasn't that strong.
@@ -2711,7 +2711,7 @@ CN PLACEHOLDER
 つぐみ「ねぇ、どっちなの……？」%K%P
 So which is it...?
 CN PLACEHOLDER
-Ну, так чего же ты хочешь?..
+Ну так что же ты выбираешь?..
 
 つぐみ「あなたは、死にたいの？」%K%P
 Do you want to die?

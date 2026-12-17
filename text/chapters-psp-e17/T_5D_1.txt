@@ -1416,7 +1416,7 @@ CN PLACEHOLDER
 空「私は有機物を摂取する必要がありません」%K%P
 I have no need to consume organic matter.
 CN PLACEHOLDER
-Мне не нужно уничтожать органические формы жизни.
+Мне не нужно потреблять органические вещества.
 
 空「生命を維持する為に食事をとることは、ありません」%K%P
 It is unnecessary for me to eat to continue life.
