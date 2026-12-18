@@ -1441,12 +1441,12 @@ CN PLACEHOLDER
 武「ならば提示してもらおうじゃないか」%K%P
 Okay, show me then.
 CN PLACEHOLDER
-Ну тогда докажи.
+Тогда выкладывай.
 
 優「望むところよ」%K%P
 Okay, I'll show you!
 CN PLACEHOLDER
-А вот и докажу!
+Сам напросился!
 
 ココ「…………」%K%P
 .........

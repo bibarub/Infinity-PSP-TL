@@ -31,7 +31,7 @@ CN PLACEHOLDER
 ボクにできることと言えば、ただ見るだけ……。%K%P
 The only thing that I can do is look...
 CN PLACEHOLDER
-Единственное, что я могу – смотреть...
+Единственное, что я могу, – смотреть...
 
 見守るだけ……。%K%P
 Just look on...
@@ -131,7 +131,7 @@ CN PLACEHOLDER
 少年「お父さん！　お父さん！　死んじゃやだよ！」%K%P
 Dad! DAD! Don't you die on me!
 CN PLACEHOLDER
-Папа! Папа! Не умирай!!!
+Папа! Папа! Не умирай!
 
 少年「死なないで！」%K%P
 Please don't die!
@@ -271,7 +271,7 @@ CN PLACEHOLDER
 水面から勢いよく飛び跳ねた。%K%P
 His momentum carried him flying out of the water.
 CN PLACEHOLDER
-За счёт собственного импульса он буквально выстрелил из воды.
+От собственного импульса он буквально выстрелил из воды.
 
 プールに顔を出した武は、その場で激しく咳き込み、肺にたまった海水をゴボゴボゴボゴボと吐き出した。%K%P
 Putting his face above the pool, he started coughing hard, trying to expel all of the seawater in his lungs.
@@ -286,7 +286,7 @@ CN PLACEHOLDER
 深く深く息を吸い込む。%K%P
 Sucking in deep breaths of air.
 CN PLACEHOLDER
-Он делает глубокие вдохи.
+Он сделал глубокий-преглубокий вдох.
 
 息を吸い込んでいる途中でむせ返り、また大量の水を吐く。%K%P
 He coughed hard as he was breathing in and vomited a large amount of water.
@@ -296,7 +296,7 @@ CN PLACEHOLDER
 そんなことを何度も繰り返した。%K%P
 He repeated that many times.
 CN PLACEHOLDER
-Он повторил это несколько раз...
+Он проделал так несколько раз.
 
 ようやく、その痛々しい発作が落ち着きを見せた頃には、武は死人のように憔悴し切っていた。%K%P
 When the painful fits had finally died down, Takeshi lay exhausted, like he was dead.
@@ -531,7 +531,7 @@ CN PLACEHOLDER
 武の靴音だけがひっそりと響いている。%K%P
 The only sound was the echo of Takeshi's shoes against the floor.
 CN PLACEHOLDER
-Единственное, что раздаётся в тишине – стук ботинок Такэси о металлический пол.
+Единственное, что раздаётся в тишине, – стук ботинок Такэси о металлический пол.
 
 左へ右へと通路を折れ、しばらく歩き続けたが、人の気配はどこにもなかった。%K%P
 The corridor wound left and right. He searched around but didn't find any signs of anyone.
@@ -1131,7 +1131,7 @@ CN PLACEHOLDER
 そういうことがない限り、研究所は安全なのだ。%K%P
 Such as a giant piece of partition from LeMU falling on it.
 CN PLACEHOLDER
-...вроде здоровенного куска отсека, оторвавшегося от LeMU....
+...вроде здоровенного куска отсека, оторвавшегося от LeMU...
 
 武はホクトの説明を聞いて、頷いた。%K%P
 Takeshi nodded upon hearing Hokuto's explanation.
@@ -1316,7 +1316,7 @@ CN PLACEHOLDER
 武「よしっ、今はとにかく時間だ、時間さえあれば、きっとなんとかなる……」%K%P
 Alright! All we need now is a little more time. If we have time, I'm sure it'll work...
 CN PLACEHOLDER
-Ништяк! Всё, что нам нужно – выгадать немного времени, и всё пойдёт как по маслу...
+Ништяк! Всё, что нам нужно, – выгадать немного времени, и всё пойдёт как по маслу...
 
 少年「１分でも１秒でもいいから、ウイルスの侵攻速度を遅くできれば……それに越したことはないし」%K%P
 If we can slow down that virus even for a minute, or a second... it'll be better than nothing.
@@ -2496,7 +2496,7 @@ CN PLACEHOLDER
 取り残された『視点』――。%K%N
 All that remained there was a “perspective”...
 CN PLACEHOLDER
-Всё, что там осталось – «перспектива».
+Всё, что там осталось, – «перспектива».
 
 ボクとホクトは考え始めた。%K%O
 Hokuto and I started to think.
@@ -2576,7 +2576,7 @@ CN PLACEHOLDER
 船内へと視点を潜り込ませたが、すでにつぐみは消えた後だった。%K%P
 I searched inside of it, but Tsugumi had already disappeared.
 CN PLACEHOLDER
-Я залетел вовнутрь, но Цугуми там уже нет.
+Я перенёс перспективу внутрь подлодки, но Цугуми там уже нет.
 
 浮島の上のどこかに、きっといるはずなのだが……。%K%P
 She must be somewhere on the floating island...
@@ -2586,12 +2586,12 @@ CN PLACEHOLDER
 視角を広げ、人工島の全体を俯瞰する。%K%P
 I expanded my sight and looked down at the entire artificial island.
 CN PLACEHOLDER
-Я растянул угол обзора на весь остров.
+Расширяю поле зрения – весь искусственный остров теперь как на ладони.
 
 いた……。%K%P
 I saw someone...
 CN PLACEHOLDER
-И заметил кого-то...
+И замечаю кого-то...
 
 だけどそれはつぐみではなかった。%K%P
 But it wasn't Tsugumi.
@@ -2761,7 +2761,7 @@ CN PLACEHOLDER
 少年「助かったのはあと、つぐみと、桑古木だけで……」%K%P
 And the only others who were rescued were Tsugumi and Kaburaki...
 CN PLACEHOLDER
-Единственные, кто спаслись – ты, Цугуми и Кабураки...
+Единственные, кто спаслись, – ты, Цугуми и Кабураки...
 
 ピピ「わんわんっ！」%K%P
 *Woof*, *woof*!

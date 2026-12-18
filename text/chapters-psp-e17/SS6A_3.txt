@@ -416,7 +416,7 @@ CN PLACEHOLDER
 沙羅がいるとしたらどこだろう。%K%P
 I wondered where Sara might be.
 CN PLACEHOLDER
-(Где же Сара? Куда она могла пойти?)
+Где же Сара? Куда она могла пойти?
 
 ぼくは必死で考えた。%K%P
 I thought frantically.
@@ -491,7 +491,7 @@ CN PLACEHOLDER
 沙羅がいるとしたらどこだろう……。%K%P
 If Sara was there, where would she be...?
 CN PLACEHOLDER
-Если Сара здесь, то где именно она может быть?..
+Если Сара здесь, то где именно?..
 
 会議室か制御室か？%K%P
 The conference room or the control room?

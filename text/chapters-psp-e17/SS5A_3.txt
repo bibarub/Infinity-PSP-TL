@@ -61,7 +61,7 @@ CN PLACEHOLDER
 ふと気がつけば、足は自然に宇宙クジラの方へと向いていた。%K%P
 The next thing that I knew, I was heading for the Cosmic Whale...
 CN PLACEHOLDER
-Следующее, что я понял – иду в сторону зала Космического кита...
+Следующее, что я понял, – иду в сторону зала Космического кита...
 
 ＥＩに乗り込む。%K%P
 I got into Ei.
@@ -546,7 +546,7 @@ CN PLACEHOLDER
 つぐみ「『仲間』……なんだから」%K%P
 We're in this... together.
 CN PLACEHOLDER
-Мы должны... держаться вместе.
+Она же... одна из нас.
 
 少年「つぐみ……」%K%P
 Tsugumi...
@@ -646,7 +646,7 @@ CN PLACEHOLDER
 ぼくは、待つことしかできない自分の無力さにジリジリしながら、それでも、その場で待つことしかできなかった。%K%P
 Frustrated and feeling powerless because I could only wait, I tried to be patient.
 CN PLACEHOLDER
-Я расстроен из-за своей беспомощности. Единственное, что я сейчас могу делать – терпеливо ждать.
+Я расстроен из-за своей беспомощности. Единственное, что я сейчас могу делать, – терпеливо ждать.
 
 少年「つぐみ、頼む、沙羅を……」%K%P
 Tsugumi, please... find Sara...
@@ -826,7 +826,7 @@ CN PLACEHOLDER
 ぼくは、３人が忙しく動き回るのを、見守ることしかできなかった。%K%P
 All I could do was watch the three of them busily work to save her.
 CN PLACEHOLDER
-Всё, что я сейчас могу – наблюдать, как эти трое пытаются спасти её.
+Всё, что я сейчас могу, – наблюдать, как эти трое пытаются спасти её.
 
 ぼくの記憶の引き出しには、こんな時にできるようなことは何も納められていなかったんだ。%K%P
 There was nothing in the drawers of memory accessible to me that told me how to act in that situation.

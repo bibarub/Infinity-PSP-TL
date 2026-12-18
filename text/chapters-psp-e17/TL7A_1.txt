@@ -21,22 +21,22 @@ CN PLACEHOLDER
 柔らかい、白い光の中に俺はいた。%K%P
 A soft white light surrounded me.
 CN PLACEHOLDER
-Меня окружает мягкий, белый свет.
+Меня окружает мягкий белый свет.
 
 比べるべきものは、一切見つからない。%K%P
 There was nothing else for me to look at.
 CN PLACEHOLDER
-Здесь больше не на что смотреть.
+Не с чем даже сравнить.
 
 足元には何もない。%K%P
 There was nothing below me.
 CN PLACEHOLDER
-Подо мной ничего нет.
+Под ногами пустота.
 
 俺を支えるものは、何も存在していなかった。%K%P
 Nothing held me up.
 CN PLACEHOLDER
-Ничто меня не держит.
+Не на что опереться.
 
 だが、不安は感じない。%K%P
 But for some reason, I was at peace.
@@ -136,12 +136,12 @@ CN PLACEHOLDER
 ……………………。%K%P
 .........
 CN PLACEHOLDER
-..............................
+...............
 
 …………。%K%P
 ......
 CN PLACEHOLDER
-...............
+.........
 
 空「おはようございます」%K%P
 Good morning.
@@ -386,7 +386,7 @@ CN PLACEHOLDER
 非常灯だけが点る暗がりの中、空は呟く。%K%P
 Sora murmured quietly in the darkness. The only light to illuminate us was coming from the emergency lights.
 CN PLACEHOLDER
-Тихо, во тьме, пробормотала Сора. Единственное, что нас%Nосвещает – тусклое сияние аварийных огней.
+Тихо, во тьме, пробормотала Сора. Единственное, что нас%Nосвещает, – тусклое сияние аварийных огней.
 
 口調は穏やかだった。%K%P
 Her tone was peaceful.
@@ -591,7 +591,7 @@ CN PLACEHOLDER
 武「ポチッとな」%K%P
 Click.
 CN PLACEHOLDER
-Проще простого.
+Пуск.
 
 エンターキーを叩くと、データコピーは始まった。%K%P
 I hit the “enter” key, and the data began copying.
@@ -601,7 +601,7 @@ CN PLACEHOLDER
 武「茜ヶ崎君、ボタンを叩くときの掛け声は『ポチッとな』だ。覚えておくように」%K%P
 Akanegasaki-kun, remember to shout 'Click' when you hit a button.
 CN PLACEHOLDER
-Сора, когда жмёшь на кнопку, не забудь сказать „Проще простого“.
+Сора, когда жмёшь на кнопку, не забудь сказать „пуск“.
 
 空「はい、先生」%K%P
 Yes, Professor.
@@ -711,7 +711,7 @@ CN PLACEHOLDER
 空「恋をするには、ただ真っ直ぐに、恋すればいいんです」%K%P
 The only thing you need to do is to love. Just that, and nothing else.
 CN PLACEHOLDER
-Единственное, что тебе нужно делать – любить. И ничего другого.
+Единственное, что тебе нужно делать, – любить. И ничего другого.
 
 空「私はそう、気づいたから」%K%P
 That is what I realized.
@@ -1161,12 +1161,12 @@ CN PLACEHOLDER
 俺達は、指切りをする。%K%P
 We crossed our hearts.
 CN PLACEHOLDER
-Мы дали клятву на мизинчиках.
+Мы сцепили мизинцы.
 
 約束。%K%P
 Promise.
 CN PLACEHOLDER
-Обещанием.
+Обещание.
 
 果たしてその約束を、いつ果たせるのだろうか？%K%P
 When would that promise be fulfilled?
@@ -1321,17 +1321,17 @@ CN PLACEHOLDER
 忘れない。%K%P
 I swore I wouldn't forget.
 CN PLACEHOLDER
-Я клянусь, что не забуду...
+Я не забуду...
 
 絶対、忘れない。%K%P
 I swore I would never...
 CN PLACEHOLDER
-Я клянусь, что никогда не забуду...
+Ни за что не забуду...
 
 永遠に、忘れない……。%K%P
 In all eternity... forget...
 CN PLACEHOLDER
-Я буду помнить... вечно...
+Я буду помнить... всегда...
 
 周囲はいつしか深い、深い青の世界。%K%P
 All around us was a world of deep, deep blue.

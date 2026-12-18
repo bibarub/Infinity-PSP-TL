@@ -1,12 +1,12 @@
 ﻿午後になった。%K%P
 That afternoon...
 CN PLACEHOLDER
-Этим вечером...
+Перевалило за полдень...
 
 軽い昼食も終えて辺りを見回すと、優の姿がなかった。%K%P
 After a light lunch, I looked around, but I couldn't find You anywhere.
 CN PLACEHOLDER
-После лёгкого ужина я обшарил все окрестности, но так нигде и не нашёл Ю.
+Слегка перекусив, я осмотрелся – Ю нигде не было видно.
 
 少年「優？　食べ終わってすぐ、ツヴァイトの警備室に行ったよ」%K%P
 Looking for You? She ate lunch and then went to the security office on Zweiter Stock.
@@ -46,7 +46,7 @@ CN PLACEHOLDER
 少年「制御室に入ったままみたいだね。忙しいのかな。さっき端末で声かけてみたんだけど、取り込み中だからって……」%K%P
 She's still in the control room. I spoke to her through the terminal intercom, but she seemed really busy.
 CN PLACEHOLDER
-Она всё ещё в Центре управления. Я разговаривал с ней по терминалу, но та, кажется, серьёзно занята.
+Она всё ещё в Центре управления. Я разговаривал с ней по терминалу, но та, кажется, очень занята.
 
 つぐみの姿も、相変わらず見えない。タツタ売店に置いたままにしてあったサンドは、きちんとなくなっていたようだが……。%K%P
 As usual, Tsugumi was nowhere to be seen... but the sandwich I left at the kiosk was gone...
@@ -61,12 +61,12 @@ CN PLACEHOLDER
 （何か、気になるな……）%K%P
 (Something's up... I can tell...)
 CN PLACEHOLDER
-(Чую пятой точкой... что-то происходит...)
+(Что-то мне всё это не даёт покоя...)
 
 ともかく俺は、彼女達を捜すことにした。%K%P
 At any rate, I figured I would go search for them.
 CN PLACEHOLDER
-Как бы там ни было, кроме как пойти разыскать их, ничего больше в голову не приходит.
+Ничего лучше я не придумал, кроме как пойти их искать.
 
 どこに行けばいいだろう？%K%p
 But I didn't know where to go.
@@ -141,12 +141,12 @@ CN PLACEHOLDER
 いつかのように、その辺に隠れているんじゃないかとも思ったのだが……。%K%P
 I expected to find her hiding in the corner somewhere...
 CN PLACEHOLDER
-Я подумал, что она прячется где-нибудь в углу...
+Я даже подумал, не спряталась ли она где-нибудь тут, как в прошлый раз...
 
 もう一度呼んでみたものの、やはり出てきてくれない。%K%P
 I called out for her again but still got no response.
 CN PLACEHOLDER
-Я снова позвал её, но в ответ раздалась лишь тишина.
+Я ещё раз позвал её, но в ответ раздалась лишь тишина.
 
 端末に触れてみる。%K%P
 Next, I touched the terminal.
@@ -196,7 +196,7 @@ CN PLACEHOLDER
 非常階段を上り、通路を曲がる。救護室の前に出た。%K%P
 Turning down a corridor after climbing the emergency stairs, I came out in front of the infirmary.
 CN PLACEHOLDER
-Свернув по коридору после того, как забрался по аварийным лестницам, я оказался перед лазаретом.
+Поднявшись по аварийной лестнице, я свернул в коридор и оказался перед лазаретом.
 
 （……！？）%K%P
 (...!?)
@@ -256,7 +256,7 @@ CN PLACEHOLDER
 だがそうしている間にも、彼女の背中はどんどん遠くなっていく。%K%P
 In the meantime, all I could see was Tsugumi's back fading farther away.
 CN PLACEHOLDER
-Секундой позже всё, что я увидел – спина Цугуми, удаляющаяся всё дальше и дальше.
+Но пока я колебался, спина Цугуми удалялась всё дальше и дальше.
 
 武「ま、待てよ！　どこ行くんだ？」%K%P
 Hey, wait up! Where are you going?
@@ -271,22 +271,22 @@ CN PLACEHOLDER
 通常通路の上側へと、急ぎ階段を進んだ。%K%P
 I ran up a corridor and hurriedly climbed the stairs.
 CN PLACEHOLDER
-Пробежав по коридору, я в спешке стал подниматься по лестнице.
+Я поспешно поднялся по лестнице в верхний аварийный коридор.
 
 しかし非常通路の先に、つぐみの足音は消えていく。%K%P
 But the sound of her feet faded down the end of the emergency corridor.
 CN PLACEHOLDER
-Но звук её шагов уже слышится по другую сторону аварийного коридора.
+Но шаги Цугуми всё тише звучат вдалеке.
 
 姿はもう曲がり角の向こうで見えない。%K%P
 Her figure had already rounded the corner and was out of sight.
 CN PLACEHOLDER
-Её силуэт уже свернул за угол, скрывшись из виду.
+Её силуэт уже скрылся за углом.
 
 武「つ、つぐみっ……」%K%P
 Tsuuuguuumi...!
 CN PLACEHOLDER
-Цу... Цугуми...
+Цу-Цугуми...
 
 俺は息を切らせていた。%K%P
 I was out of breath.
@@ -331,7 +331,7 @@ CN PLACEHOLDER
 一応叫んでみたけれど、それは届かない。%K%P
 I called her name without much hope, but there was no answer.
 CN PLACEHOLDER
-Попытав удачу я позвал её.
+Попытав удачу, я позвал её.
 
 結局、つぐみは気づかないままだったようだ。%K%P
 In the end, it seemed Tsugumi hadn't noticed.
@@ -366,7 +366,7 @@ CN PLACEHOLDER
 相変わらず、部屋には煙草の匂いが微かに漂っている。%K%P
 As usual, the room smelled faintly of smoke.
 CN PLACEHOLDER
-Как обычно, комната пахнет табачным дымом.%K%P(«Как обычно»... Я уже потихоньку начинаю ненавидеть эту фразу. Хотя... Может, правду говорят, что человек быстро ко всему привыкает?)
+Как обычно, в комнате витает едва уловимый запах табачного дыма.
 
 優「あ、倉成……」%K%P
 Oh, Kuranari...
@@ -396,7 +396,7 @@ CN PLACEHOLDER
 優「煙草は、はたちになってから、だよ」%K%P
 You know the rules... No smoking until you're legal.
 CN PLACEHOLDER
-Ты же знаешь, что до 20 никаких сигарет.
+До 20 лет никаких сигарет, знаешь ли.
 
 優「それを差っ引いたとしてもさぁ、よくもまぁそんなことが言えるわねぇ〜」%K%P
 You can joke if you want, but I can't believe you'd say that.
@@ -406,22 +406,22 @@ CN PLACEHOLDER
 優「ほれっ、この私の、ピチピチフレッシュなモチ肌を見てごらんなさいな！」%K%P
 I mean, just take a look at my fresh silky skin!
 CN PLACEHOLDER
-Вот, взгляни на мою нежную шелковистую кожу!
+Ты только погляди, какая у меня кожа! Свежая, упругая, нежная, как моти!
 
 優「これぞまさに、乙女の柔肌ってやつよ！」%K%P
 This is the soft skin of a lady!
 CN PLACEHOLDER
-Это кожа настоящей леди!
+Вот что значит нежная девичья кожа!
 
 優「あんたみたいなスモーカーには、どだい無理な美しさよねぇ」%K%P
 This is the kind of beauty that's impossible for a smoker like you, ha!
 CN PLACEHOLDER
-Не видать тебе такой красоты, курильщик хренов!
+Куда уж такому курильщику, как ты, до такой красоты!
 
 わざとらしく、優は気取った。%K%P
 You spoke smugly, mocking me.
 CN PLACEHOLDER
-В своей речи Ю аккуратно меня поддела.
+Ю явно рисовалась передо мной.
 
 武「俺も煙草はやらないぞ」%K%P
 Hey, I don't smoke.
@@ -446,12 +446,12 @@ CN PLACEHOLDER
 武「ま、煙草の話は、今はどうでもいいんだ」%K%P
 Anyway, let's stop all this stupid talk about smoking.
 CN PLACEHOLDER
-Ладно, хватит этой тупизны о курильщиках...
+Ладно, бог с ними, с этими сигаретами.
 
 武「優が何か調べてるって、少年から聞いたからさ。どんな按配なのかな、と思って」%K%P
 I just wanted to ask you something. The Kid said you were doing some research.
 CN PLACEHOLDER
-Просто... я что пришёл-то... Малой сказал, что ты что-то расследуешь...
+Малой сказал, что ты тут что-то расследуешь. Мне и стало интересно, как у тебя с этим.
 
 優「え？」%K%P
 Huh?
@@ -471,7 +471,7 @@ CN PLACEHOLDER
 優「倉成、少年からはなんて聞いてる？」%K%P
 Kuranari, what exactly did the Kid say?
 CN PLACEHOLDER
-Куранари... что именно сказал тебе Малой?
+Куранари... что именно он тебе сказал?
 
 武「いや、詳しくは何も……」%K%P
 I don't remember exactly, but...
@@ -481,7 +481,7 @@ CN PLACEHOLDER
 武「『何か調べ物らしい』とだけしか言わなかった。だから俺、直接訊きにきたんだけどな……」%K%P
 He just mentioned you were 'researching something'. So I thought I'd ask you myself.
 CN PLACEHOLDER
-Он просто упомянул, что ты что-то расследуешь. Вот я и решил спросить с глазу на глаз.
+Он просто упомянул, что ты что-то расследуешь. Вот я и решил спросить лично.
 
 優「…………」%K%P
 .........
@@ -526,7 +526,7 @@ CN PLACEHOLDER
 武「そういや、そんなこと言ってたっけなぁ」%K%P
 That reminds me, you mentioned him earlier.
 CN PLACEHOLDER
-Постой, а разве ты мне уже не говорила?
+Точно, ты о чём-то таком говорила.
 
 俺がここに来た初日のことだっただろうか。%K%P
 It must have been the first day I came to this place...
@@ -546,12 +546,12 @@ CN PLACEHOLDER
 武「なぁ、もしかして……何かわかったのか？」%K%P
 So... have you found something?
 CN PLACEHOLDER
-И... ты что-нибудь выяснила?
+И как... ты что-нибудь выяснила?
 
 優「ううん」%K%P
 Not yet.
 CN PLACEHOLDER
-Нет.
+Пока нет.
 
 優はゆっくり首を振る。%K%P
 You shook her head slowly.
@@ -591,12 +591,12 @@ CN PLACEHOLDER
 優「そのプロテクトを解く為の鍵……レミのセキュリティロックを外せる、緊急用の最終パスワード――それを、探してるのよ」%K%P
 And so I'm hunting for the key to unlock that protection—an emergency override.
 CN PLACEHOLDER
-Потому я охочусь за ключиком, что снимет эту хренову защиту... сбросит её к настройкам по умолчанию.
+Ключ к снятию этой хреновой защиты... Аварийный мастер-пароль, позволяющий разблокировать LeMMIH, – вот что я ищу.
 
 武「ほぅ、そうだったのか……」%K%P
 Oh, so that's what you've been up to...
 CN PLACEHOLDER
-Ах, так вот что ты делаешь...
+А, так вот что ты делаешь...
 
 優「……ええ」%K%P
 ...Yeah.
@@ -606,7 +606,7 @@ CN PLACEHOLDER
 優「でも、もうお手上げかなぁ」%K%P
 But I give up.
 CN PLACEHOLDER
-Но... я больше не могу-у-у...
+Я уже та-а-ак задолбалась...
 
 優は一旦手を止めた。%K%P
 You stopped typing.
@@ -616,7 +616,7 @@ CN PLACEHOLDER
 コンソールから振り返って、俺を見る。%K%P
 Taking her eyes off the console, she looked at me.
 CN PLACEHOLDER
-Убрав взгляд с консоли, она взглянула на меня.
+Оторвав взгляд от консоли, она взглянула на меня.
 
 武「なぁ、ところで……」%K%P
 Hey, by the way...
@@ -636,7 +636,7 @@ CN PLACEHOLDER
 武「ああ。空はレミのシステムの中にあるＡＩなわけだろ？　なんか影響あるんじゃないのか？」%K%P
 Well, since Sora is an AI program inside the LeMMIH system, won't she be affected?
 CN PLACEHOLDER
-Ну, Сора же ИИ-программа под управлением ОС LeMMIH. Это же повлияет и на неё, ведь так?
+Ну, Сора же ИИ-программа под управлением LeMMIH. Это же повлияет и на неё, ведь так?
 
 優「そうねぇ……」%K%P
 Hmm... Yes...
@@ -646,7 +646,7 @@ CN PLACEHOLDER
 優「もしプロテクトが解ければ、空は当然、裸になる」%K%P
 Naturally, if the protection is removed, Sora will be totally exposed... Naked.
 CN PLACEHOLDER
-Скорее всего, если снять защиту, Сора окажется беззащитной... голой.
+Скорее всего, если снять защиту, Сора окажется голой.
 
 武「裸……？」%K%P
 Naked...?
@@ -676,12 +676,12 @@ CN PLACEHOLDER
 優「ふーん、本当かなぁ……怪しいなぁ……」%K%P
 Yeah, sure... You seem pretty suspicious to me...
 CN PLACEHOLDER
-Хм-м... надо же... ладно, поверю...
+Хм-м... вот как... Что-то не верится...
 
 優「ま、いいけど」%K%P
 Well, I don't really care.
 CN PLACEHOLDER
-Эх... хрен с тобой...
+Ну... хрен с тобой...
 
 武「…………」%K%P
 .........
@@ -721,7 +721,7 @@ CN PLACEHOLDER
 武「つまり、空を構成するあらゆるソースデータを超大容量記憶ディスクか何かにコピーして……」%K%P
 I mean, you could copy all her source data to a high-capacity hard drive or something...
 CN PLACEHOLDER
-То есть, скопировать все её данные на вместительный носитель, вроде жёсткого диска или болванки...
+Ну, скопировать все её данные на вместительный носитель, вроде жёсткого диска или болванки...
 
 武「んで、外に持ち出したりなんてことも、できちゃうわけだろ？」%K%P
 And then take that data out of here by hand, right?
@@ -926,12 +926,12 @@ CN PLACEHOLDER
 優「空が黙っていることを含め、何者かのプログラムによって仕組まれたことなのかもしれない」%K%P
 On the one hand, someone might have created a program to orchestrate the whole thing, including keeping Sora silent.
 CN PLACEHOLDER
-Напротив, возможно существует программа, контролирующая ход вещей. Что в том числе и держит рот Соры на замке.
+Возможно, кто-то всё это подстроил с помощью программы, в том числе и молчание Соры.
 
 優「あるいは、空はこのことにまったく無関係で、何も知らされていないし、気づいてもいないのかもしれない」%K%P
 Or it could be that Sora may not be involved. Maybe she doesn't know anything or just hasn't noticed...
 CN PLACEHOLDER
-Или, что ещё более вероятно, Сора сама не в курсе. Она могла просто не заметить...
+А может, Сора вообще тут ни при чём. Ей ничего не сказали, да и сама она ни о чём не подозревает.
 
 武「…………」%K%P
 .........
@@ -966,7 +966,7 @@ CN PLACEHOLDER
 優「うん。どこにデータがあるかまでは、もうわかったのよ……」%K%P
 Yep, I'm certain the data is there...
 CN PLACEHOLDER
-Точняк. По крайней мере, я знаю где искать...
+Точняк. По крайней мере, я знаю, где искать...
 
 武「…………」%K%P
 .........
@@ -986,17 +986,17 @@ CN PLACEHOLDER
 優「このプロテクトがまた、なかなか解けなくって、頑固でねぇ〜」%K%P
 Cracking the security protection is going to be a real pain. This stubborn code!
 CN PLACEHOLDER
-Взломать защиту – не всё равно что щёлкать семечки. Дурацкий код!
+А эта защита ни в какую не поддаётся. Ну до чего же упря-я-ямая!
 
 優「だから、果たしてそこに何があるのか？　……というところまでは、まだまだ辿り着けてないってわけ」%K%P
 So what exactly awaits hidden inside...? It's a little too soon to go there.
 CN PLACEHOLDER
-Что же сокрыто там внутри? Нет, эта дверца ещё не открыта.
+Вот что там таится?.. До ответа на этот вопрос мне ещё как пешком до луны.
 
 優「結局、な〜んにもわかってないのと一緒だよ」%K%P
 Until I can get inside, it's the same as not knowing a thing.
 CN PLACEHOLDER
-Пока мы не окажемся внутри, это всё равно что не знать ничего.
+Считай, я не знаю вообще ничегошеньки...
 
 そう言って、優は大げさに肩をすくめる。%K%P
 You said this and then gave a big shrug.
@@ -1006,7 +1006,7 @@ CN PLACEHOLDER
 武「そっか……」%K%P
 Yeah...
 CN PLACEHOLDER
-Точно...
+Понимаю...
 
 武「でも、本当に何もわからないよりは、数倍マシだ」%K%P
 But I still think it's loads better than knowing nothing at all.
@@ -1036,7 +1036,7 @@ CN PLACEHOLDER
 優「もうちょっとだけ、頑張ってみようかな」%K%P
 Back to work.
 CN PLACEHOLDER
-Продолжим сеанс.
+Ладно, ещё немного попробую.
 
 武「ああ、頑張れ。まだ時間はある」%K%P
 Alright, You, good luck. There's still time.
@@ -1046,7 +1046,7 @@ CN PLACEHOLDER
 優「ＯＫ」%K%P
 Okay.
 CN PLACEHOLDER
-Точно.
+Окей.
 
 また俺に背を向け、優はキーを入力し始める。%K%P
 Turning her back to me, You began to peck at the keyboard.
@@ -1071,17 +1071,17 @@ CN PLACEHOLDER
 優「わかるもんだねぇ……」%K%P
 So I know there are clues to be found...
 CN PLACEHOLDER
-Так что я знаю, что должны быть улики...
+Так что я знаю, что должны быть зацепки...
 
 優「こんな何でもないような、無機質なコンピューターのプログラムにも、結構出るんだぁ……」%K%P
 Decoding something as inorganic as a computer program is possible because...
 CN PLACEHOLDER
-Расшифровать нечто неорганическое, вроде компьютерной программы, возможно. Потому что...
+Даже в такой, казалось бы, безликой вещи, как компьютерная программа, они довольно отчётливо проявляются...
 
 優「人間の、癖ってさぁ……」%K%P
 Even programmers have habits...
 CN PLACEHOLDER
-Даже у программистов есть тараканы в голове...
+Человеческие привычки...
 
 優はずっと、モニターだけを見ていた。%K%P
 For a long time, You stared at the monitor.
@@ -1131,7 +1131,7 @@ CN PLACEHOLDER
 『そうだ、倉成さん。ここから脱出できたら、まず何がしたいですか？』%K%P
 “Tell me, Kuranari-san, after you escape from here, what's the first thing you want to do?”
 CN PLACEHOLDER
-«Кстати, Куранари-сан... а что ты будешь делать, когда выберешься отсюда?»
+«Кстати, Куранари-сан... А что ты будешь делать, когда выберешься отсюда?»
 
 …………。%K%P
 .........
@@ -1141,17 +1141,17 @@ CN PLACEHOLDER
 あの言葉は、ただの薄っぺらい同情だったのだろうか？%K%P
 Were her words just a flimsy attempt at compassion?
 CN PLACEHOLDER
-Неужели её слова были лишь хрупкой попыткой изобразить сострадание?
+Неужели за её словами стояло лишь поверхностное сочувствие?
 
 『人が生きるということに、改めて触れている気がしているんです』%K%P
 “I feel like I've gained a new perspective on human life.”
 CN PLACEHOLDER
-«Мне кажется, я смогла взглянуть на человеческую жизнь под новым ракурсом.»
+«Мне кажется, я смогла взглянуть на человеческую жизнь под другим углом.»
 
 『みんな、明日を信じて、生きてるんですよね……』%K%P
 “Come on, everybody! Believe in tomorrow so you can live today...”
 CN PLACEHOLDER
-«...люди верят в завтрашний день, чтобы прожить сегодняшний...»
+«Ведь все живут, веря в завтрашний день...»
 
 すべてただの、プログラムされた言葉だと……。%K%P
 Were those words just robotic, programmed phrases...?
