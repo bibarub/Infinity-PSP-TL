@@ -1,7 +1,7 @@
 ﻿つぐみ「冗談じゃない！」%K%P
 I get so frustrated!
 CN PLACEHOLDER
-Серьёзно!
+Это уже ни в какие ворота!
 
 ゴンッ！%K%P
 Bam!
@@ -26,22 +26,22 @@ CN PLACEHOLDER
 つぐみ「『生きてさえいればいい』？」%K%P
 Is it really just 'enough to be alive'?
 CN PLACEHOLDER
-„Скажи спасибо, что можешь жить“?!
+„Хорошо, что мы живы“?!
 
 つぐみ「『仲間なんだから協力しろ』ですって？」%K%P
 You say, 'You're one of us, so you should cooperate'?
 CN PLACEHOLDER
-„Ты же один из нас... будь приветливей“?!
+„Мы должны держаться вместе“?!
 
 つぐみ「そうやって押しつけて、強要して、詭弁を並べ立てて」%K%P
 And that's how you keep pushing him to agree with you and buy into all your fake ideals.
 CN PLACEHOLDER
-Ты давил на него... заставлял согласиться... с твоими фальшивыми идеалами.
+Ты навязывал ему своё, принуждал его, накидывал один софизм на другой.
 
 つぐみ「無責任にも程がある……」%K%P
 I can't believe how irresponsible you can be...
 CN PLACEHOLDER
-Ты просто безответственный тип!..
+Это просто безответственно!..
 
 つぐみ「あなたはいったい、何者なのよ？」%K%P
 Who the hell do you think you are?
@@ -51,17 +51,17 @@ CN PLACEHOLDER
 つぐみ「よくもまぁ、そんなことが言えたものね……」%K%P
 You've really got some nerve talking like that...
 CN PLACEHOLDER
-И тебе ещё... хватает наглости так говорить...
+И как у тебя только язык повернулся такое сказать...
 
 武「だったら！　どうしろってんだよ！」%K%P
 So!? What else could I do!?
 CN PLACEHOLDER
-Думаешь, у меня был выбор?!
+И что, по-твоему, я должен был сделать?!
 
 武「何もせずに絶望して沈んでるよりも、ひとかけらでも希望を持ってたほうがずっといいはずだろ？」%K%P
 It's better than just standing by and watching him sink in despair. It's better to have a little hope than nothing at all, right?
 CN PLACEHOLDER
-Это лучше, чем стоять и наблюдать, как бедняга тонет в отчаянии. Лучше иметь хоть песчинку надежды, чем не иметь её вовсе.
+Уж лучше хоть на что-то надеяться, чем ничего не делать и тонуть в отчаянии, разве нет?
 
 つぐみ「偽善者」%K%P
 You're such a hypocrite.
@@ -71,37 +71,37 @@ CN PLACEHOLDER
 武「そういうお前はワガママ勝手な独善者……いや、偽悪者じゃないか！？」%K%P
 Well, you know what? You're selfish and self-righteous... and you're always talking like you don't care about anyone!
 CN PLACEHOLDER
-Кто бы говорил! Эгоистичная и самоуверенная... вечно прикидываешься, будто на окружающих тебе наплевать с высокой колокольни!
+Кто бы говорил! Сама только о себе думаешь и вечно считаешь, что права... Да нет, ты же просто прикидываешься хуже, чем есть!
 
 武「他人をわざと傷つけて、さんざん不愉快な思いをさせて……」%K%P
 You go around hurting people on purpose and making them feel like crap...
 CN PLACEHOLDER
-Специально задеваешь людей, смешиваешь их с дерьмом...
+Специально задеваешь людей, заставляешь чувствовать себя паршиво...
 
 武「わざわざ心象を悪くしやがって……！」%K%P
 And now you're trying to make me look bad...!
 CN PLACEHOLDER
-А теперь ещё и пытаешься выставить меня полным говнюком!..
+Ты же сама нарочно настраиваешь людей против себя!..
 
 つぐみ「違う……わざわざしてるわけじゃない」%K%P
 I don't... I'm not doing it on purpose.
 CN PLACEHOLDER
-Нет... не специально.
+Нет... не нарочно.
 
 つぐみ「いろんなことが、気に入らないだけよ」%K%P
 There's just a lot that I don't agree with.
 CN PLACEHOLDER
-Просто я много с чем не согласна.
+Просто мне многое не нравится.
 
 武「嘘つき」%K%P
 Liar.
 CN PLACEHOLDER
-Враньё.
+Врёшь.
 
 武「本当はお前は心の中では、そんなことはこれっぽちも望んじゃいないだろ！？」%K%P
 That's not the way you want things to happen in your heart, and you know that!
 CN PLACEHOLDER
-Сердцем ты желаешь совсем не того, что делаешь! И ты знаешь это лучше меня!
+Разве в глубине души ты хочешь совсем не этого?!
 
 武「どうして、いちいち突っかかるんだよ？」%K%P
 Why do you have to lash out at everything!?
@@ -111,27 +111,27 @@ CN PLACEHOLDER
 武「いい加減、素直になってみろよ」%K%P
 Why can't you just be yourself for once?
 CN PLACEHOLDER
-Можешь хоть раз набраться мужества, показать своё истинное лицо?
+Можешь хоть раз честно сказать, что чувствуешь?
 
 つぐみ「違う……素直じゃないのはあなた」%K%P
 You're wrong... You're the one who isn't being yourself!
 CN PLACEHOLDER
-Нет... это ты не показываешь истинного лица!
+Нет... это ты не показываешь настоящих чувств!
 
 武「俺は素直だよ」%K%P
 I'm always myself.
 CN PLACEHOLDER
-Да ну?
+Я и говорю как есть.
 
 つぐみ「ひねくれ者」%K%P
 You're so twisted.
 CN PLACEHOLDER
-Двухвостка.
+Циник.
 
 武「お前に言われたくないな」%K%P
 That's funny coming from you.
 CN PLACEHOLDER
-Знаешь поговорку? „Кто как обзывается“...
+Уж кто бы говорил.
 
 つぐみ「…………」%K%P
 .........
@@ -938,7 +938,7 @@ CN PLACEHOLDER
 つぐみ「でも、生きてて……よかったね……？」%K%P
 But it's okay, because... you're alive, right...?
 CN PLACEHOLDER
-Но... скажи спасибо, что можешь жить...
+Но... хорошо же... что ты жив?..
 
 武「！！」%K%P
 !
@@ -958,12 +958,12 @@ CN PLACEHOLDER
 武「お、お前っ！　よくもそんなこと言えるなっ！」%K%P
 H-How can you say something like that!?
 CN PLACEHOLDER
-К-Как ты можешь произносить ТАКОЕ?!
+К-как ты можешь произносить ТАКОЕ?!
 
 武「こんな目に遭わせといて、何が『生きててよかった』だよ！！」%K%P
 You just put him through something unimaginable and now you just say 'it's okay because you're alive'!
 CN PLACEHOLDER
-После всего, через что ты заставила его пройти, вдруг заявляешь „скажи спасибо, что можешь жить“?!
+После всего, через что ты заставила его пройти, вдруг заявляешь „хорошо, что ты жив“?!
 
 つぐみ「違う！」%K%P
 No!
@@ -1003,12 +1003,12 @@ CN PLACEHOLDER
 つぐみ「『生きてさえいればいい』なんて……そんな」%K%P
 And you can say it's 'enough to still be alive'...? Well, it isn't.
 CN PLACEHOLDER
-И ты ещё смеешь судить о жизни... нет...
+И ты ещё говоришь „хорошо, что мы живы“... Но это не так.
 
 つぐみ「そんなことはない。絶対に、絶対にない……！」%K%P
 It isn't. No matter what you say...!
 CN PLACEHOLDER
-Это не так! ... не знаешь... ни черта ты не знаешь!..
+Не так! ... Этого совсем недостаточно!
 
 つぐみ「私はそんなの、信じない！」%K%P
 I won't believe it!
@@ -1018,7 +1018,7 @@ CN PLACEHOLDER
 つぐみ「生きてるだけじゃ……生きてるとは言えないのよ！」%K%P
 It isn't enough to just have life... You can't say that's living!
 CN PLACEHOLDER
-Что значит жить?.. Это, по-твоему, можно назвать жизнью?!
+Просто быть живым... ещё не значит жить!
 
 武「…………」%K%P
 .........
@@ -2579,4 +2579,3 @@ CN PLACEHOLDER
 Shivering slightly in the cold, I wrapped my arms around my knees, and we all went to sleep.
 CN PLACEHOLDER
 Слегка озябнув от холода, я обнял руками колени и уснул вместе со всеми.
-
