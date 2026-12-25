@@ -231,7 +231,7 @@ CN PLACEHOLDER
 彼女の肩に、俺は手を添えた。%K%P
 I put my hand lightly on her shoulder.
 CN PLACEHOLDER
-Я осторожно положил совю руку ей на плечо.
+Я осторожно положил свою руку ей на плечо.
 
 だんだん、心配にもなってきていた。%K%P
 I was becoming more and more worried.
@@ -416,7 +416,7 @@ CN PLACEHOLDER
 鼻先だけを手から覗かせたチャミは、つぶらな瞳をつぐみに向けていた。%K%P
 Chami, who had only the tip of his nose visible, turned his beady eyes toward Tsugumi.
 CN PLACEHOLDER
-Из ладоней торчал лишь кончишь носа Чами. Он глядел на Цугуми своими глазками-бусинками.
+Из ладоней торчал лишь кончик носа Чами. Он глядел на Цугуми своими глазками-бусинками.
 
 武「な、何言ってんだよ！」%K%P
 Wh-What are you talking about!?
@@ -441,7 +441,7 @@ CN PLACEHOLDER
 両手の間隔はどんどん狭くなる。%K%P
 The space between her fingers got smaller and smaller.
 CN PLACEHOLDER
-Её ладони сходятся всё теснее
+Её ладони сходятся всё теснее.
 
 チャミは身をよじって、もがいている。%K%P
 Chami twisted his body and started to struggle.
@@ -508,7 +508,7 @@ CN PLACEHOLDER
 つぐみの声も、震えていた。%K%P
 Tsugumi's voice was also shaking.
 CN PLACEHOLDER
-Голос Цугуми затрясло.
+Голос Цугуми тоже дрожал.
 
 つぐみ「答えてよ……」%K%P
 Tell me...
@@ -1803,7 +1803,7 @@ CN PLACEHOLDER
 そうなんだ。じゃあ、どこに行っちゃったのかなぁ。%K%P
 Oh. Well, I wonder where they went then.
 CN PLACEHOLDER
-Эх. Тогда кудаони могли деться?
+Эх. Тогда куда они могли деться?
 
 ……知らない……。%K%P
 ...I don't know...
@@ -2258,7 +2258,7 @@ CN PLACEHOLDER
 つぐみ「『生きている者は、ずっと生きるべきなんだ』と言ったわよね、あなた……」%K%P
 'People who are alive should live as long as they can'... You said that, didn't you...?
 CN PLACEHOLDER
-„Живые существа по определению должны жить.“, – так ты сказал?..
+„Живые существа по определению должны жить“, – так ты сказал?..
 
 つぐみ「私は、生き長らえている」%K%P
 I'll survive.
@@ -2368,7 +2368,7 @@ CN PLACEHOLDER
 つぐみ「ううん……きっとあなたなんかよりずっと、バカなのよ……」%K%P
 Uumm... But you know what? You're way stupider than me...
 CN PLACEHOLDER
-Нет... Я веь куда глупее тебя...
+Нет... Я ведь куда глупее тебя...
 
 ゴンドラが大きく揺れた。%K%P
 The gondola swayed.
