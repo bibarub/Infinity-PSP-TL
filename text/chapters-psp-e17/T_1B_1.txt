@@ -818,7 +818,7 @@ CN PLACEHOLDER
 Попо...
 
 ？？「『ポポ』じゃないよぉ……」%K%P
-Her name's not 'Popo'...
+His name's not 'Popo'...
 CN PLACEHOLDER
 Его зовут не Попо...
 
@@ -954,12 +954,12 @@ CN PLACEHOLDER
 Сперва Пипи, пожалуйста!
 
 ココはピピを抱き上げて、思い切り背伸びをし、それを高く掲げた。%K%P
-Coco held Pipi up to me, stretching as far as she could to make her reach.
+Coco held Pipi up to me, stretching as far as she could to make him reach.
 CN PLACEHOLDER
 Коко подняла Пипи, подтянувшись на максимально возможную для неё высоту.
 
 俺はピピの前足をつかんで引っぱりあげ、天井の上に乗せた。%K%P
-I grabbed onto Pipi's front legs and pulled her out from the hole in the ceiling.
+I grabbed onto Pipi's front legs and pulled him out from the hole in the ceiling.
 CN PLACEHOLDER
 Я ухватил Пипи за передние лапы и вытащил его через отверстие в потолке.
 
@@ -1054,7 +1054,7 @@ CN PLACEHOLDER
 Конечно нет!
 
 ココ「ピピ語しかしゃべれないよ」%K%P
-She only speaks Piplish!
+He only speaks Piplish!
 CN PLACEHOLDER
 Только по гав-гавски!
 
@@ -1279,7 +1279,7 @@ CN PLACEHOLDER
 Гав-гав! Гав-гав! Гав!
 
 尻尾をぷるぷると振りながら、なぜかピピが、女の子のスカートのスソにかじりついた。%K%P
-Shaking her tail excitedly, Pipi latched onto the girl's skirt for some reason.
+Shaking his tail excitedly, Pipi latched onto the girl's skirt for some reason.
 CN PLACEHOLDER
 Возбуждённо виляя хвостом, Пипи без видимой причины вцепился в юбку девушки.
 
@@ -1330,7 +1330,7 @@ CN PLACEHOLDER
 О-ой, извини.
 
 ココはピピを抱き上げて、頭を軽く小突いた。%K%P
-Coco scooped up Pipi and rapped her lightly on the head.
+Coco scooped up Pipi and rapped him lightly on the head.
 CN PLACEHOLDER
 Коко оттащила Пипи и щёлкнула его по носу.
 
@@ -2550,7 +2550,7 @@ CN PLACEHOLDER
 И такой умница!
 
 ココ「そうっしょ？　そう思うっしょ？」%K%P
-Right?! Isn't she so clever?!
+Right?! Isn't he so clever?!
 CN PLACEHOLDER
 Ага! Именно!
 

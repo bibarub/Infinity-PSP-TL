@@ -800,12 +800,12 @@ CN PLACEHOLDER
 А? Чего послушать?
 
 ココ「さっき言おうとしたコメッチョのことだよ」%K%P
-The joke I was just talking about. It's a merry joke.
+The joke I was just talking about. It's an Amejo.
 CN PLACEHOLDER
 Амекдот, который я хотела рассказать всем чуть раньше.
 
 武「こ、こめっちょ？」%K%P
-A... merry joke?
+A... Amejo?
 CN PLACEHOLDER
 А... амек... дот?
 
@@ -820,7 +820,7 @@ CN PLACEHOLDER
 Нет, не слышал... Что это такое?
 
 ココ「アメリカンジョークのことだってば……米っちょ、米っちょ」%K%P
-They're American jokes. Get it? 'Ameri-joke'.
+They're American jokes. Get it? 'Amejo'.
 CN PLACEHOLDER
 Аме-кдот – это американский анекдот. Ну, понял? „Аме-кдот“.
 
