@@ -61,12 +61,12 @@ CN PLACEHOLDER
 ココ「ホクたんは、ココのいる世界のこと、知ってるはずでしょ？」%K%P
 You know aaaaall about the world I'm in, right?
 CN PLACEHOLDER
-Ты знаешь всё о мире, в котором живу я.
+Ты ведь должен знать всё о мире, в котором живу я?
 
 ココ「そこには、マヨちゃんがいなくて、つぐみんがケガしちゃって、顔の違うもうひとりの自分が存在して……」%K%P
 Mayo-chan's not there, and Tsugumin got hurt, and there's another you with a different face...
 CN PLACEHOLDER
-О том, что Майо не существует; о том, что Цугумин поранилась; о другом тебе, с другим лицом...
+О том, что Майо не существует; о том, что Цугумин поранилась; о другом тебе с другим лицом...
 
 つぐみが……ケガを……。%K%P
 Tsugumi... injured...
@@ -361,22 +361,22 @@ CN PLACEHOLDER
 はだけた着衣の向こうに、彼女の白い下着がのぞいていた。%K%P
 Past the skirt I was holding, I could see the white of her panties.
 CN PLACEHOLDER
-За юбкой, что я держу, проглядывает белизна её белых трусиков.
+За юбкой, что я держу, проглядывает белое нижнее бельё.
 
 なめらかな太腿のライン。%K%P
 The smooth curve of her thigh.
 CN PLACEHOLDER
-Гладкие очертания её бёдер.
+Плавные очертания её бёдер.
 
 みずみずしく、すべやかな肌。%K%P
 Her smooth, silky skin.
 CN PLACEHOLDER
-Глянец её кожи.
+Свежая, шелковистая кожа.
 
 ――傷跡。%K%P
 —The scar.
 CN PLACEHOLDER
-...и шрам.
+Шрам.
 
 そこに、確かに傷跡は残っていた。%K%P
 There was definitely a scar there.
@@ -396,17 +396,17 @@ CN PLACEHOLDER
 つぐみ「今から１２年前、私はあるウイルスに感染した」%K%P
 Twelve years ago, I was infected with a virus.
 CN PLACEHOLDER
-Двенадцать лет назад я была заражена вирусом.
+Двенадцать лет назад я заразилась вирусом.
 
 つぐみ「そのウイルスのおかげで、ウイルスのせいで……」%K%P
 Because of that virus... The virus...
 CN PLACEHOLDER
-Этот вирус... он...
+Благодаря этому вирусу... Нет, из-за него...
 
 つぐみ「私の遺伝子のコードは書き換えられてしまった」%K%P
 It rewrote my genetic code.
 CN PLACEHOLDER
-Перезаписал мой генетический код.
+...мой генетический код был переписан.
 
 つぐみ「細胞は、日々生まれ変わっている」%K%P
 Cells are reborn every day.
@@ -461,7 +461,7 @@ CN PLACEHOLDER
 つぐみ「私の免疫機能、並びに代謝効率は、著しく能力向上し……」%K%P
 My immune system and my metabolic rate were remarkably improved...
 CN PLACEHOLDER
-Мои иммунная система и уровень обмена веществ значительно улучшились...
+Мой иммунитет значительно усилился, а эффективность обмена веществ возросла...
 
 つぐみ「テロメアは回復し続けるようになった……」%K%P
 My telomeres began to regenerate themselves...
@@ -506,7 +506,7 @@ CN PLACEHOLDER
 一般的に『キュレイウイルス』と言った場合には、それは、ヒトにしか感染しない『ヒト・キュレイウイルス』のことを指している。%K%N
 When people simply say “the Curé virus”, they're actually referring to the human version of the virus.
 CN PLACEHOLDER
-Когда люди говорят «Вирус Curé», то имеют в виду человеческую версию вируса.
+Когда люди говорят «вирус Curé», то имеют в виду человеческую версию вируса.
 
 変異体として、サルにしか感染しないキュレイや、ネズミにしか感染しないキュレイも発見されてはいるが……%K%N
 There are variants, such as the monkey-specific Curé, the rat-specific Curé...
@@ -786,12 +786,12 @@ CN PLACEHOLDER
 と言ったとたん……%K%P
 The instant I said that...
 CN PLACEHOLDER
-Я не успел опомниться...
+Стоило мне это сказать...
 
 俺の身体は、引き寄せられていた。%K%P
 My body was being pulled.
 CN PLACEHOLDER
-Как был прижат к полу.
+...как Цугуми притянула меня к себе.
 
 物凄い腕力だというわけではないのに、まったく抗えなかった。%K%P
 Although she wasn't abnormally strong, I found it impossible to resist her.
@@ -806,12 +806,12 @@ CN PLACEHOLDER
 白いゴンドラの上。%K%P
 Inside the white gondola.
 CN PLACEHOLDER
-Внутри белой гондолы...
+Внутри белой гондолы.
 
 俺の身体に、つぐみの身体が覆い被さっている。%K%P
 Tsugumi's body was covering mine.
 CN PLACEHOLDER
-...тело Цугуми на моём.
+Цугуми лежит на мне, накрыв меня всем телом.
 
 彼女の息吹を感じる。%K%P
 I felt her breath.
@@ -831,7 +831,7 @@ CN PLACEHOLDER
 彼女の首筋から、何かが香っていた。%K%P
 A fragrant smell wafted from her neck.
 CN PLACEHOLDER
-Её запах.
+От её шеи исходит какой-то аромат.
 
 ジャコウの匂い。%K%P
 A musky smell.
@@ -841,7 +841,7 @@ CN PLACEHOLDER
 甘い、匂い……。%K%P
 A sweet smell...
 CN PLACEHOLDER
-Он кружит мне голову...
+Он такой сладкий...
 
 つぐみ「嘘でしょう？」%K%P
 You're kidding, right?
@@ -1016,7 +1016,7 @@ CN PLACEHOLDER
 つぐみ「……見たいの？」%K%P
 ...You want to see it?
 CN PLACEHOLDER
-...показать?
+...Показать?
 
 つぐみは手を放した。%K%P
 She removed her hand.
@@ -1046,12 +1046,12 @@ CN PLACEHOLDER
 つぐみ「もしも、すべてを、知ったら……」%K%P
 If you knew everything...
 CN PLACEHOLDER
-Если... ты... узнаешь... всё...
+Если ты узнаешь всё...
 
 つぐみ「こんなの人間じゃないって、思うかもしれないわ……」%K%P
 You might think that there's no way I could be human...
 CN PLACEHOLDER
-То можешь решить, что... я не могу... быть человеком...
+То можешь решить, что я и вовсе не человек...
 
 武「嫌か？」%K%P
 You don't want me to look?
@@ -1126,7 +1126,7 @@ CN PLACEHOLDER
 つぐみ「武にだけは……全部、見せてあげるから……」%K%P
 I'll show you... Only you.
 CN PLACEHOLDER
-Такэси... я покажу тебе... всё.
+Такэси... только тебе я покажу... всё.
 
 ぱさり……。%K%P
 I heard the sound...
@@ -1216,17 +1216,17 @@ CN PLACEHOLDER
 俺はつぐみを求め、つぐみは俺を求めた。%K%P
 I wanted Tsugumi, and she wanted me.
 CN PLACEHOLDER
-Я возжелал Цугуми, а она меня.
+Я хотел Цугуми, и Цугуми хотела меня.
 
 つぐみは俺のすべてを受け入れ、俺はつぐみのすべてを受け入れた。%K%P
 She accepted all of me, and I accepted all of her.
 CN PLACEHOLDER
-Она приняла меня, а я принял её.
+Цугуми приняла меня целиком, и я принял её целиком.
 
 俺達は重なり合い、ひとつになっていた。%K%P
 We overlapped until we became one.
 CN PLACEHOLDER
-Мы соединились, стали единым целым.
+Мы слились воедино.
 
 ………………。%K%P
 .........
@@ -1251,7 +1251,7 @@ CN PLACEHOLDER
 やわらかな優しい感触を、俺は後頭部に感じた。%K%P
 I felt the lovely softness of her flesh on the back of my head.
 CN PLACEHOLDER
-Я ощущаю затылком прелестную мягкость её плоти.
+Я ощущаю затылком прелестную мягкость её бёдер.
 
 クヴァレはすでに何周もフロアをめぐり、再び暗がりを進んでいる最中だった。%K%P
 The gondola had circled the floor many times and was moving again through the darkness.
@@ -1501,7 +1501,7 @@ CN PLACEHOLDER
 つぐみ「内緒♪」%K%P
 It's a secret〜
 CN PLACEHOLDER
-Сек-рет.
+А это секрет.
 
 つぐみ「ふふふふふふっ♪」%K%P
 Hmm-hmmm〜

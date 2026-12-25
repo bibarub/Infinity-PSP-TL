@@ -166,7 +166,7 @@ CN PLACEHOLDER
 空「センサーの突発的な故障によって、調査結果判明までの想定時間は通常の３倍になっています」%K%P
 Due to a sudden sensor failure, the results of my investigation will take approximately three times longer than usual.
 CN PLACEHOLDER
-Из-за неожиданного отказа нескольких сенсоров на получение результатов расследования уйдёт примерно в три раза больше времени, чем обычно.
+Из-за внезапного отказа сенсоров результаты проверки ожидаются в три раза позже обычного.
 
 武「…………」%K%P
 .........
@@ -586,7 +586,7 @@ CN PLACEHOLDER
 空「目に見えているもの、音に聞こえているものは、現実……」%K%P
 Everything you see and everything you hear is reality...
 CN PLACEHOLDER
-Всё, что ты видишь и слышишь – реальность...
+Всё, что ты видишь и слышишь, – реальность...
 
 空「でも、それは真実なのかどうか……？」%K%P
 But is it true or not...?
@@ -846,7 +846,7 @@ CN PLACEHOLDER
 空「クヴァレの入り口で、倉成さんの生体反応を見つけました」%K%P
 I found your life reading at the entrance to Qualle.
 CN PLACEHOLDER
-Оказалось, что рядом с Qualle зарегистрирован биосигнал Куранари-сана.
+Оказалось, что рядом с Квалле зарегистрирован биосигнал Куранари-сана.
 
 武「…………！？」%K%P
 ...!?
@@ -981,7 +981,7 @@ CN PLACEHOLDER
 空「そもそも、ＬｅＭＵの天井も、壁も、すべてが私の目なんです」%K%P
 LeMU's ceiling, walls, everything, are my eyes.
 CN PLACEHOLDER
-Потолки, стены, всё, что есть в LeMU – это мои глаза.
+Потолки, стены, всё, что есть в LeMU, – это мои глаза.
 
 空「目を背けることは、できません」%K%P
 I can't turn them off.
@@ -1416,7 +1416,7 @@ CN PLACEHOLDER
 空「私は有機物を摂取する必要がありません」%K%P
 I have no need to consume organic matter.
 CN PLACEHOLDER
-Мне не нужно уничтожать органические формы жизни.
+Мне не нужно потреблять органические вещества.
 
 空「生命を維持する為に食事をとることは、ありません」%K%P
 It is unnecessary for me to eat to continue life.
@@ -1721,7 +1721,7 @@ CN PLACEHOLDER
 空「あなたは、倉成武と小町つぐみがクヴァレで会っているのを覗き見た」%K%P
 You spied on Kuranari Takeshi and Komachi Tsugumi when they were at Qualle.
 CN PLACEHOLDER
-Ты шпионила за Куранари Такэси и Комати Цугуми, когда те были в Qualle.
+Ты шпионила за Куранари Такэси и Комати Цугуми, когда те были в Квалле.
 
 空「の、覗き見たわけじゃないっ……」%K%P
 I... I wasn't spying...
@@ -2481,7 +2481,7 @@ CN PLACEHOLDER
 俺のいない間に、優とココが少年を説得してくれたらしい。%K%P
 While I'd been gone, it seemed that You and Coco had been able to talk some sense into him.
 CN PLACEHOLDER
-Видимо, пока меня не было, Ю и Коко смогли привнести логики в его внутренний хаос.
+Видимо, пока меня не было, Ю и Коко сумели его успокоить.
 
 きっと一時的に記憶が錯乱してしまって、そのせいで彼はつい熱くなってしまったのだろう、と優は言った。%K%P
 You told me that he'd probably been upset by a reoccurring memory and had gotten worked up in spite of himself.
@@ -2491,12 +2491,12 @@ CN PLACEHOLDER
 俺もあの時取り乱して、随分ひどいことを言ってしまったと思う。%K%P
 I felt that I'd gotten out of hand and had said some terrible things myself.
 CN PLACEHOLDER
-Понимая, что вышел из себя и наговорил много лишнего, я обошёл всех и извинился.
+Я ведь тоже тогда вышел из себя и, думаю, наговорил ему немало обидного.
 
 その場にいた皆にきっちり詫び、頭を下げた。%K%P
 I went around to everyone there and apologized.
 CN PLACEHOLDER
-%P
+Я попросил прощения у всех присутствующих.
 
 それから、程なくして……%K%P
 Soon afterward...
@@ -2506,7 +2506,7 @@ CN PLACEHOLDER
 レミの端末から直接、会議室へと報告が入った。%K%P
 A report came to us in the conference room, directly from LeMMIH's terminal.
 CN PLACEHOLDER
-В Комнату переговоров, прямо с терминала LeMMIH, пришло сообщение.
+В Комнату переговоров прямо с терминала LeMMIH пришло сообщение.
 
 報告データの内容を、優が読み上げる。%K%P
 You read out the contents to all of us.
@@ -2516,12 +2516,12 @@ CN PLACEHOLDER
 ３階・ドリットシュトックの隔離区画――%K%P
 Third floor: Dritter Stock partition schematic—
 CN PLACEHOLDER
-Третий этаж: схема Дритте Шток.
+Третий этаж, Дритте Шток: Изолированная зона...
 
 『コスミッシャー・ヴァル』の部屋が、完全浸水した。%K%P
 The “Cosmic Whale” room had flooded completely.
 CN PLACEHOLDER
-Затоплен модуль с залом Космического кита.
+Затоплен зал Космического кита.
 
 犠牲者：なし。%K%P
 Casualties: None.
@@ -2541,5 +2541,5 @@ CN PLACEHOLDER
 寒さに少し震える膝を抱いて、俺達は眠る。%K%P
 Shivering slightly in the cold, I wrapped my arms around my knees, and we all went to sleep.
 CN PLACEHOLDER
-Слегка озябнув от холода, я обнял руками колени и уснул вместе со всеми.
+Обхватив колени и слегка дрожа от холода, мы засыпаем.
 

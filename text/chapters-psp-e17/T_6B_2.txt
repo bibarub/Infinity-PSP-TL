@@ -1171,7 +1171,7 @@ CN PLACEHOLDER
 部屋は定員を越えていて、やはり狭かった。%K%P
 With everyone in there, it was fairly crowded.
 CN PLACEHOLDER
-Сказать, что здесь тесно – значит не сказать ничего.
+Сказать, что здесь тесно, – значит не сказать ничего.
 
 空「加圧が完了すれば、部屋の奥の扉が自動で開いて、リフトへ行けるようになりますから」%K%P
 Once the compression is completed, the door on the far side should open, and you can enter the elevator.

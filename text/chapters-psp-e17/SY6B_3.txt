@@ -181,7 +181,7 @@ CN PLACEHOLDER
 男「だが、隔壁の強度を見誤ったとも思えない」%K%P
 I don't think we got the partition strength wrong.
 CN PLACEHOLDER
-Не думаю, что мы неверно расчитали прочность конструкции.
+Не думаю, что мы неверно рассчитали прочность конструкции.
 
 男「原因が……まったくわからない」%K%P
 So... we don't know what caused it.
@@ -251,7 +251,7 @@ CN PLACEHOLDER
 男「………ブリック・ヴィンケル………現れ…………のか………」%K%P
 ...Blick Winkel... is... here...
 CN PLACEHOLDER
-...Блик Винкель... он... здесь...
+...Блик Винкель... появ............ся?..
 
 通信が……途絶えた。%K%P
 And then... communications were cut off.

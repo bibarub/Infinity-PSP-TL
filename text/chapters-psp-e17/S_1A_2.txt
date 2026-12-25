@@ -891,7 +891,7 @@ CN PLACEHOLDER
 優「私のときは『ユナイテッド・ランド』だったけど……『ＬｅＭＵ』に変わったんだ？」%K%P
 When I was there, we went to United Land... but I guess they changed it to LeMU, huh?
 CN PLACEHOLDER
-Когда я училась, нас отправляли на %TS114United Land%TE... Но, похоже, теперь они сменили место на LeMU?
+Когда я училась, нас отправляли в %TS114Юнайтедленд%TE... Но, похоже, теперь они сменили место на LeMU?
 // United Land - какой-то еще тематический парк, на него есть заметка
 
 マヨ「先輩、見かけませんでした？　他の生徒」%K%P
@@ -1585,7 +1585,7 @@ CN PLACEHOLDER
 沙羅「あっ、ああっ……せ、先輩……先輩……先輩……」%K%P
 Hey... Hey! Senpai... Senpai...
 CN PLACEHOLDER
-Э-э... а-а-а! С-сэмпай... сэмпай... сэмпа-а-ай...
+Э-э... а-а-а! С-Сэмпай... Сэмпай... Сэмпа-а-ай...
 
 沙羅「先輩の指先が、私の鼻の中に……」%K%P
 Senpai... Your finger is in my nose...
@@ -1600,7 +1600,7 @@ CN PLACEHOLDER
 沙羅「そして今、先輩と私はひとつに……」%K%P
 And now Senpai and I become one...
 CN PLACEHOLDER
-И теперь мы с сэмпаем стали единым целым...
+И теперь мы с Сэмпаем стали единым целым...
 
 優「ぐ〜りぐ〜りぐり……」%K%P
 Goooooeeey...
@@ -2186,17 +2186,17 @@ CN PLACEHOLDER
 沙羅「『影のある男』的な匂いがするもん」%K%P
 It sounds kind of like an international man of mystery kind of thing.
 CN PLACEHOLDER
-Ты будто международный человек-загадка!
+Ты прям какой-то „парень с тёмным прошлым“!
 
 沙羅「ほら、例えばさぁ……闇の組織に追われてる、暗殺者みたいな」%K%P
 Like maybe... You could be being hunted by an underground organization, or assassins, or something.
 CN PLACEHOLDER
-Может быть... за тобой охотится какая-нибудь подпольная организация или наёмные убийцы?
+Ну, например... ассассин, за которым охотится какая-нибудь тайная организация?
 
 少年「暗殺者……」%K%P
 Assassins...
 CN PLACEHOLDER
-;Мальчик«Наёмные убийцы?..»%K%P
+;Мальчик«Ассассин?..»%K%P
 
 少年「ぼ、ぼくは人殺しなんか、してないよ！」%K%P
 I-I wouldn't kill anybody!
@@ -2481,7 +2481,7 @@ CN PLACEHOLDER
 狭い通路の突き当たり――小さな扉の前だった。%K%P
 Was in front of a small door at the end of a narrow corridor.
 CN PLACEHOLDER
-Небольшая дверь в конце узкого коридора.
+Конец узкого коридора – перед маленькой дверью.
 
 中央に『ＨＩＭＭＥＬ』というアルファベットの刻印がある。%K%P
 In the middle, the word “HIMMEL” was engraved.
