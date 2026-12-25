@@ -514,7 +514,7 @@ CN PLACEHOLDER
 М-м?
 
 ココ「最近ね、友達からちょーうけるコメッチョ教わったの！」%K%P
-My friend told me a real good joke the other day!
+My friend told me a real good Amejo the other day!
 CN PLACEHOLDER
 Мне друг недавно рассказал такой прикольный амекдот!
 
@@ -769,7 +769,7 @@ CN PLACEHOLDER
 (Блин, как же её зовут?..)
 
 ココ「ねえ？　ココのコメッチョ、気にならない？」%K%P
-Hey. Don't you want to hear my joke?
+Hey. Don't you want to hear my Amejo?
 CN PLACEHOLDER
 Эй. А ты не хочешь послушать амекдот?
 
