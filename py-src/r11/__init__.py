@@ -91,7 +91,7 @@ def clean_translation_enc_issues(line: str) -> str:
   # russian quotation marks
   line = line.replace("\u00ab", "\u300a")
   line = line.replace("\u00bb", "\u300b")
-  line = line.replace("„", "\"")
+
   return line
 
 def clean_cn_translation_line(line: str) -> str:
@@ -105,19 +105,29 @@ def clean_en_translation_line(line: str) -> str:
 def clean_ru_translation_line(line: str) -> str:
   line = line.replace("'аки'", "%CFA4Fаки%CFFFF")
   line = line.replace("'хару'", "%CDE3Fхару%CFFFF")
-  line = line.replace("“", "\"")
+  #line = line.replace("“", "\"")
   line = line.replace("‘", "'")
   line = line.replace("’", "'")
   return line
 
 def clean_en_translation_line_r11(line: str) -> str:
-  line = line.replace("\u2015\u2015", "\u2015") # double em dash '——' -> single em dash '—'
   line = line.replace("'''I'''", "%CFFF0I%CFFFF") # ワタシ (katakana-watashi)
-  line = line.replace("'''me'''", "%CFFF0me%CFFFF") # ワタシ (katakana-watashi)
+  line = line.replace("'''My'''", "%CFFF0My%CFFFF")
+  line = line.replace("'''me'''", "%CFFF0me%CFFFF")
+  line = line.replace("'''my'''", "%CFFF0my%CFFFF")
+  line = line.replace("'''myself'''", "%CFFF0myself%CFFFF")
+
   line = line.replace("''I''", "%CFFCFI%CFFFF") # ENOMOTO's "私" (kanji-watashi)
-  line = line.replace("''me''", "%CFFCFme%CFFFF") # ENOMOTO's "私" (kanji-watashi)
+  line = line.replace("''My''", "%CFFCFMy%CFFFF")
+  line = line.replace("''me''", "%CFFCFme%CFFFF")
+  line = line.replace("''my''", "%CFFCFmy%CFFFF")
+  line = line.replace("''myself''", "%CFFCFmyself%CFFFF")
+
   line = line.replace("'I'", "%C88FFI%CFFFF") # YUKIDOH's "俺" (kanji-ore)
-  line = line.replace("'me'", "%C88FFme%CFFFF") # YUKIDOH's "俺" (kanji-ore)
+  line = line.replace("'My'", "%C88FFMy%CFFFF")
+  line = line.replace("'me'", "%C88FFme%CFFFF")
+  line = line.replace("'my'", "%C88FFmy%CFFFF")
+  line = line.replace("'myself'", "%C88FFmyself%CFFFF")
   return line
 
 def clean_ru_translation_line_r11(line: str) -> str:

@@ -86,7 +86,7 @@ Which one do you want, Kokoron?
 ゆに「メロン味と、パイン味があるんだよ」%K%P
 There's a melon-flavored and pineapple-flavored one.
 悠尼「有蜜瓜味和菠萝味的」
-Одна со вкусом дыни, другая ― ананаса.
+Одна со вкусом дыни, другая – ананаса.
 
 こころ「そうねぇ……」%K%p
 Let's see...
@@ -446,12 +446,12 @@ After a bit of friendly chatter, I gather my resolve and decide to ask him:
 ゆには双子？
 Is Yuni a twin?
 悠尼是双胞胎？
-Юни ― близнец?
+Юни – близнец?
 
 ゆにはクローン？
 Is Yuni a clone?
 悠尼是克隆人？
-Юни ― клон?
+Юни – клон?
 
 こころ「ゆに、あなたって双子とかじゃないよね？」%K%P
 Yuni, you're not a twin or anything, right?
@@ -466,7 +466,7 @@ Yuni exists as two people.
 その最も単純な解が『双子』である可能性だ。%K%P
 The simplest solution would be if he were a twin.
 最简单的解释就是“双胞胎”。
-Самое простое этому объяснение ― у Юни есть брат-близнец.
+Самое простое этому объяснение – у Юни есть брат-близнец.
 
 彼が双子なら、こことスフィアの２箇所でゆにを目撃したことに、矛盾はなくなる。%K%P
 If he were a twin, that would take care of the contradiction of witnessing him both here and at SPHIA.
@@ -474,7 +474,7 @@ If he were a twin, that would take care of the contradiction of witnessing him b
 Если у него есть близнец, то это объяснит одну из загадок: как Юни может одновременно находиться и здесь, и в SPHIA.
 
 しかし――%K%P
-However——
+However—
 可是——
 Однако...
 
@@ -521,7 +521,7 @@ Yuni exists as two people.
 その最も単純な解が『クローン』である可能性だ。%K%P
 The simplest solution would be if he were a clone.
 最简单的解释就是“克隆人”。
-Самое простое этому объяснение ― один из них является клоном.
+Самое простое этому объяснение – один из них является клоном.
 
 彼がクローンなら、こことスフィアの２箇所でゆにを目撃したことに、矛盾はなくなる。%K%P
 If he were a clone, that would take care of the contradiction of witnessing him both here and at SPHIA.
@@ -529,7 +529,7 @@ If he were a clone, that would take care of the contradiction of witnessing him 
 Если у него есть клон, то это объяснит одну из загадок: как Юни может одновременно находиться и здесь, и в SPHIA.
 
 しかし――%K%P
-However——
+However—
 可是——
 Однако...
 
@@ -974,7 +974,7 @@ It would be best to just ask Yuni.
 Лучше всего, конечно, было бы спросить у Юни.
 
 しかし――私は思う。%K%N
-But——I wonder.
+But—I wonder.
 不过——我觉得。
 Но... что странно...
 
@@ -1004,7 +1004,7 @@ I won't confuse him unnecessarily.
 Не хочется лишний раз приводить его в замешательство без повода.
 
 ただでさえ、遭難という極限状況にあるのだから――%K%P
-Because we're on the brink in an extreme situation here which could be called a disaster——
+Because we're on the brink in an extreme situation here which could be called a disaster—
 现在本来就已经遇难，大家都处于极限状态之中——
 Поскольку мы и без этого здесь и сейчас в такой ситуации, которую впору назвать катастрофической.
 
@@ -1016,7 +1016,8 @@ I nod to myself once and put my hand on the ladder to climb up.
 上にあがると、黄泉木がイスに座って%TS024ナイフの手入れ%TEをしていた。%K%P
 When I go up, I see Yomogi sitting in a chair doing %TS024knife maintenance%TE.
 上去以后，黄泉木正坐在椅子上摆弄他的%TS024小刀%TE.。
-Поднявшись наверх, я вижу Ёмоги, который сидит на стуле и чистит нож.
+Поднявшись наверх, я вижу Ёмоги, который сидит на стуле и %TS024чистит нож%TE.
+// переписать бы под термин?
 
 布きれでナイフの刃を拭いている。%K%P
 He's wiping the blade of the knife with a cloth.
@@ -1061,7 +1062,7 @@ Yomogi continues to carefully wipe the blade as he says that.
 黄泉木「ナイフってのはデリケートな代物なんだ」%K%P
 A knife is a delicate thing.
 黄泉木「小刀是精细的物件」
-Нож ― это деликатный инструмент.
+Нож – это деликатный инструмент.
 
 黄泉木「きちんと日頃から手入れしてあげないと、いざってときに役に立たなくなるからね」%K%P
 If you don't take care of it on a regular basis, it might not be of any use when you need it the most.
@@ -1121,7 +1122,7 @@ I pull it out from the sheath.
 全長３４，５ｃｍくらい。刃の長さは２０ｃｍくらいだ。%K%P
 The overall length is about 34.5 cm. The blade itself is about 20 cm in length.
 全长３４．５厘米左右，刃长大约２０厘米。
-Длина ножа примерно тридцать четыре сантиметра, из них сантиметров двадцать ― лезвие.
+Длина ножа примерно тридцать четыре сантиметра, из них сантиметров двадцать – лезвие.
 
 刃は分厚く、５ｍｍくらいはありそうだ。%K%P
 The blade is thick, about 5 mm at the blunt end.
@@ -1194,12 +1195,12 @@ The oil from your fingers will rub off!
 Ты оставишь на нём жир с пальцев!
 
 こころ「あ、ご、ごめんなさ――……」%K%P
-Ah, s-sorr——...
+Ah, s-sorr—...
 心「啊，对、对不起……」
 Ой, из-извинит...
 
 謝ろうとした、その時――%K%P
-I try to apologize, and at that instant——
+I try to apologize, and at that instant—
 就在我想要道歉的时候——
 Я пытаюсь извиниться, но в этот момент...
 

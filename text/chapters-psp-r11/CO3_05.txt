@@ -134,7 +134,7 @@ First, I have to confirm the time...
 Прежде всего, я должна узнать время...
 
 ――って、やっぱり腕時計がない！%K%P
-——Argh, as I thought, the wristwatch isn't here!
+—Argh, as I thought, the wristwatch isn't here!
 ——手表果然不在了。
 ...тц, так и думала, что часов не будет!
 
@@ -154,7 +154,7 @@ I check in my pocket.
 Я проверяю карманы...
 
 ――ない。%K%P
-——Not here.
+—Not here.
 ——没有。
 Нету.
 
@@ -164,7 +164,7 @@ The ladder of the bunk bed.
 Лестница у кровати...
 
 ――ない。%K%P
-——Not here.
+—Not here.
 ——没有。
 Нету.
 
@@ -174,7 +174,7 @@ Turning my head around, I survey the place.
 Я принимаюсь оглядывать комнату и повсюду их искать.
 
 ――あった。%K%P
-——Found it.
+—Found it.
 ——有了。
 Нашла!
 
@@ -466,7 +466,7 @@ I want you to speak more in Japanese...
 なんてことは、とてもこんな子ども相手に言えなかった。%K%P
 But I simply can't tell this to my child opponent.
 可是面对这样的小孩子，我说不出口……
-Но я просто не могу сказать это моему оппоненту ― он же ребёнок.
+Но я просто не могу сказать это моему оппоненту – он же ребёнок.
 
 こころ「なんでもない。あはは、つ、続けて……」%K%P
 Nothing. Ahaha, please continue...
@@ -561,7 +561,7 @@ I understand that there is credibility in palm reading, but...
 こころ「ゆにがちゃんと占えるかどうかは、また別の話よね？」%K%P
 Whether or not Yuni can really predict things, that's another matter.
 心「不过这和悠尼的占卜是两回事，对吧……」
-Действительно ли ты можешь предсказывать ― это уже другой вопрос.
+Действительно ли ты можешь предсказывать – это уже другой вопрос.
 
 ゆに「あ〜、ヒドイよ！」%K%P
 Ah〜, how cruel!
@@ -644,7 +644,7 @@ Isn't it... the plane crash?
 Разве это... не авиакатастрофа?
 
 こころ「ゆにったら、やっぱりインチキ――」%K%P
-Yuni's a faker after all——
+Yuni's a faker after all—
 心「悠尼果然是骗子——」
 Юни всё-таки мошенник...
 
@@ -709,9 +709,9 @@ I think he's referring to that, but,
 Наверное, речь об этом.
 
 違う――。%K%P
-I'm wrong——
+I'm wrong—
 可是我错了——
-Да, скорее все―
+Да, скорее все–
 
 ゆに「刃物で刺された死体だよ……」%K%P
 A dead body stabbed with a knife...
@@ -729,17 +729,17 @@ I take a hard look at the eyes of the child in front of me.
 Я пристально заглядываю ему в глаза.
 
 ゆにのまん丸な目は、澄みきっていて――%K%P
-Yuni's full, round eyes are clear——
+Yuni's full, round eyes are clear—
 悠尼浑圆的瞳孔是那么清澈——
 Широко раскрытые глаза Юни такие кристально чистые...
 
 吸い込まれそうに感じるほど深くて――%K%P
-And so deep, I feel I'm being sucked into them——
+And so deep, I feel I'm being sucked into them—
 好像要将人吸入一般深邃——
 ...и такие глубокие, что кажется, будто я тону в них.
 
 私は呼吸をするのも忘れ――%K%P
-I forget to even breathe——
+I forget to even breathe—
 我甚至忘记了呼吸——
 Я даже перестаю дышать...
 
@@ -1244,7 +1244,7 @@ So then, who!?
 И с кем же?!
 
 黛「もしかして――」%K%P
-Could it be——
+Could it be—
 黛「难道是——」
 Может быть...
 
@@ -1276,12 +1276,12 @@ Which reminds me... Mayuzumi got really worked up over me calling myself “Yuki
 それに以前、彼女が自分自身の昔の写真を眺めながら、『悟』という名を呟いていたこともあった。%K%P
 And before, while looking at an old photo of herself, she also muttered the name “Satoru”.
 而且之前在看自己过去照片的时候，也曾经提到过“悟”这个名字。
-И когда она смотрела на своё старое фото, то тоже прошептала это имя ― "Сатору".
+И когда она смотрела на своё старое фото, то тоже прошептала это имя – "Сатору".
 
 黛の言う『悟』という人物が、私の知っている『優希堂悟』だとしたら……。%K%P
 If the man Mayuzumi calls “Satoru” is the “Yukidoh Satoru” I know...
 如果黛所说的“悟”就是我所了解的“优希堂悟”的话……
-Если тот, кого Маюдзуми называет Сатору, ― это Юкидо Сатору, которого я знаю...
+Если тот, кого Маюдзуми называет Сатору, – это Юкидо Сатору, которого я знаю...
 
 ふたりは、いったいどういう関係なんだろう。%K%p
 Those two, what in the world is their relationship?
@@ -1451,7 +1451,7 @@ Waving Yuni away, she again rolls herself up in a blanket.
 黛「やめたやめた。占いなんて真面目にやるもんじゃないわね」%K%P
 I quit, I quit. Fortune telling isn't serious stuff anyway.
 黛「不玩了不玩了。占卜而已，怎么能当真」
-Всё, хватит. Всё равно предсказания ― штука несерьёзная.
+Всё, хватит. Всё равно предсказания – штука несерьёзная.
 
 こころ「…………」%K%P
 ......
@@ -1636,7 +1636,7 @@ Well? My fortune-telling is amazing, right?
 素っ気なく言う黛は、もうすでにいつもの彼女だった。%K%P
 The Mayuzumi who answers coldly is already back to her usual self.
 她冷淡地答道，已经变回平时的她了。
-Отвечает Маюдзуми холодным тоном ― она снова стала собой.
+Отвечает Маюдзуми холодным тоном – она снова стала собой.
 
 黛「しっしっ。もうあっち行って」%K%P
 Shoo, shoo. Go away now.

@@ -79,9 +79,9 @@ I suddenly notice that the sky has overflowed with that madder red hue.
 Я вдруг замечаю, что небо окрасилось красным.
 
 現在時刻――午後３時５５分。%K%P
-Present time——3:55 PM.
+Present time—3:55 PM.
 现在时刻——下午３时５５分。
-Текущее время ― 15:55.
+Текущее время – 15:55.
 
 ８時まで、あと４時間もある。%K%P
 Four hours until 8.
@@ -99,7 +99,7 @@ I guess I could go to sleep...
 Думаю, можно поспать.
 
 と思ったその矢先――。%K%P
-The moment I think that——
+The moment I think that—
 就在我这么想的时候——
 Но вдруг...
 
@@ -651,7 +651,7 @@ But there's no need to waste my strength.
 床の上に落ちたものは、やはり雑誌だった。%K%P
 What's fallen to the floor is, as I suspected, a magazine.
 落在地板上的东西，果然是杂志。
-Как я и подозревал, то, что упало на пол, ― журнал.
+Как я и подозревал, то, что упало на пол, – журнал.
 
 表紙には『週刊新時評／７月２１日号』と印刷されている。%K%P
 On the front cover is the printed heading “Current Events Weekly/July 21st issue”.
@@ -816,7 +816,7 @@ Or perhaps...
 穂鳥「悟は本気で私が犯人だって、そう思ってるわけ？」%K%p
 Do you really believe I'm the culprit, Satoru?
 穗鸟「悟真的觉得我是犯人？」
-Ты действительно думаешь, что злоумышленник ― это я?
+Ты действительно думаешь, что злоумышленник – это я?
 
 ああ
 Yeah
@@ -1351,7 +1351,7 @@ My mind...
 『オレの心』は右利きだし……。%K%N
 My mind is right-handed...
 “我的心”还是右撇子……
-Мой разум ― правша...
+Мой разум – правша...
 
 頭の中が白く染まっていく。%K%N
 The inside of my head is dyed white.
@@ -1716,7 +1716,7 @@ Under the spell of that scent, I forget myself.
 ただ触れあうだけの淡いくちづけ……。%K%P
 The most fleeting kiss, our lips barely brushing...
 一个淡淡的吻迎面而来，我勉强地感受到了彼此双唇的味道……。
-Только одно касание ― лёгкий поцелуй...
+Только одно касание – лёгкий поцелуй...
 
 そのひっそりと静かな感触の中に、オレはまどろむような夢を見た。%K%P
 Within that quiet and peaceful sensation, I doze off into a dream.
@@ -1776,7 +1776,7 @@ Suddenly, a dark red shadow falls over the country.
 影の正体は、ぬるぬるとした巨大なモノノケであった。%K%N
 It's the shadow of an enormous, writhing specter.
 黑影的原形是一个巨大的妖怪。
-Это была тень огромного склизкого %TS078мононокэ%TE.
+Это была тень огромного склизкого %TS123мононокэ%TE.
 
 モノノケは天から舞い降りてきて、峡谷の底に向かって滑り落ちていった。%K%N
 The specter swoops down from the sky, heading for the bottom of the canyon.
@@ -1909,9 +1909,9 @@ In the corner of my mouth, only a bittersweet sphere remains.
 И только кисло-сладкий леденец остался у меня за щекой.
 
 現在時刻――午後９時４５分。%K%P
-Present time——9:45 PM.
+Present time—9:45 PM.
 现在时间──晚上９时４５分。
-Текущее время ― 21:45.
+Текущее время – 21:45.
 
 闇があたりを包んでから、もうだいぶ経つ。%K%P
 Night has long since fallen.
@@ -2019,7 +2019,7 @@ It happens shortly after I think that.
 Стоит мне об этом подумать...
 
 次の転移が起こったのは――。%K%P
-The next transfer——
+The next transfer—
 发生下次转移是在──。
 Как происходит перемещение.
 

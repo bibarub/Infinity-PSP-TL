@@ -10,7 +10,7 @@ REPACK_AFS=./bin/repack_afs
 PACK_CNT=./bin/pack_cnt
 REPACK_SCENE=text/repack_scene.py
 PY=python3
-command -v armips >/dev/null 2>&1 && ARMIPS=armips || ARMIPS=./tools/armips/build/armips
+command -v armips >/dev/null 2>&1 && ARMIPS=armips || ARMIPS=./tools/armips/out/armips
 command -v sign_np >/dev/null 2>&1 && SIGN_NP=sign_np || SIGN_NP=./tools/sign_np/sign_np
 
 # change this for other translations
@@ -216,7 +216,7 @@ repack_etc_afs () {
 repack_init_bin () {
 	echo "Applying translation to init.bin"
 	# Apply init.bin strings
-	[ -e text/tips-psp-${GAME}.txt ] && ! { [ "$GAME" = "r11" ] && [ "$TL_SUFFIX" = "ru" ]; } && TIPS_ARG="-t text/tips-psp-${GAME}.txt"
+	[ -e text/tips-psp-${GAME}.txt ] && TIPS_ARG="-t text/tips-psp-${GAME}.txt"
 	[ -e text/chronology-${TL_SUFFIX}.txt ] && [ "$GAME" = "r11" ] && CHRONO_ARG="-c text/chronology-${TL_SUFFIX}.txt"
 
 	$PY ./py-src/apply_init_translation.py text/other-psp-${GAME}-${TL_SUFFIX}/init.bin.utf8.txt $WORKDIR/init.dec $WORKDIR/init.dec.${TL_SUFFIX} -l ${TL_SUFFIX} -g ${GAME} $TIPS_ARG $CHRONO_ARG || exit 1

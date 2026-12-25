@@ -141,7 +141,7 @@ CN PLACEHOLDER
 事実を知って、唇が震えた。%K%P
 Realizing the truth, his lips trembled.
 CN PLACEHOLDER
-Теперь он знает правду. Его губы затрепетали.
+От понимания этого у него задрожали губы.
 
 （誰だ……？）%K%P
 (Who is that...?)
@@ -721,7 +721,7 @@ CN PLACEHOLDER
 あの場所へ行けば……。%K%p
 If he could get over there...
 CN PLACEHOLDER
-Если бы он только дошёл до туда...
+Если бы он только смог дойти...
 
 俺は――
 I've got to find my friends...

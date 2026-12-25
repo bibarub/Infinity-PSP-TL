@@ -426,7 +426,7 @@ CN PLACEHOLDER
 沙羅「『ピロピロピンポンドォーン！』だよ？」%K%P
 Mental Guts.
 CN PLACEHOLDER
-Играли в Умственный Тренинг.
+Играли в Умственный тренинг.
 
 少年「なに……それ？」%K%P
 What's... that?
@@ -1001,7 +1001,7 @@ CN PLACEHOLDER
 空「正式名称は『ＬＭ−ＲＳＤＳ−４９１３Ａ』と申します」%K%P
 My official name is 'LM-RSDS-4913A'.
 CN PLACEHOLDER
-Моё официальное имя – "LM – RSDS – 4913A".
+Моё официальное имя – „LM – RSDS – 4913A“.
 
 空「このＬｅＭＵの案内係を仰せつかっている人工知能――いわゆるＡＩプログラムです」%K%P
 I am an artificial intelligence, or AI, program in charge of guiding visitors around LeMU.
@@ -1226,12 +1226,12 @@ CN PLACEHOLDER
 優「マヨはね？　ハッカーなのよ」%K%P
 Mayo? She's a hacker.
 CN PLACEHOLDER
-Майо? Она хакер.
+Майо? Она %TS080хакер%TE.
 
 ハッカーっていうと……。%K%p
 Hacker? That means...
 CN PLACEHOLDER
-Хакер, иными словами...
+Хакер, значит...
 
 ハッカーって何？
 What's a hacker?

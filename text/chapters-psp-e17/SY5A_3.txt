@@ -93,7 +93,7 @@ CN PLACEHOLDER
 水に浸された３階に降り立つ。%K%P
 I rode down to the third floor that was flooded with water.
 CN PLACEHOLDER
-Приехав на подтопленный водой третий этаж...
+Я приехал на подтопленный водой третий этаж.
 
 さてと、どこへ行こうか……。%K%P
 I wondered where I should go...
@@ -333,7 +333,7 @@ CN PLACEHOLDER
 本当は、どうでもよくなんてないが、ひとまず彼女と対面できたことに、ぼくは安堵していた。%K%P
 It really did matter to me, but since I had finally been able to confront the girl, I felt a surge of relief.
 CN PLACEHOLDER
-На самом деле, для меня это важно. Но раз уж я наконец столкнулся с девочкой лицом к лицу, от сердца отлегло.
+На самом деле для меня это важно. Но раз уж я наконец столкнулся с девочкой лицом к лицу, от сердца отлегло.
 
 少年「さあ、みんなのところに行こう？」%K%P
 Well, why don't we go where everyone else is?

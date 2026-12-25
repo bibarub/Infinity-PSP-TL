@@ -66,7 +66,7 @@ CN PLACEHOLDER
 優「『うみつきの、こくうにすずし、ほととぎす』」%K%P
 'The empty fall sky%NA single cuckoo calls out%NBrings a chill to me'.
 CN PLACEHOLDER
-Море и луна сливаются в иллюзорном осеннем небе, неся, словно птица сквозь пелену времени, тихий океанский бриз.
+В небе пустом над лунным морем%Nпрохладой веет осенней порой...%NКричит кукушка..
 
 優「パスワードはこれで合ってるはず」%K%P
 That should be the password.
@@ -391,7 +391,7 @@ CN PLACEHOLDER
 優「『優』しく、『美』しく、『清』らかな、『秋』、『香』る、『菜』の花」%K%P
 It means 'gentle beautiful pure autumn fragrant green blossom'.
 CN PLACEHOLDER
-"Ю" – добрая, "би" – красивая, "сей" – чистая, "аки" – осень, "ка" – запах, "на" – цветок.
+„Ю“ – добрая, „би“ – красивая, „сэй“ – чистая, „аки“ – осень, „ка“ – запах, „на“ – цветок.
 
 少年「…………………………」%K%P
 ...............
@@ -421,7 +421,7 @@ CN PLACEHOLDER
 少年「いや、その……呆れてるって言うか……あき……」%K%P
 No... It's not exactly... that... It's the aki...
 CN PLACEHOLDER
-Нет... не совсем... так... дело в слоге "аки"...
+Нет... не совсем... так... дело в слоге „аки“...
 
 少年「え？　『アキ』……？」%K%P
 'Aki'...?
@@ -471,7 +471,7 @@ CN PLACEHOLDER
 優「うるっさ〜〜いっ！！」%K%P
 Be quiet!
 CN PLACEHOLDER
-Заткниииись!
+Заткни-и-и-ись!
 
 優「いくら気に入らない名前だったとしても、これは私の名前なんだから……」%K%P
 Even if YOU don't like it, it is still my name, so...
@@ -581,12 +581,12 @@ CN PLACEHOLDER
 優の声にパネルが反応する。ランプの色が赤から緑に変わる。そして……%K%P
 Responding to her voice, the lamp turned green, and then...
 CN PLACEHOLDER
-В ответ на её голос, лампочка зажглась зелёным и...
+В ответ на её голос лампочка зажглась зелёным и...
 
 ウィィィィン！%K%P
 Whiiiir!
 CN PLACEHOLDER
-Вжиииик!
+Вжи-и-и-ик!
 
 ドアが開いた。%K%P
 The door opened.
@@ -981,7 +981,7 @@ CN PLACEHOLDER
 『今頃になって、なぜ……？』と。%K%O
 My skeptical mind wanted to ask, “Why now...?”
 CN PLACEHOLDER
-Скептическая часть моего разума так и рвалась спросить «Почему сейчас?..».
+Скептическая часть моего разума так и рвалась спросить: «Почему сейчас?..»
 
 しかし、ぼくらは狐につままれたような気持ちになりつつも、それに従うより他なかった。%K%N
 We felt like a trick might still be being played on us, but we had no other choice but to go along with it.
@@ -991,7 +991,7 @@ CN PLACEHOLDER
 ＬｅＭＵ完全圧潰まで、あとわずか数時間。%K%N
 There were only a few hours left until LeMU imploded.
 CN PLACEHOLDER
-До затопления LeMU остаётся лишь несколько часов.
+До разрушения LeMU остаётся лишь несколько часов.
 
 他に残された手段は、何一つないのだから。%K%O
 There were no other options left for us.

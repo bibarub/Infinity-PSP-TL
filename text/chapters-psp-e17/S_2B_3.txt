@@ -41,7 +41,7 @@ CN PLACEHOLDER
 沙羅「高校２年生、１６歳、１月２１日生まれ、水がめ座」%K%P
 I'm a junior. I'm sixteen, and I was born January 21st. Oh, and I'm an Aquarius.
 CN PLACEHOLDER
-Я учусь во втором классе средней школы. Мне 16, и я родилась 21 января. Э-э, а по гороскопу я Водолей.
+Я учусь во втором классе %TS122старшей школы%TE. Мне 16, и я родилась 21 января. Э-э, а по гороскопу я Водолей.
 
 すらすらと、まるで歌うように口ずさむ沙羅。%K%P
 Sara recited it so smoothly that it was like she was singing a song.
@@ -941,7 +941,8 @@ CN PLACEHOLDER
 少年「『月の精みたいに、ひとりぼっちで』とか何とかって、言ってたような気がする」%K%P
 I think she said something about being all alone like a moon sprite.
 CN PLACEHOLDER
-Кажется, она сказала, что чувствует себя одинокой как лунный луч-дорожка.
+Кажется, она сказала, что чувствует себя одинокой, как лунная богиня.
+// вообще тут прямое цитирование реплики
 
 少年「あっ、そうだ！」%K%P
 Oh, that's right!

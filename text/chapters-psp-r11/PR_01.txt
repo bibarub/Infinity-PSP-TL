@@ -11,7 +11,7 @@
 これは世界初の女性宇宙飛行士ワレンチナ・テレシコワの言葉だ。%K%P
 These were the words uttered by the first woman in space, Valentina Tereshkova.
 这句话出自全球第一位女性宇航员瓦莲京娜·捷列什科娃之口。
-Так сказала первая женщина, побывавшая в космосе, ― Валентина Терешкова.
+Так сказала первая женщина, побывавшая в космосе, – Валентина Терешкова.
 
 旧ソ連の宇宙船ヴォストーク６号に乗り込んだ彼女は、ひとり、完全な静寂と虚無に支配された宇宙空間を漂いながら……%K%P
 All alone aboard the former Soviet Union spaceship Vostok 6, floating in the void of space, a place of complete silence and emptiness...
@@ -59,7 +59,7 @@ Right now, I'm somewhere as close to heaven as I'll ever be.
 На высоте десяти километров над землёй...
 
 ？？「うしろのしょーめんだーれ？」%K%P
-Who's that behi——ind you?
+Who's that behi—ind you?
 ？？「猜猜身后是何人？」
 Кто впереди твоей спины?
 
@@ -74,7 +74,7 @@ Someone from the seat behind me has covered both my eyes with their hands.
 Кто-то, сидящий позади меня, закрыл мои глаза ладонями.
 
 ？？「うしろのしょーめんだーれ？」%K%P
-Who's that behi——ind you?
+Who's that behi—ind you?
 ？？「猜猜身后是何人？」
 Кто впереди твоей спины?
 
@@ -84,7 +84,7 @@ Who's that behi——ind you?
 .......
 
 ？？「うしろのしょーめんだーれ？」%K%P
-Who's that behi——ind you?
+Who's that behi—ind you?
 ？？「猜猜身后是何人？」
 Кто впереди твоей спины?
 
@@ -211,7 +211,7 @@ But...
 少年「『袖すりあうも和尚の霊』って言うじゃん？」%K%P
 ‘Everyone you come into contact with, it's thanks to the spirits of lamas’... That's what they say, right?
 男孩「“萍水相逢亦是缘”嘛？」
-"Каждая встреча неслучайна", ― так ведь говорят?
+"Каждая встреча неслучайна", – так ведь говорят?
 
 こころ「和尚の、霊？」%K%P
 The spirits... of lamas?
@@ -241,7 +241,7 @@ I'm eleven years old, my birthday is October 19th, 1999, and my sign is Libra.
 ゆに「血液型はＡＢ型」%K%P
 My blood type is AB.
 悠尼「血型是ＡＢ型」
-Группа крови ― четвёртая.
+Группа крови – четвёртая.
 
 ゆに「だからかどうかはわからないけど、よくひとに『変わってるね』って言われます」%K%P
 I don't know if that's the reason or not, but a lot of people tell me I'm weird.
@@ -494,14 +494,14 @@ He has a big smile on his face, as always...
 Он снова широко улыбается.
 
 私には埒外の分野――。愛想笑いを浮かべて見せるのが精一杯だった。%K%P
-This isn't really my field of expertise——all I can do is force a smile.
+This isn't really my field of expertise—all I can do is force a smile.
 与我毫不相关的学术领域——。挤出社交式的笑容已是尽全力了。
 Я уже утратила способность улыбаться так же открыто и энергично, как он. Теперь я могу выдавать лишь фальшивые улыбки.
 
 私の専門は『ソスウ』や『インスウ』ではなく%N『%TS000ソシオロジィ%TE』や『%TS001インサニティ%TE』なのだ。%K%P
 You know, my specialty isn't “factors” or “prime numbers”, but rather “%TS000sociology%TE” and “%TS001insanity%TE”.
 我的专业不是“质数”与“因数”，而是《%TS000社会学%TE》和《%TS001精神异常%TE》
-Вообще-то мои исследования не связаны ни с делителями, ни с простыми числами ― я специализируюсь на социологии и душевных расстройствах.
+Вообще-то мои исследования не связаны ни с делителями, ни с простыми числами – я специализируюсь на %TS000социологии%TE и %TS001душевных расстройствах%TE.
 
 少年「お姉ちゃんは、素数じゃないね？」%K%P
 Onee-chan's age isn't a prime number, is it?
@@ -724,7 +724,7 @@ What is it?
 Что именно?
 
 こころ「ゆにくん、さっき『かごめ歌』の中で『夜明けの%TS002晩%TEに』って唄ってたでしょう？」%K%P
-When you were singing the Kagome Song earlier, you sang ‘yoake no ban’——‘%TS002evening%TE lit by the dawn’, right?
+When you were singing the Kagome Song earlier, you sang ‘yoake no ban’—‘%TS002evening%TE lit by the dawn’, right?
 心「悠尼刚才的“笼鸟歌”中不是有唱到“黎明时分的%TS002夜%TE晚”吗？」
 Юни, когда ты пел песенку "Кагомэ", ты что, пропел "в рассветный %TS002вечер%TE"?
 
@@ -741,12 +741,12 @@ Evening lit by the moonlight?
 こころ「そう。だって『夜明けの晩』じゃ、意味が通らないじゃない」%K%P
 Right. Because ‘evening lit by the dawn’ doesn't really make much sense, does it?
 心「对。因为如果是“黎明时分的夜晚”的话，意思不就说不通了嘛」
-Да, именно. Потому что "рассветный вечер" ― бессмысленная фраза.
+Да, именно. Потому что "рассветный вечер" – бессмысленная фраза.
 
 こころ「明け方なのか夕方なのか、太陽は東にあるのか西にあるのか……ね？」%K%P
 When it's dawn, the sun RISES in the east, and at night, the sun sets in the west... right?
 心「是黎明还是傍晚，太阳是在东边还是西边……对吧？」
-Ведь рассвет ― это когда солнце восходит на востоке, а закат ― когда солнце садится на западе...
+Ведь рассвет – это когда солнце восходит на востоке, а закат – когда солнце садится на западе...
 
 ゆに「お姉ちゃんが子どもの頃は、そうやって唄ってたの？」%K%p
 So is that the way you sang it when you were a kid, Onee-chan?
@@ -834,7 +834,7 @@ Yuni says so while picking at the chipped nail of one of his fingers.
 Говорит Юни, рассматривая свои ногти.
 
 ゆに「だって、すぐあとの歌詞には『鶴と亀』『後ろの正面』っていうのがあるじゃん？」%K%P
-Because, after that, the next lines go ‘tsuru to kame’——‘crane and turtle’, ‘ushiro no shoumen’——‘right behind you’——‘in front of your back’, right?
+Because, after that, the next lines go ‘tsuru to kame’—‘crane and turtle’, ‘ushiro no shoumen’—‘right behind you’—‘in front of your back’, right?
 悠尼「因为，紧接其后的歌词里不是有“鹤和龟”“后面和前面”嘛？」
 Потому что далее в песне "журавль и черепаха" и "впереди твоей спины", верно?
 
@@ -911,7 +911,7 @@ Well... Let's see...
 ゆに「例えば、そもそも『かごめ』とは何を意味してるのか？」%K%P
 For example, just what does ‘kagome’ mean?
 悠尼「比如说，其实“笼中鸟”意味着什么呢？」
-Например, какой смысл скрыт за названием песни ― "Кагомэ"?
+Например, какой смысл скрыт за названием песни – "Кагомэ"?
 
 ゆに「『籠の中の鳥』が象徴するものとはいったい何なのか？」%K%P
 What is the symbolism behind ‘the bird within the cage’?
@@ -929,7 +929,7 @@ And then there's the...
 И, конечно же...
 
 ゆに「うしろのしょーめんだーれ？」%K%P
-‘Who's that behi——ind you?’
+‘Who's that behi—ind you?’
 悠尼「猜猜身后是何人」
 "Кто впереди твоей спины?"
 
@@ -971,7 +971,7 @@ I have no way of knowing what Onee-chan's doing behind me right now, or what kin
 ゆに「お姉ちゃんの存在は今、ぼくにとっては不確定要素のうちのひとつなんだ」%K%P
 Right now, Onee-chan's existence is one of many unknowns to me.
 悠尼「姐姐的存在现在对我来说，是不确定因素的其中之一」
-И сейчас твоё существование ― одна из множества неизвестностей для меня.
+И сейчас твоё существование – одна из множества неизвестностей для меня.
 
 ゆに「後ろの正面は、振り返って目を開くまで……決まらない……」%K%P
 Until I open my eyes and turn around, what's behind me is... still undecided...
@@ -1036,7 +1036,7 @@ His cheeks lift into a broad smile as he laughs.
 まだあどけなさの残るその笑顔は確かに１１歳のそれだった。%K%P
 His smile is certainly that of an eleven-year-old.
 还残留着稚气的那张笑容,确实是１１岁的代表。
-Его смех определённо детский ― чистый и невинный.
+Его смех определённо детский – чистый и невинный.
 
 耳を澄ますと風の歌が聞こえた。%K%P
 Straining my ears, 'I' can still hear the sound of the wind.
@@ -1049,7 +1049,7 @@ Outside, the snow is still blowing violently about.
 Снаружи всё ещё бушует метель.
 
 俺は息を殺して鉄扉の前に立った。%K%P
-'I' hold my breath as 'I' stand in front of the iron door.
+'I' hold 'my' breath as 'I' stand in front of the iron door.
 自己屏声静气地站在铁门前。
 Задержав дыхание, 'я' останавливаюсь у железной двери.
 
@@ -1069,7 +1069,7 @@ The red light indicates that it's locked.
 Красный огонёк говорит о том, что дверь заперта.
 
 ポケットに手を差し入れて１枚のカードを取り出す。%K%P
-'I' put my hand in my pocket and pull out a single key card.
+'I' put 'my' hand in 'my' pocket and pull out a single key card.
 自己将手伸入口袋，取出一枚卡片。
 'Я' опускаю руку в карман и вытаскиваю пластиковую карту.
 
@@ -1084,7 +1084,7 @@ SATORU　YUKIDOH
 1331 2223 9801
 
 凸型に刻まれた文字を指先でなぞる。%K%P
-'I' trace the engraved letters with my fingertip.
+'I' trace the engraved letters with 'my' fingertip.
 自己用指尖抚过凸起的文字。
 Пальцем провожу по выгравированным литерам.
 
@@ -1094,17 +1094,17 @@ Yukidoh Satoru...
 Юкидо Сатору...
 
 それが俺の名前……。%K%P
-That is my name...
+That is 'my' name...
 那便是自己的名字……
 Это моё имя...
 
 俺は自分の名前があまり好きではなかった。%K%P
-'I' haven't ever really liked my name that much.
+'I' haven't ever really liked 'my' name that much.
 并不怎么喜欢这个名字。
 'Я' никогда особо не любил собственное имя.
 
 カードを指にからませてくるりとまわす。%K%P
-'I' twirl the card in my fingers and spin it around.
+'I' twirl the card in 'my' fingers and spin it around.
 抓住卡片，将它转过一面。
 Всё ещё стоя под дверью, кручу карточку в руке.
 
@@ -1141,7 +1141,7 @@ Yuni suddenly says that.
 あまりにもしつこく付きまとってくるものだから、私は彼に名前（冬川こころ）だけは教えていた。%K%P
 I've ended up telling him my name (Fuyukawa Kokoro) due to his persistence.
 因为实在是太过缠人，所以我把名字（冬川心）告诉了他。
-Поскольку он настойчиво спрашивал, я всё-таки сказала ему своё имя ― Фуюкава Кокоро.
+Поскольку он настойчиво спрашивал, я всё-таки сказала ему своё имя – Фуюкава Кокоро.
 
 けれど年齢に関しては、その手がかりとなることすら話していない。%K%P
 However, I haven't said anything, not so much as a single clue, that would have allowed him to guess my age.
@@ -1186,7 +1186,7 @@ That's what he says right after I introduce myself.
 私は彼に名前（冬川こころ）を告げ、これから向かう目的地について軽く話していた。%K%P
 I told him my name (Fuyukawa Kokoro), and then had a little chat with him about our destination.
 我把自己的名字（冬川心）告诉了他，然后稍微说了一些我们前往的目的地的事情。
-Я сказала ему своё имя ― Фуюкава Кокоро ― и мы немного поболтали о месте назначения нашего рейса.
+Я сказала ему своё имя – Фуюкава Кокоро – и мы немного поболтали о месте назначения нашего рейса.
 
 けれど年齢に関しては、その手がかりとなることすら教えていない。%K%P
 However, I haven't given him any hints or clues that would help him to guess my age like that.
@@ -1239,7 +1239,7 @@ You see... I'm not really good with... the ‘zoom’.
 Понимаешь, я не очень хорошо справляюсь с... "вух".
 
 ゆに「ギュンッて、ギュンッて、するときあるでしょ？」%K%P
-‘Zoom’——there's a part where it goes ‘zoom’, right?
+‘Zoom’—there's a part where it goes ‘zoom’, right?
 悠尼「有的时候不是会“揪”地一下吗？」
 Ну знаешь, когда "вух, ву-у-ух"?
 
@@ -1321,7 +1321,7 @@ I give his head a little poke, and he blushes as he jumps into my arms.
 やれやれ……『袖すりあうも他生の縁』か……。%K%P
 My, my... “Everyone you come into contact with, it's thanks to your spiritual karma”... right?
 唉……“萍水相逢亦是缘”吗……
-Ну и ну... Это неспроста ― наверняка карма моей прошлой жизни.
+Ну и ну... Это неспроста – наверняка карма моей прошлой жизни.
 
 私の他生にはいったい何があったというのだろう。%K%P
 Just what exactly happened in my past life, I wonder?
@@ -1369,7 +1369,7 @@ In his hand is a fluttering object, which he presents to me.
 Юни показывает вытащенную из моих волос вещицу.
 
 ゆにの指先がつまんでいたもの――。%K%P
-The object Yuni is holding between his fingers——
+The object Yuni is holding between his fingers—
 悠尼的指尖捏住的东西——
 Меж пальцами он держит...
 
@@ -1394,7 +1394,7 @@ A constrictor snake which had wrapped itself around a huge column as it desperat
 Анаконды, обвившейся вокруг огромной колонны в безрассудной попытке её задушить.
 
 足を進めるたびに鉄の鱗が冷たい音を奏でた。%K%P
-Its iron scales make sharp, cold sounds as my feet continue on their journey.
+Its iron scales make sharp, cold sounds as 'my' feet continue on their journey.
 每进一步，铁鳞便奏起冰冷的音符。
 Каждый шаг сопровождается гулким металлическим отзвуком.
 
@@ -1425,14 +1425,15 @@ And Saul cast the javelin, for he said...
 I will smite David even to the wall with it...
 心想“自己要将大卫钉在墙上”……
 %LC|Я| пригвожду Давида к стене...%N%TS000(доступна заметка)%TE%K%P
+// тут это так сделано чтобы не сливалось с цветом |Я|
 
 くちからもれたその声は、自分のものとは思えなかった。%K%P
-'I' don't think of the words coming out of my mouth as my own.
+'I' don't think of the words coming out of 'my' mouth as 'my' own.
 无法相信那是自己发出的话语。
 Голос, доносящийся из моего рта, кажется мне чужим.
 
 誰かが俺の耳元で、ささやいているような気さえした。%K%P
-It's as if some spirit is whispering them into my ear.
+It's as if some spirit is whispering them into 'my' ear.
 甚至感觉，那是有人在我耳边窃窃私语。
 'Я' почти чувствую, как некий дух нашёптывает на ухо слова.
 
@@ -1446,12 +1447,12 @@ It's as if some spirit is whispering them into my ear.
 %N
 
 %LCたとえ再びかわされようと……%K%P
-Even if he avoids me again...
+Even if he avoids 'me' again...
 即使会再次被躲过……
 Даже если он дважды уклонится от копья...
 
 出口が近づいていた。ウワバミに頭はなかった。%K%P
-The entrance 'I''m looking for is near. Thankfully, this constrictor 'I''m making my way up doesn't have a head.
+The entrance 'I''m looking for is near. Thankfully, this constrictor 'I''m making 'my' way up doesn't have a head.
 出口接近了。这条蟒蛇并没有头。
 Выход близок. К счастью, у "анаконды" нет головы.
 
@@ -1643,7 +1644,7 @@ Yuni says as the feather dances on the palm of his hand.
 ゆに「女の子が振り袖を着るとき肩にかけるショール」%K%P
 When girls put on their kimono for the event, they wear shawls over their shoulders too.
 悠尼「女孩子穿长袖和服时，搭在肩上的披肩」
-На праздник девушки надевают %TS001фурисодэ%TE и накидку на плечи.
+На праздник девушки надевают %TS119фурисодэ%TE и накидку на плечи.
 
 ゆに「その素材の中でも最もポピュラーなのがフェザー、ホワイトグースの羽なんだ」%K%P
 Of all of the materials used to make shawls, the most popular is the feather of the white goose.
@@ -1673,7 +1674,7 @@ And it was then that the feather came off the shawl and got attached to my hair?
 ゆに「成人式と言えば、小学校や中学校で机を並べた旧友達が一堂に会すビッグイベントでしょ？」%K%P
 The Coming of Age Ceremony is like a big event where you invite all your friends from elementary school and middle school to meet up, right?
 悠尼「说起成人仪式，算是能够与小学、中学的同窗旧友们重逢的大事件吧？」
-Церемония совершеннолетия ― это большой праздник, на который обычно приглашают всех своих друзей из начальной и средней школ, верно?
+Церемония совершеннолетия – это большой праздник, на который обычно приглашают всех своих друзей из начальной и средней школ, верно?
 
 ゆに「初恋の男の子が見違えるほどブサイクになってたり……」%K%P
 Where you find out that your first crush is now so homely you don't even recognize them...
@@ -1843,7 +1844,7 @@ Murmuring that in wonder, Yuni turns to look out the window.
 うろたえたゆにの姿は、電子犬を前にした仔犬みたいで可愛かった。%K%P
 His flustered appearance is cute, resembling that of a live puppy that's just come face-to-face with a robot dog.
 悠尼狼狈的样子，就好像面对电子狗的普通小狗一样可爱。
-Своим сконфуженным видом он напоминает щенка, которого посадили перед собакой-роботом ― он невозможно мил в своём смятении.
+Своим сконфуженным видом он напоминает щенка, которого посадили перед собакой-роботом – он невозможно мил в своём смятении.
 
 私はくすくすと笑ってしまった。%K%P
 I can't help but giggle quietly to myself.
@@ -1966,7 +1967,7 @@ It surprises me how he says those words so casually... It must be his age.
 Меня удивляет, как обыденно он произнёс эти слова... должно быть, это из-за его возраста.
 
 私と同世代の男の子にはない（あるいは彼らが失ってしまった）原石のような純粋さを、ゆには持っているような気がした。%K%P
-The brutal, straightforward frankness that boys my age just don't possess (or rather, that they gradually lose with age)——Yuni still hasn't lost that gift...
+The brutal, straightforward frankness that boys my age just don't possess (or rather, that they gradually lose with age)—Yuni still hasn't lost that gift...
 我觉得悠尼拥有着与我同辈的男孩子所不具有（或是已经丧失了）的原石一样的纯真。
 Такая прямолинейная откровенность, которой не обладают парни моего возраста (или, скорее, они оставили её где-то в прошлом). Юни же всё ещё не растерял сей дар.
 

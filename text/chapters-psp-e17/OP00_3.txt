@@ -19,7 +19,7 @@ CN PLACEHOLDER
 Моих друзей. Я их ищу.
 
 武「ひとりは身長５．１フィート体重１７貫、サングラスが似合ってない、手は遅いが足は速くて三枚目……」%K%P
-One's like 5'1", about 60 kg, and wearing these dorky-looking sunglasses. Probably not the type girls would go for.
+One's like 5′1″, about 60 kg, and wearing these dorky-looking sunglasses. Probably not the type girls would go for.
 CN PLACEHOLDER
 Один – метр пятьдесят пять, весом где-то шестьдесят кило. В дурацких солнечных очках и, возможно, не самый привлекательный.
 
@@ -176,7 +176,7 @@ CN PLACEHOLDER
 彼はポケットのＰＤＡ（総合携帯通信端末）を取り出した。%K%P
 He pulled his PDA multi-purpose communication device out of his pocket.
 CN PLACEHOLDER
-Такэси вынул из кармана навороченный КПК последней модели.
+Такэси вынул из кармана навороченный %TS083КПК%TE последней модели.
 
 ボタンを押す。%K%P
 Then he pressed a button.
@@ -219,7 +219,7 @@ CN PLACEHOLDER
 И электронное оборудование, что используется в LeMU, не шибко совместимо с мобильными устройствами.
 
 何より、この施設そのものを、地上と隔離された別世界として演出する目的もあって、館内ではＰＤＡ通信は使えないのだ。%K%P
-But above all else, they didn't allow PDAs to work inside so the facility to enhance the atmosphere of being completely cut-off from the world up above.
+But above all else, they didn't allow PDAs to work inside the facility to enhance the atmosphere of being completely cut-off from the world up above.
 CN PLACEHOLDER
 Более того, оно не позволяет работать КПК внутри, чтобы изолировать сооружение от внешнего мира. Это считается одной из фишек парка.
 
@@ -771,7 +771,7 @@ CN PLACEHOLDER
 正直なところ、疲れ果てていた。%K%P
 He was fully and utterly beat.
 CN PLACEHOLDER
-Он окончательно и бесповоротно сломлен.
+Честно говоря, он был совершенно вымотан.
 
 さっき声をかけてくれた係員は、いつの間にかどこかに行ってしまっていた。%K%P
 The staff member he had been talking to earlier had just up and disappeared somewhere.
@@ -1226,7 +1226,7 @@ CN PLACEHOLDER
 タヌキじゃなくてキツネザルのみゅみゅーんだ、とさっき教わったばかりだが、彼の頭にはもうなかった。%K%P
 Though he had just been told that it was not, in fact, a tanuki, but Myumyun the lemur, that information had already left his mind.
 CN PLACEHOLDER
-Ещё недавно ему объяснили, что это не тануки, а Мюмюн или лисоподобная обезьяна, но, по вполне объективным причинам, ему сейчас не до имён.
+Ещё недавно ему объяснили, что это не тануки, а Мюмюн или лисоподобная обезьяна, но по вполне объективным причинам ему сейчас не до имён.
 
 タヌキじゃなくてみゅみゅーんだ、とさっき聞いたばかりだが、彼の頭にはもうなかった。%K%P
 Though he had just been told that it was not, in-fact, a tanuki, but a “Myumyun” (whatever that was), that information had already left his mind.
@@ -1236,7 +1236,7 @@ CN PLACEHOLDER
 （名前は忘れたが――）%K%P
 (I forgot its name...)
 CN PLACEHOLDER
-(Я забыл, как звали этого...)
+(Не помню, как он там назывался...)
 
 （とにかく、あれが俺を殴り逃げたヤツだ）%K%P
 (But it doesn't matter! That's the guy who slugged me and ran!)
@@ -1301,7 +1301,7 @@ CN PLACEHOLDER
 武「お前だろ、俺を殴ったのは！」%K%P
 You slugged me!
 CN PLACEHOLDER
-Ты ударил меня, вот о чём!
+Ты меня ударил!
 
 少年「違うよ違う、知らない……」%K%P
 No, I didn't! I swear, I don't know what you're talking about!
@@ -1531,7 +1531,7 @@ CN PLACEHOLDER
 彼でも、彼女でもない。%K%P
 It wasn't him or her.
 CN PLACEHOLDER
-Это не были те двое.
+Это был не он и не она.
 
 違う声が、どこからか聞こえる……。%K%P
 He heard a different voice from somewhere...
@@ -1661,12 +1661,12 @@ CN PLACEHOLDER
 救護室の……下の……ベッドの……。%K%P
 Below the sick room... bed...
 CN PLACEHOLDER
-На кровати в... изоляторе...
+Под... лазаретом... на кровати...
 
 下の、ベッドの、上の、誰か。%K%P
 Someone was on the bed below.
 CN PLACEHOLDER
-Кто сидит на кровати рядом?
+Кто-то на кровати снизу...
 
 （誰だ、これは？）%K%P
 (Who's that?)

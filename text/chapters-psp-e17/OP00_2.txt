@@ -1,5 +1,5 @@
 ﻿そう、夢――%K%P
-Yes, a dream―
+Yes, a dream—
 CN PLACEHOLDER
 Сон...
 
@@ -254,7 +254,7 @@ CN PLACEHOLDER
 Она искоса посмотрела на него.
 
 係員「見るからに待ちぼうけの待ちくたびれな、少年……」%K%P
-Listen, whoever you're waiting for isn't coming, and you're cleary tired of waiting...
+Listen, whoever you're waiting for isn't coming, and you're clearly tired of waiting...
 CN PLACEHOLDER
 Слушай, малой, ты, очевидно, уже просто устал и не находишь себе места...
 
@@ -351,13 +351,12 @@ CN PLACEHOLDER
 彼女の白い胸元には、ネームプレートがひらひらと踊っている。%K%P
 The girl's nametag danced around on the white fabric of her uniform.
 CN PLACEHOLDER
-Бирка девушки колышется на её бело-жёлтом костюме.
+Бейджик девушки колышется на её бело-жёлтом костюме.
 
 少年「Ｙ・Ｏ・Ｕ……？」%K%P
 <Y-O-U>...?
 CN PLACEHOLDER
-;Мальчик«"Y-O-U"?..»%K%P
-//;Мальчик«„Y-O-U“?..»%K%P
+;Мальчик«„Y-O-U“?..»%K%P
 
 そう書いてあった。%K%P
 That was what it said.
