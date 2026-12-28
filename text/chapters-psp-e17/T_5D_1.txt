@@ -951,7 +951,7 @@ CN PLACEHOLDER
 空「あれから、緊急時以外はスキャンしないことにしました……」%K%P
 And from then on, I didn't use the scan unless something important came up...
 CN PLACEHOLDER
-С тех пор я не использовала биосканер...
+С тех пор я решила прибегать к сканированию только в экстренных случаях...
 
 武「な、そうだろ？」%K%P
 Right?
@@ -1031,7 +1031,7 @@ CN PLACEHOLDER
 空「倉成さんは……嘘をついたことがありますか？」%K%P
 Kuranari-san... have I ever lied to you?
 CN PLACEHOLDER
-Куранари-сан... разве я когда-либо тебе врала?
+Куранари-сан... ты когда-нибудь врал?
 
 再び空は言う。%K%P
 Sora asked me the same question again.
