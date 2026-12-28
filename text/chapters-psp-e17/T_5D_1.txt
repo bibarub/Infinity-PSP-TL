@@ -296,12 +296,12 @@ CN PLACEHOLDER
 表情からは、彼女の感情がうまく読み取れなかった。%K%P
 It was hard for me to tell what she was feeling.
 CN PLACEHOLDER
-Сложно сказать, о чём она сейчас думает.
+Сложно сказать, что она сейчас чувствует.
 
 本当は、何を考えているのか……。%K%P
 What was she really thinking?
 CN PLACEHOLDER
-И, главное, что чувствует...
+И, главное, о чём думает...
 
 空「倉成さんは……」%K%P
 Kuranari-san...
@@ -831,7 +831,7 @@ CN PLACEHOLDER
 空「メンテナンス中にセンサーが自動記録していたデータを、確認していました」%K%P
 I was checking through the sensor data that had been automatically recorded.
 CN PLACEHOLDER
-Я проверяла данные, автоматически записанные с сенсоров.
+Я проверяла данные, автоматически записанные с сенсоров во время техобслуживания.
 
 空「今朝未明……午前３時１５分以降の、ツヴァイトシュトックのアトラクションにおける各種センサーのデータを」%K%P
 I went through all of the sensor data from 3:15 a.m. this morning...
@@ -1191,7 +1191,7 @@ CN PLACEHOLDER
 空「レミシステムの自己修復機能を使えば、記憶は改変されます」%K%P
 If I perform an automatic system reformat, my memory will be rewritten.
 CN PLACEHOLDER
-Если я запущу самовосстановление LeMMIH, моя память будет перезаписана
+Если я запущу самовосстановление LeMMIH, моя память будет перезаписана.
 
 空「思考ノイズを、消せば……」%K%P
 If I delete the noise...
@@ -1631,7 +1631,7 @@ CN PLACEHOLDER
 空「醜く非効率的です。生産性のない感情です」%K%P
 That is terribly inefficient. It is a wholly unproductive emotion.
 CN PLACEHOLDER
-Это уродливо и неэффективно. Непродуктивное чувство
+Это уродливо и неэффективно. Непродуктивное чувство.
 
 空「言わないで！」%K%P
 Don't say that!
@@ -2356,7 +2356,7 @@ CN PLACEHOLDER
 伸ばした手は、突然、壁に突き当たった。%K%P
 My hand suddenly whacked against the wall.
 CN PLACEHOLDER
-Ей я ударился о стену.
+Моя вытянутая рука вдруг упёрлась в стену.
 
 壁……！？%K%P
 Wall...!?
