@@ -264,7 +264,7 @@ CN PLACEHOLDER
 Ты прав. Ты не такой, каким был.
 
 少年「？」%K%P
-?
+...?
 CN PLACEHOLDER
 ?
 
@@ -856,7 +856,7 @@ CN PLACEHOLDER
 Ты слышала выражение „Всё течёт, всё изменяется“?
 
 優「？」%K%P
-?
+...?
 CN PLACEHOLDER
 ?
 
@@ -956,7 +956,7 @@ CN PLACEHOLDER
 Я знаю, потому что знаю.
 
 優「？？？」%K%P
-?
+...?
 CN PLACEHOLDER
 ???
 

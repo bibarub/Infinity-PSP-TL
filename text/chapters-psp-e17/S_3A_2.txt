@@ -509,7 +509,7 @@ CN PLACEHOLDER
 Это... был вопрос жизни и смерти.
 
 少年「？」%K%P
-?
+...?
 CN PLACEHOLDER
 ?
 
@@ -519,7 +519,7 @@ CN PLACEHOLDER
 Иначе нам бы настал конец.
 
 少年「？？？」%K%P
-?
+...?
 CN PLACEHOLDER
 ???
 
@@ -1459,7 +1459,7 @@ CN PLACEHOLDER
 Э-э, да так, просто пройдусь...
 
 少年「？？？」%K%P
-?
+...?
 CN PLACEHOLDER
 ???
 

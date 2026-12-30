@@ -364,7 +364,7 @@ CN PLACEHOLDER
 Ю указала на выставочный стеллаж.
 
 武「？」%K%P
-?
+...?
 CN PLACEHOLDER
 ?
 
@@ -1259,12 +1259,12 @@ CN PLACEHOLDER
 По-моему это грустно, а вовсе не романтично...
 
 武「？」%K%P
-?
+...?
 CN PLACEHOLDER
 ?
 
 優「？」%K%P
-?
+...?
 CN PLACEHOLDER
 ?
 
@@ -1459,12 +1459,12 @@ CN PLACEHOLDER
 Это немного не по теме, но... разве история Яобикуни ничего тебе не напоминает?
 
 武「？？？」%K%P
-?
+...?
 CN PLACEHOLDER
 ?
 
 ココ「？？？」%K%P
-?
+...?
 CN PLACEHOLDER
 ?
 
@@ -1984,12 +1984,12 @@ CN PLACEHOLDER
 Урасима Таро... Урасима... Таро...
 
 武「？」%K%P
-?
+...?
 CN PLACEHOLDER
 ?
 
 ココ「？」%K%P
-?
+...?
 CN PLACEHOLDER
 ?
 

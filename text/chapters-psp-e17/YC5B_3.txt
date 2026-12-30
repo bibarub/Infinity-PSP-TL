@@ -84,7 +84,7 @@ CN PLACEHOLDER
 А по правде, я шучу!
 
 武「？？？」%K%P
-?
+...?
 CN PLACEHOLDER
 ???
 
@@ -174,7 +174,7 @@ CN PLACEHOLDER
 Например, двумерные существа. Они же не могут видеть весь мир целиком, верно?
 
 武「？」%K%P
-?
+...?
 CN PLACEHOLDER
 ?
 
@@ -489,7 +489,7 @@ CN PLACEHOLDER
 Э-э, братик...
 
 少年「？」%K%P
-?
+...?
 CN PLACEHOLDER
 ?
 

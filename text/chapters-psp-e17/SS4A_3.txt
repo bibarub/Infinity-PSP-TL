@@ -289,7 +289,7 @@ CN PLACEHOLDER
 Ты не против, если я кое-что у тебя спрошу?
 
 沙羅「？」%K%P
-?
+...?
 CN PLACEHOLDER
 Хм-м?
 
@@ -324,7 +324,7 @@ CN PLACEHOLDER
 Нет, это было не в помещении.
 
 少年「？」%K%P
-?
+...?
 CN PLACEHOLDER
 ?
 
@@ -564,7 +564,7 @@ CN PLACEHOLDER
 Ну ладно, мне пора.
 
 沙羅「？」%K%P
-?
+...?
 CN PLACEHOLDER
 ?
 

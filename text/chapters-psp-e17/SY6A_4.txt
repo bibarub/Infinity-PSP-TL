@@ -244,7 +244,7 @@ CN PLACEHOLDER
 Пришла проверить, как вы тут.
 
 少年「？？？」%K%P
-?
+...?
 CN PLACEHOLDER
 ???
 
@@ -684,12 +684,12 @@ CN PLACEHOLDER
 Да, кстати, ребята...
 
 少年「？」%K%P
-?
+...?
 CN PLACEHOLDER
 ?
 
 優「？」%K%P
-?
+...?
 CN PLACEHOLDER
 ?
 

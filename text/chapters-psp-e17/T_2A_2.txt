@@ -664,7 +664,7 @@ CN PLACEHOLDER
 Эй...
 
 武「？」%K%P
-?
+...?
 CN PLACEHOLDER
 ?
 
@@ -1979,7 +1979,7 @@ CN PLACEHOLDER
 Сейчас нет электричества...
 
 武「？」%K%P
-?
+...?
 CN PLACEHOLDER
 ?
 

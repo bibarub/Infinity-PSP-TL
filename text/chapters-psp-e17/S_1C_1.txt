@@ -379,7 +379,7 @@ CN PLACEHOLDER
 Нет, нанесём ответный удар.
 
 少年「？？？」%K%P
-?
+...?
 CN PLACEHOLDER
 ???
 
@@ -499,7 +499,7 @@ CN PLACEHOLDER
 Мне кажется...
 
 少年「？」%K%P
-?
+...?
 CN PLACEHOLDER
 ?
 
@@ -634,7 +634,7 @@ CN PLACEHOLDER
 Сведения о моём отце.
 
 少年「？？？」%K%P
-?
+...?
 CN PLACEHOLDER
 ???
 
@@ -904,7 +904,7 @@ CN PLACEHOLDER
 Я уже сказала тебе.
 
 少年「？」%K%P
-?
+...?
 CN PLACEHOLDER
 ?
 
@@ -2377,7 +2377,7 @@ CN PLACEHOLDER
 Слушай.
 
 少年「？」%K%P
-?
+...?
 CN PLACEHOLDER
 ?
 

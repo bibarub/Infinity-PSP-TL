@@ -2579,7 +2579,7 @@ CN PLACEHOLDER
 !
 
 空「？」%K%P
-?
+...?
 CN PLACEHOLDER
 ?
 
@@ -2824,7 +2824,7 @@ CN PLACEHOLDER
 А ну-ка иди сюда...
 
 武「？」%K%P
-?
+...?
 CN PLACEHOLDER
 Э-э?
 

@@ -1079,17 +1079,17 @@ CN PLACEHOLDER
 Сора...
 
 沙羅「？」%K%P
-?
+...?
 CN PLACEHOLDER
 ?
 
 少年「？」%K%P
-?
+...?
 CN PLACEHOLDER
 ?
 
 武「？」%K%P
-?
+...?
 CN PLACEHOLDER
 ?
 
@@ -1134,17 +1134,17 @@ CN PLACEHOLDER
 Сора сама вам всё расскажет...
 
 沙羅「？？？」%K%P
-?
+...?
 CN PLACEHOLDER
 ???
 
 少年「？？？」%K%P
-?
+...?
 CN PLACEHOLDER
 ???
 
 武「？？？」%K%P
-?
+...?
 CN PLACEHOLDER
 ???
 
@@ -1799,17 +1799,17 @@ CN PLACEHOLDER
 Сора...
 
 沙羅「？」%K%P
-?
+...?
 CN PLACEHOLDER
 ?
 
 少年「？」%K%P
-?
+...?
 CN PLACEHOLDER
 ?
 
 武「？」%K%P
-?
+...?
 CN PLACEHOLDER
 ?
 
@@ -1854,17 +1854,17 @@ CN PLACEHOLDER
 Сора сама вам всё расскажет...
 
 沙羅「？？？」%K%P
-?
+...?
 CN PLACEHOLDER
 ???
 
 少年「？？？」%K%P
-?
+...?
 CN PLACEHOLDER
 ???
 
 武「？？？」%K%P
-?
+...?
 CN PLACEHOLDER
 ???
 

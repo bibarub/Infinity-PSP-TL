@@ -1077,7 +1077,7 @@ CN PLACEHOLDER
 ...Откуда... ты знаешь?
 
 少年「？」%K%P
-?
+...?
 CN PLACEHOLDER
 ;Мальчик«?»%K%P
 
@@ -1800,7 +1800,7 @@ CN PLACEHOLDER
 А, поняла! Может, всё дело вот в чём?
 
 優「？」%K%P
-?
+...?
 CN PLACEHOLDER
 ?
 

@@ -339,7 +339,7 @@ CN PLACEHOLDER
 Ну а так? Довольны?
 
 みんな「？？」%K%P
-?
+...?
 CN PLACEHOLDER
 ?
 
@@ -354,7 +354,7 @@ CN PLACEHOLDER
 Даже я, похоже, скоро свихнусь.
 
 みんな「？？？？」%K%P
-?
+...?
 CN PLACEHOLDER
 ???
 
@@ -909,12 +909,12 @@ CN PLACEHOLDER
 Ой, понятно... мы попробуем выиграть за счёт численного преимущества.
 
 少年「？？」%K%P
-?
+...?
 CN PLACEHOLDER
 ?
 
 沙羅「？？」%K%P
-?
+...?
 CN PLACEHOLDER
 ?
 

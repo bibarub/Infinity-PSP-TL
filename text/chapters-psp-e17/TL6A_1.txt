@@ -689,7 +689,7 @@ CN PLACEHOLDER
 Твой нос...
 
 武「？」%K%P
-?
+...?
 CN PLACEHOLDER
 ?
 
@@ -3786,7 +3786,7 @@ CN PLACEHOLDER
 Вот почему я сказала, что сначала мы её „откачаем“.
 
 武「？」%K%P
-?
+...?
 CN PLACEHOLDER
 ?
 
