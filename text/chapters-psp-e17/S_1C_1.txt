@@ -1381,12 +1381,12 @@ CN PLACEHOLDER
 „Лейблих Медицин: Мультиверфарен %CFFFF
 
 Ｉｎｔｅｌｌｉｇｅｎｔ⑳Ｈｉｒｎ⑳Ｓｙｓｔｅｍ』
-Intelligentes Hirnsystem.> 
+Intelligentes Hirnsystem>... 
 CN PLACEHOLDER
 Интеллижент Хирн Систем“
 
 と言います」%K%P
-...That is its name.”
+That is its name.”
 CN PLACEHOLDER
 ...»
 
@@ -1402,12 +1402,12 @@ CN PLACEHOLDER
 „Лейблих Медицин: Мультиверфарен %CFFFF
 
 Ｉｎｔｅｌｌｉｇｅｎｔ⑳Ｈｉｒｎ⑳Ｓｙｓｔｅｍ』
-Intelligentes Hirnsystem.> 
+Intelligentes Hirnsystem>... 
 CN PLACEHOLDER
 Интеллижент Хирн Систем“
 
 ……です」%K%P
-...That is its name.”
+That is its name.”
 CN PLACEHOLDER
 ...»
 
