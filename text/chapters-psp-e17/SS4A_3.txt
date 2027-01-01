@@ -114,7 +114,7 @@ CN PLACEHOLDER
 Засыпай скорей в нежных маминых руках.
 
 歌が終わり、%T060
-She finished singing.
+She finished singing. 
 CN PLACEHOLDER
 Сара остановилась. 
 
@@ -289,7 +289,7 @@ CN PLACEHOLDER
 Ты не против, если я кое-что у тебя спрошу?
 
 沙羅「？」%K%P
-?
+...?
 CN PLACEHOLDER
 Хм-м?
 
@@ -324,7 +324,7 @@ CN PLACEHOLDER
 Нет, это было не в помещении.
 
 少年「？」%K%P
-?
+...?
 CN PLACEHOLDER
 ?
 
@@ -334,7 +334,7 @@ CN PLACEHOLDER
 Это была часть космоса?
 
 少年「…………」%K%P
-.........
+...
 CN PLACEHOLDER
 ...
 
@@ -554,7 +554,7 @@ CN PLACEHOLDER
 Не помнить – это всё равно, как если бы их не существовало вовсе.
 
 沙羅「…………」%K%P
-.........
+...
 CN PLACEHOLDER
 ...
 
@@ -564,7 +564,7 @@ CN PLACEHOLDER
 Ну ладно, мне пора.
 
 沙羅「？」%K%P
-?
+...?
 CN PLACEHOLDER
 ?
 
@@ -874,12 +874,12 @@ CN PLACEHOLDER
 Посмотри внимательно! Там должно быть лицо человека.
 
 武「…………」%K%P
-.........
+...
 CN PLACEHOLDER
 ...
 
 少年「…………」%K%P
-.........
+...
 CN PLACEHOLDER
 ...
 
@@ -1104,17 +1104,17 @@ CN PLACEHOLDER
 Теперь я смотрю через плечо Ю и показываю пальцем на кулон.
 
 優「…………」%K%P
-.........
+...
 CN PLACEHOLDER
 ...
 
 少年「…………」%K%P
-.........
+...
 CN PLACEHOLDER
 ...
 
 武「…………」%K%P
-.........
+...
 CN PLACEHOLDER
 ...
 

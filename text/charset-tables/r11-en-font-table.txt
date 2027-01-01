@@ -1132,7 +1132,7 @@
 1131:	0x8743	④	
 1132:	0x8744	⑤	
 1133:	0x8745	⑥	
-1134:	0x8746	⑦	
+1134:	0x8746	í	# ⑦
 1135:	0x8747	⑧	
 1136:	0x8748	⑨	# R11/E17:Rendered as a blank space (full width?)
 1137:	0x8749	⑩	# ä in e17 and r11, but blank space in n7
