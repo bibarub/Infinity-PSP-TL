@@ -381,7 +381,7 @@ CN PLACEHOLDER
 あのクジラのいる部屋はほとんど真っ暗だったから、それで、今よりも鮮やかに画像が見えたのだ。きっと。%K%P
 The room with the whale was mostly dark. I figured that was why he wasn't as clear.
 CN PLACEHOLDER
-Зал с китом практически полностью тёмный. Вот почему оно не такое чёткое, как раньше.
+В зале с китом стояла почти полная темнота – наверное, поэтому там изображение было куда чётче.
 
 少年「つまり、そのライターの炎を近づけないと見えないってこと？」%K%P
 So you have to hold the lighter flame next to it to see it?
@@ -921,7 +921,7 @@ CN PLACEHOLDER
 武「この鏡には、俺以外の男の顔は映ってないよ」%K%P
 The only face showing in this mirror is mine.
 CN PLACEHOLDER
-Единственное лицо, что я вижу в зеркале – моё собственное.
+Единственное лицо, что я вижу в зеркале, – моё собственное.
 
 武「いこーる、俺が沙羅の彼氏ってこと」%K%P
 That means I must be Sara's guy.

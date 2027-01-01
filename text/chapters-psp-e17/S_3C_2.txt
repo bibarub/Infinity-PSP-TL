@@ -336,7 +336,7 @@ CN PLACEHOLDER
 ……これは、なんの音だ？%K%P
 ...I wondered what that sound could be.
 CN PLACEHOLDER
-....Боже, что это за звуки?
+...Боже, что это за звуки?
 
 もう、考えたくなかった。%K%P
 I didn't want to think about it anymore.
@@ -717,17 +717,17 @@ CN PLACEHOLDER
 気がつくと、ぼくはベッドの上にいた。%K%P
 The next thing I knew, I was on a bed.
 CN PLACEHOLDER
-Следующее, что я понял – я на кровати.
+И тут я понял, что лежу на кровати.
 
 まぶしいくらいに白い天井……。%K%P
 The ceiling was so white that it was slightly blinding...
 CN PLACEHOLDER
-Яркое, ослепляюще белое помещение...
+Яркий, ослепляюще белый потолок...
 
 消毒薬の匂い……。%K%P
 It smelled of disinfectant...
 CN PLACEHOLDER
-Здесь пахнет медикаментами...
+Пахнет антисептиком...
 
 ここは……救護室？%K%P
 Was it the... infirmary?
@@ -742,7 +742,7 @@ CN PLACEHOLDER
 横たわっていたぼくの上に、ひとつの影が覆い被さる。%K%P
 A shadow passed above me on the bed.
 CN PLACEHOLDER
-Напротив кровати, на которой я лежу, промелькнула тень.
+На меня упала чья-то тень.
 
 優だった。%K%P
 It was You.
@@ -792,12 +792,12 @@ CN PLACEHOLDER
 刻み込まれた無数のシワ……絡み合い、枝のように伸びて行く複雑な模様……。%K%P
 The countless wrinkles etched there... intertwining, reaching out like the branches of a tree in complicated patterns...
 CN PLACEHOLDER
-Бесконечные морщинки на ладонях... переплетающиеся, ветвящиеся будто корни дерева в замысловатый рисунок...
+Бессчётные морщинки на ладони... Они переплетаются и ветвятся, будто ветви дерева, образуя замысловатый рисунок...
 
 赤みがかった肌の色……奥に埋ずもれた血管の、ほのかな青……。%K%P
 The pinkish skin... and buried deeper, the slightly blue veins...
 CN PLACEHOLDER
-Розоватая кожа... и находящиеся глубоко под ней вены...
+Розоватая кожа... и находящиеся глубоко под ней голубоватые вены...
 
 そして……５本の指……。%K%P
 And... five fingers...

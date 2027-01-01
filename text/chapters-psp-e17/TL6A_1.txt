@@ -1428,7 +1428,7 @@ CN PLACEHOLDER
 つぐみ「注射器はこっちで見つかったわ、優」%K%P
 I found some syringes over here, You.
 CN PLACEHOLDER
-Я нашла вон там несколько шприцев, Ю!
+Я нашла вон там несколько шприцов, Ю!
 
 優「わ、わかった！」%K%P
 O-Okay!
@@ -1908,7 +1908,7 @@ CN PLACEHOLDER
 あと少し頑張ってもらうよう、祈るしかなかった。%K%P
 I could only pray that he would hang on a little longer.
 CN PLACEHOLDER
-Всё, что мне остаётся – молиться чтобы мы продержались хотя бы чуть дольше.
+Всё, что мне остаётся, – молиться, чтобы мы продержались хотя бы чуть дольше.
 
 …………。%K%P
 ......

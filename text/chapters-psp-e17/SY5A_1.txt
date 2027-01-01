@@ -86,7 +86,7 @@ CN PLACEHOLDER
 昨日と同じホール――太陽の神殿。%K%P
 She was in the same spot as the day before—the Sun Temple.
 CN PLACEHOLDER
-Она в том же месте, на той же точке, что и вчера – в Храме Солнца.
+Она в том же месте, на той же точке, что и вчера, – в Храме Солнца.
 
 これまた同じオベリスクの上に、膝を抱えて座っていた。%K%P
 And she was sitting on the same obelisk, hugging her knees.
@@ -571,7 +571,7 @@ CN PLACEHOLDER
 そこから、優の母親（と名乗る人物）は、今まで嘘をついてきた、ということが考えられる。%K%P
 That meant that her mother—or the lady who called herself that—could have been lying all along.
 CN PLACEHOLDER
-Это значит, что её мама – или женщина, что так себя называет – всё это время ей лгала.
+Это значит, что её мама – или женщина, что так себя называет, – всё это время ей лгала.
 
 ……以上のことから、最も高い可能性は、次のひとつに絞られつつあった。%K%P
 ...Based on all of the information, we narrowed it down to the two most likely possibilities.
@@ -851,7 +851,7 @@ CN PLACEHOLDER
 優「――タイムスリップしたんどわぁ！」%K%P
 You probably traveled through time!
 CN PLACEHOLDER
-Ты пережила провал во времени!
+Ты перенеслась во времени!
 
 優「……なんてバカバカしいこと、言い出さないよねぇ？」%K%P
 ...Would you stop talking about these stupid theories of yours?

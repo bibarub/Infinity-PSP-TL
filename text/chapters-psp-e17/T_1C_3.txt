@@ -303,7 +303,7 @@ CN PLACEHOLDER
 優「ココ……頭、痛くない？」%K%P
 Coco... Do you have a headache?
 CN PLACEHOLDER
-Коко... у тебя болит голова?
+Коко... у тебя голова не болит?
 
 ココ「少し痛い、くらくらする……」%K%P
 Yeah, a bit. I feel kinda dizzy...
@@ -328,7 +328,7 @@ CN PLACEHOLDER
 空「フロアの急激な減圧による、減圧症の疑いがあります」%K%P
 I suspect it might be decompression sickness due to the sudden loss of pressure on this floor.
 CN PLACEHOLDER
-Скорее всего это кессонная болезнь, возникшая из-за перепада давления на этаже.
+Скорее всего, это кессонная болезнь, возникшая из-за перепада давления на этаже.
 
 優「ええ、そうね」%K%p
 Yeah, it could well be.
@@ -578,17 +578,17 @@ CN PLACEHOLDER
 １７ｍ上のツヴァイトシュトックを目指して駆け上がる。%K%P
 We were rushing up to Zweiter Stock, some seventeen meters above us.
 CN PLACEHOLDER
-Мы бежим на Цвайте Шток, что в 17 метрах над нами.
+Мы бежим вверх, на Цвайте Шток, что в 17 метрах над нами.
 
 俺がココを背中に抱え、優とつぐみが横から支える。%K%P
 I held Coco on my back, with You and Tsugumi supporting her from the sides.
 CN PLACEHOLDER
-Коко держится за мою спину. Ю и Цугуми поддерживают её с обеих сторон.
+Я несу Коко на спине, а Ю с Цугуми поддерживают её с обеих сторон.
 
 空が先導し、少年は後ろから続いた。%K%P
 Sora led the way, and the Kid brought up the rear.
 CN PLACEHOLDER
-Сора показывает дорогу, а Малой бежит сзади.
+Сора показывает дорогу, а Малой бежит за нами.
 
 ２階の避難用通路に出た。%K%P
 We emerged at the second floor emergency corridor.
@@ -1128,7 +1128,7 @@ CN PLACEHOLDER
 （やっぱりココは別の病気なのでは？）%K%P
 (Maybe Coco has some other illness after all?)
 CN PLACEHOLDER
-(Может, Коко действительно больна чем-то ещё?)
+(Может, Коко всё-таки больна чем-то другим?)
 
 ふと、疑問が込み上げてくる。%K%P
 I couldn't help that doubt from floating around my head.
@@ -1218,17 +1218,17 @@ CN PLACEHOLDER
 優「ココ……頭、痛くない？」%K%P
 Coco... Do you have a headache?
 CN PLACEHOLDER
-Коко... у тебя кружится голова?
+Коко... у тебя голова не болит?
 
 ココ「少し痛い、くらくらする……」%K%P
 Yeah, a bit. I feel kinda dizzy...
 CN PLACEHOLDER
-Да, слегка. Меня качает...
+Да, слегка... И немного кружится...
 
 優「手、ぶらぶら動かしたら痛い？」%K%P
 Does it hurt if you swing your arms around?
 CN PLACEHOLDER
-Когда ты вращаешь руками – так больно?
+У тебя болит, если помахать руками?
 
 ココ「ちょっとだけ……」%K%P
 Just a little...
@@ -1253,7 +1253,7 @@ CN PLACEHOLDER
 ピピは心配そうにココを見上げている。%K%P
 Pipi looked up at Coco worriedly.
 CN PLACEHOLDER
-Пипи с волнением смотрел на Коко.
+Пипи встревоженно задирает морду, глядя на Коко.
 
 優「ツヴァイトの救護室に行こう。倉成、おんぶ」%K%P
 Let's get her to the Zweiter infirmary. Kuranari, carry her.
@@ -1288,17 +1288,17 @@ CN PLACEHOLDER
 １７ｍ上のツヴァイトシュトックを目指して駆け上がる。%K%P
 We were rushing up to Zweiter Stock, some seventeen meters above us.
 CN PLACEHOLDER
-Мы бежим на Цвайте Шток, что в 17 метрах над нами.
+Мы бежим вверх, на Цвайте Шток, что в 17 метрах над нами.
 
 俺がココを背中に抱え、優とつぐみが横から支える。%K%P
 I held Coco on my back, with You and Tsugumi supporting her from the sides.
 CN PLACEHOLDER
-Коко держится за мою спину. Ю и Цугуми поддерживают её с обеих сторон.
+Я несу Коко на спине, а Ю с Цугуми поддерживают её с обеих сторон.
 
 空が先導し、少年は後ろから続いた。%K%P
 Sora led the way, and the Kid brought up the rear.
 CN PLACEHOLDER
-Сора показывает дорогу, а Малой бежит сзади.
+Сора показывает дорогу, а Малой бежит за нами.
 
 ２階の避難用通路に出た。%K%P
 We emerged at the second floor emergency corridor.
@@ -1323,7 +1323,7 @@ CN PLACEHOLDER
 武「はぁ、はぁ……着いたか。……よし、上にあがるぞ」%K%P
 Whew! We made it. Let's get her up there.
 CN PLACEHOLDER
-Фух... Мы на месте. Давайте её поднимем.
+Фух... Мы на месте. Теперь надо подняться.
 
 空「いえ、倉成さん。そのまま、そこにある部屋に入ってください」%K%P
 No, Kuranari-san. Please go ahead into that room there.
@@ -1338,7 +1338,7 @@ CN PLACEHOLDER
 空「医療用の加減圧室、再圧チャンバーです。ここで減圧症の治療が行えます」%K%P
 This is a medical compression chamber. We can treat decompression sickness here.
 CN PLACEHOLDER
-Это медицинская барокамера. Мы можем вылечить здесь кессонную болезнь.
+Это медицинская барокамера. Здесь мы можем вылечить кессонную болезнь.
 
 優「ココをそこに寝かせてあげて」%K%P
 Just let her sleep there.

@@ -436,7 +436,7 @@ CN PLACEHOLDER
 空「明日を信じて、生きているんですよね……」%K%P
 Come on, everybody! Believe in tomorrow so you can live today...
 CN PLACEHOLDER
-Верят в завтрашний день, чтобы прожить сегодняшний...
+Ведь все живут, веря в завтрашний день...
 
 武「そうだな……」%K%P
 Yeah...
@@ -486,7 +486,7 @@ CN PLACEHOLDER
 武「それ以外のことを知らなかったり、戸惑ったり、間違えたりしても不思議じゃない……そりゃ当然だろ」%K%P
 It's natural that there were things you didn't know, that you had doubts, and made mistakes...
 CN PLACEHOLDER
-То, что ты чего-то не знаешь, путаешься или ошибаешься – нормально... Это вполне естественно...
+То, что ты чего-то не знаешь, путаешься или ошибаешься, – нормально... Это вполне естественно...
 
 空「確かに、そうなんですけどね……」%K%P
 I suppose you are right...
@@ -541,7 +541,7 @@ CN PLACEHOLDER
 武「ひとまず、売店のサンド以外のものが食べたいな」%K%P
 Well, I know that I want to eat something other than a kiosk sandwich.
 CN PLACEHOLDER
-Ну, первое, что я сделаю – как следует пообедаю, и уж точно НЕ теми сэндвичами.
+Ну, первое, что я сделаю, – от души поем, и уж точно НЕ те сэндвичи.
 
 武「俺の住んでるとこの近所に、美味い定食屋があるんだ」%K%P
 There's a great restaurant close to my home.
@@ -591,12 +591,12 @@ CN PLACEHOLDER
 空「ここを出て、最初に逢いたい人が、そのおばちゃんなんですか？」%K%P
 You get out of this place, and the first person you want to see is an old woman.
 CN PLACEHOLDER
-Ты выберешься отсюда, и первый человек, которого навестишь – эту старушку?
+Ты выберешься отсюда, и первый человек, которого навестишь, – та самая старушка?
 
 武「ああ。変かな？」%K%P
 Oh? Is that weird?
 CN PLACEHOLDER
-Ха? А что такого?
+А? А что такого?
 
 空「いえ……その」%K%P
 No... Not really.

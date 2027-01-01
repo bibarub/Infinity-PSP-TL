@@ -351,17 +351,17 @@ CN PLACEHOLDER
 武「具合悪くなってないか？」%K%P
 Is something wrong?
 CN PLACEHOLDER
-Ты в порядке?
+Ты как себя чувствуешь?
 
 武「疲れてるんじゃないか？」%K%P
 Are you worn out?
 CN PLACEHOLDER
-Ты уверена, что не заболела? Или не переутомилась?
+Может, ты устала?
 
 武「なんか、ヤバいことになってないよな？」%K%P
 Nothing bad's happened, has it?
 CN PLACEHOLDER
-Ничего плохого же не случилось, правда?
+У тебя там ничего не сломалось, а?
 
 武はイルカさんの体調を気づかっているらしい。%K%P
 It seemed that Takeshi was worried about the dolphins.
@@ -661,7 +661,7 @@ CN PLACEHOLDER
 空「肉体に残ったままの人格が、本当のあなた？」%K%P
 The 'you' who stays in your body, is that the real 'you'?
 CN PLACEHOLDER
-„Ты“, что остался в этом теле – настоящий „Ты“?
+„Ты“, что остался в этом теле, – настоящий „Ты“?
 
 空「それとも、複製した人格が、本当のあなた？」%K%P
 Or is the duplicate character, in fact, 'you'?
@@ -726,7 +726,7 @@ CN PLACEHOLDER
 空「そして、Ａの道のあなたも、Ｂの道のあなたも、あなたであることに変わりはない」%K%P
 And both the 'you' on path A and the 'you' on path B are still 'you'.
 CN PLACEHOLDER
-И тот „Ты“, что на пути A, и тот „Ты“, что на пути Б – оба остаются тобой.
+И тот „Ты“, что на пути A, и тот „Ты“, что на пути Б, – оба остаются тобой.
 
 空「ただ、Ａの道にいるあなたは、Ｂの道にいるあなたのことを知りません」%K%P
 Except that the 'you' on path A doesn't know about the 'you' on path B.
@@ -1256,7 +1256,7 @@ CN PLACEHOLDER
 少年「とにかく、今は背中以外に痛いところはないし……」%K%P
 Anyway, the only thing that hurts right now is my back.
 CN PLACEHOLDER
-Как бы там ни было, единственное, что сейчас болит – моя спина.
+Как бы там ни было, единственное, что сейчас болит, – моя спина.
 
 『それは俺が踏んづけたからだ』とは、やはり言わなかった。%K%P
 (Yeah... I just can't bring myself to tell him I've stepped on it...)
@@ -1426,7 +1426,7 @@ CN PLACEHOLDER
 今は何も答えないつぐみに、俺はただ、そう繰り返すしかなかった。%K%P
 All I could do was repeat that mantra over and over to the resting Tsugumi.
 CN PLACEHOLDER
-Всё, что я сейчас могу – лишь без конца повторять эти слова безмолвной Цугуми.
+Всё, что я сейчас могу, – лишь без конца повторять эти слова безмолвной Цугуми.
 
 売店で夕食を取った俺達４人（優・ココ・少年・俺）は、憩いの間へと移動した。%K%P
 After eating dinner at the kiosk, the four of us (You, Coco, the Kid, and myself) moved to the rest area.
@@ -2456,7 +2456,7 @@ CN PLACEHOLDER
 流れるように階段を駆けおりた。%K%P
 I descended the stairs in a blur.
 CN PLACEHOLDER
-Поднимаюсь по ступеням в жуткой спешке.
+Спускаюсь по ступеням в жуткой спешке.
 
 制御室の中をのぞく……。%K%P
 I peeked into the control room...
@@ -2541,7 +2541,7 @@ CN PLACEHOLDER
 ざあああああああああ…………っ。%K%P
 Fwwwaaaaaaaashhhh...
 CN PLACEHOLDER
-Пф-ф-ф-фш-ш-ш-ш-ш-ш.
+Пф-ф-ф-ф-фш-ш-ш-ш-ш...
 
 天井から大量の水滴が降り注いでいた。%K%P
 Massive amounts of water rained down from the ceiling.
@@ -2921,7 +2921,7 @@ CN PLACEHOLDER
 ピピ「わわわんわわわん♪　わわわんわわわん♪」%K%P
 *Woowooowooof*! *Woowooowooof*!
 CN PLACEHOLDER
-Гав-гав! Гав-гав!
+Гав-гав-гав, гав-гав-гав!
 
 少年「しょぉ〜ねぇ〜ん、しょぉ〜ねぇ〜ん、少年レインはアメフラシィ〜にさわれないぃ〜♪」%K%P
 I'm singing in the rain〜 What a glorious feeling〜

@@ -26,7 +26,7 @@ CN PLACEHOLDER
 呼んでみるが、返事は戻って来ない。%K%P
 I called out to him, but there was no answer.
 CN PLACEHOLDER
-Я пытался позвать его, но ответа не последовало.
+Я попытался позвать его, но ответа не последовало.
 
 ふと、警備室の方を見ると、扉が開けっ放しになっているのがわかった。%K%P
 Glancing at the door of the security office, I saw that it was open.
@@ -196,7 +196,7 @@ CN PLACEHOLDER
 クラゲゴンドラへ
 To the Jellyfish Gondola
 CN PLACEHOLDER
-Гондола «Медуза»
+Гондола-медуза
 
 倉庫へ
 To the warehouse
@@ -311,7 +311,7 @@ CN PLACEHOLDER
 少年「あっ、そう言えば、つぐみの方はどうだった？」%K%P
 Oh, that reminds me, how were things with Tsugumi?
 CN PLACEHOLDER
-Я тут вспомнил, так что вышло из беседы с Цугуми?
+А, кстати, как там с Цугуми?
 
 優「う〜ん……」%K%P
 Well...
@@ -861,7 +861,7 @@ CN PLACEHOLDER
 ――クラゲゴンドラ。%K%P
 —The Jellyfish Gondola.
 CN PLACEHOLDER
-Затем я пришёл к гондоле „Медуза“.
+Затем я пришёл к гондоле-медузе.
 
 そこに、つぐみの姿があった。%K%P
 Tsugumi was there.
@@ -1236,7 +1236,7 @@ CN PLACEHOLDER
 少年「あっ、そう言えば、つぐみの方はどうだった？」%K%P
 Oh, that reminds me, how were things with Tsugumi?
 CN PLACEHOLDER
-Эй, я тут вспомнил, так что с Цугуми?
+А, кстати, как там с Цугуми?
 
 沙羅「…………」%K%P
 ...
@@ -1266,7 +1266,7 @@ CN PLACEHOLDER
 やがて……のちほど会議室に集まることを約束して、ぼくらは別れた。%K%P
 Finally... we promised to meet later in the conference room and split up.
 CN PLACEHOLDER
-А затем... мы договорились встретиться в Комнате переговоров и разделились.
+Наконец... мы договорились встретиться чуток попозже в Комнате переговоров и разделились.
 
 再び制御室へ。%K%P
 I went to the control room again.

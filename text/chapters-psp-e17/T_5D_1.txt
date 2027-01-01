@@ -21,17 +21,17 @@ CN PLACEHOLDER
 俺の身体は海の真っ只中に、いきなり放り出された。%K%P
 My body had been suddenly thrown out into the middle of the ocean.
 CN PLACEHOLDER
-Моё тело оказалось посреди океана.
+Моё тело выбросило прямо в океан.
 
 （マズい！　このままじゃ息が……！）%K%P
 (Oh no! I won't be able to breathe...!)
 CN PLACEHOLDER
-(О нет! Я не смогу дышать!..)
+(Чёрт! Я же так задохнусь!..)
 
 慌てて腕を振ってもがく。%K%P
 Panicking, I flailed my arms.
 CN PLACEHOLDER
-Я в панике замолотил руками.
+Я в панике размахиваю руками.
 
 だが、掻き分けるべき水がそこにはなかった。%K%P
 But there was no water in which to swim.
@@ -51,7 +51,7 @@ CN PLACEHOLDER
 ゆっくりと息を吐き出し、吸い込んでみる。%K%P
 Slowly, I let out my breath and sucked in more air.
 CN PLACEHOLDER
-Медленно выдохнув, я сделал глубокий вдох.
+Медленно выдохнув, я попробовал вдохнуть.
 
 （どういうことだ……？）%K%P
 (What's going on...?)
@@ -66,7 +66,7 @@ CN PLACEHOLDER
 足元には何もないが、俺は地面を踏みしめて立っているようだ。%K%P
 I couldn't see anything under me, but it seemed that I was standing on some kind of surface.
 CN PLACEHOLDER
-Я не вижу ничего под собой, но... кажется, что стою на чём-то вроде поверхности.
+Под ногами нет ничего, но я стою на чём-то твёрдом.
 
 武「あっ……！！」%K%P
 Ah...!
@@ -81,7 +81,7 @@ CN PLACEHOLDER
 暗い青の満ちた空間を、自在に移動している。%K%P
 She was moving freely in the dark blue space.
 CN PLACEHOLDER
-Она свободно парит в этом глубоком синем пространстве.
+Она свободно парит в этой тёмной синеве.
 
 武「……空？」%K%P
 ...Sora?
@@ -96,37 +96,37 @@ CN PLACEHOLDER
 空「あら……」%K%P
 Oh...
 CN PLACEHOLDER
-Э-э...
+Ох...
 
 空「どうしたんですか、倉成さん？」%K%P
 What's wrong, Kuranari-san?
 CN PLACEHOLDER
-Как дела, Куранари-сан?
+Что такое, Куранари-сан?
 
 俺の姿を見つけて、空は揺らめきながらこちらに近づいて来た。%K%P
 She looked at me, her image flickering as she approached.
 CN PLACEHOLDER
-Она смотрит в мою сторону. Приближаясь, её изображение мерцает.
+Заметив меня, Сора подплыла ближе. Её силуэт мерцал.
 
 そしていつものように微笑む。%K%P
 She smiled as she always did.
 CN PLACEHOLDER
-Она улыбается, как всегда.
+Она улыбается, как и всегда.
 
 しかし、すぐに眉尻が下がった。%K%P
 But then her eyebrows arched suddenly.
 CN PLACEHOLDER
-Однако теперь она помрачнела и кажется взволнованной...
+Но тут же уголки её бровей опустились.
 
 顔をくしゃくしゃにした……。%K%P
 And a scowl took over her features...
 CN PLACEHOLDER
-%P
+Лицо её сморщилось.
 
 空「さっきの、フロアの揺れのことを訊きたいんですか？」%K%P
 Don't you want to know what caused the floor to shake earlier?
 CN PLACEHOLDER
-Значит... ты хотел узнать, что это была за тряска?
+Ты про то, как недавно пол содрогнулся?
 
 武「ああ、そうだ……」%K%P
 Uh, yeah...?
@@ -156,17 +156,17 @@ CN PLACEHOLDER
 少し擦れた声で、空は呟く。%K%P
 Sora murmured that in a gravelly voice.
 CN PLACEHOLDER
-Голос Соры кажется немного скрипучим... синтетическим.
+Сора бормочет это чуть хриплым голосом.
 
 空「先程のフロアの振動については、現在調査中です」%K%P
 I am currently checking the cause of the earlier tremor.
 CN PLACEHOLDER
-В данный момент я проверяю причину недавней тряски.
+Проверка по поводу недавней тряски ещё идёт.
 
 空「センサーの突発的な故障によって、調査結果判明までの想定時間は通常の３倍になっています」%K%P
 Due to a sudden sensor failure, the results of my investigation will take approximately three times longer than usual.
 CN PLACEHOLDER
-Из-за неожиданного отказа нескольких сенсоров на получение результатов расследования уйдёт примерно в три раза больше времени, чем обычно.
+Из-за внезапного отказа сенсоров результаты проверки ожидаются в три раза позже обычного.
 
 武「…………」%K%P
 .........
@@ -186,7 +186,7 @@ CN PLACEHOLDER
 空「人間のように、時々考えたり、迷ったり、間違えたりするんです」%K%P
 Just like you humans, I sometimes think, get confused, and make mistakes.
 CN PLACEHOLDER
-Как и люди, я размышляю, сбиваюсь с толку и... совершаю ошибки.
+Как и люди, я порой задумываюсь, колеблюсь и ошибаюсь.
 
 空「具合の悪いことに……」%K%P
 Unfortunately...
@@ -206,22 +206,22 @@ CN PLACEHOLDER
 空「そう。そんなところだけ、人間の真似をするように作られている」%K%P
 That's right. I've been programmed to imitate humans in this regard only.
 CN PLACEHOLDER
-Да, именно. Я запрограммирована на имитацию человека лишь в этом аспекте.
+Да. Меня создали так, чтобы я подражала людям только в таких вещах.
 
 空「不便ですよね」%K%P
 Inconvenient, wouldn't you agree?
 CN PLACEHOLDER
-Глупо, правда?
+От меня одни неудобства, да?
 
 しかしすぐに、彼女は泣き顔になる。%K%P
 Suddenly, she looked like she was crying.
 CN PLACEHOLDER
-Кажется, она плачет.
+Уже через мгновение у неё такой вид, будто она вот-вот заплачет.
 
 空「こんな不便な私は、いったい何の為に存在しているんでしょう……？」%K%P
 Why does something as inconvenient as me exist...?
 CN PLACEHOLDER
-Почему... существует такая несуразица, как я?..
+Если от меня столько неудобств, зачем я вообще нужна?..
 
 空「私、わからなくなってきました……」%K%P
 I don't know anymore...
@@ -231,7 +231,7 @@ CN PLACEHOLDER
 武「ふ、不便なんかじゃ……ないさ！」%K%P
 H-Hey, you aren't... inconvenient!
 CN PLACEHOLDER
-С-Сора, ты не... несуразица!
+С-Сора, от тебя нет... нет никаких неудобств!
 
 俺は叫んだ。%K%P
 I shouted that.
@@ -241,17 +241,17 @@ CN PLACEHOLDER
 武「完璧に作られたはずの機械だって、天才と呼ばれたはずの人間だって、時には間違いや失敗をすることがあるだろう」%K%P
 Even machines that are supposed to be perfect, and people who are called geniuses, make mistakes sometimes.
 CN PLACEHOLDER
-Даже, казалось бы, идеальные машины и их гениальные создатели... Даже они иногда ошибаются.
+Даже машины, которые должны быть безупречными, и люди, которых считают гениями, порой ошибаются или терпят неудачу.
 
 武「どっちだって同じだ。大した変わりはない」%K%P
 They're both the same. They're hardly any different.
 CN PLACEHOLDER
-У них много общего... Нет, они почти одно и то же – машины и их создатели.
+И те и другие в этом одинаковы. Особой разницы нет.
 
 武「人間側が都合よく使うことだけ考えてるから、『機械のほうが不便』とか『機械のほうが早い』と思ってるだけだ……」%K%P
 People are only concerned about making things easier on themselves. That's why they think 'machines are such a pain' or 'machines are faster'...
 CN PLACEHOLDER
-За тем исключением, что люди создают машины для облегчения собственного труда, быта, чего их душеньке угодно. „Машины – одна головная боль“, „машины – они быстрее“...
+Люди ведь думают только о том, как им удобнее пользоваться машинами. Отсюда и все эти „с машиной неудобнее“, „машина справится быстрее“...
 
 武「データを知りたいだけなら、端末を使えば事足りる」%K%P
 If I only wanted data, then I could just use a terminal.
@@ -261,17 +261,17 @@ CN PLACEHOLDER
 武「でも、空に何かを訊いたり、話しかけたりするのは、ただ事実を知る為だけじゃない」%K%P
 But I ask you and I talk with you because I don't only want to know the facts.
 CN PLACEHOLDER
-Но я спрашиваю тебя, я разговариваю с тобой потому, что факты волнуют меня меньше всего.
+Но я ведь задаю тебе вопросы и заговариваю с тобой не только для того, чтобы узнать факты.
 
 武「空自身の言葉、空の考えや感じていることを聞きたいからだ」%K%P
 I want to know your words, your thoughts, and feelings.
 CN PLACEHOLDER
-Я хочу знать твоё мнение, твои мысли, рассуждения и чувства.
+Я хочу услышать тебя саму, Сора. Твои мысли и чувства.
 
 武「不便だなんて感じたことはないよ」%K%P
 I've never felt that you're inconvenient.
 CN PLACEHOLDER
-Я никогда не считал тебя несуразицей.
+Мне ни разу не было с тобой неудобно.
 
 空「そうですか？」%K%P
 Really?
@@ -296,12 +296,12 @@ CN PLACEHOLDER
 表情からは、彼女の感情がうまく読み取れなかった。%K%P
 It was hard for me to tell what she was feeling.
 CN PLACEHOLDER
-Сложно сказать, о чём сейчас она думает.
+Сложно сказать, что она сейчас чувствует.
 
 本当は、何を考えているのか……。%K%P
 What was she really thinking?
 CN PLACEHOLDER
-И главное, что чувствует...
+И, главное, о чём думает...
 
 空「倉成さんは……」%K%P
 Kuranari-san...
@@ -326,7 +326,7 @@ CN PLACEHOLDER
 武「あ、あるよ」%K%P
 Y-Yes, I have.
 CN PLACEHOLDER
-Д-Да, конечно.
+Д-да, конечно.
 
 武「２０年そこら生きてれば、時には嘘もついたことがある」%K%P
 In the 20 years I've been alive, of course I've lied.
@@ -336,12 +336,12 @@ CN PLACEHOLDER
 武「ちょっとした意地悪で言う嘘もあれば、喜ばす為に良かれと思って言う嘘もある」%K%P
 Sometimes I've told lies to give someone a hard time, and maybe others when I thought it would make the person happy.
 CN PLACEHOLDER
-Иногда врал, чтобы устроить заподлянку или подшутить, иногда – чтобы поднять человеку настроение.
+Бывало, врал, чтобы поддеть кого-нибудь, а бывало – из добрых побуждений, чтобы порадовать человека.
 
 空「何回くらい、嘘をつきましたか？」%K%P
 How many times have you lied?
 CN PLACEHOLDER
-А сколько раз ты врал?
+А как часто ты врал?
 
 武「回数なんか、わからないよ。いちいちメモを取ってるわけじゃない」%K%P
 I don't have a clue. It's not like I've taken notes.
@@ -371,7 +371,7 @@ CN PLACEHOLDER
 武「パラドックスの問題だな、それは」%K%P
 Isn't that a paradox?
 CN PLACEHOLDER
-А это, часом, не парадокс?
+Вот ведь парадокс.
 
 武「さすがに、空の性能は優秀だ……」%K%P
 You really are amazing, Sora...
@@ -391,7 +391,7 @@ CN PLACEHOLDER
 空「では、果たして……私が今まで、嘘をついたことはあるのでしょうか？」%K%P
 Well then... Do you think I've ever told a lie up until now?
 CN PLACEHOLDER
-Ну, тогда... как ты думаешь, врала ли я до этого самого момента?
+Ну, тогда... Как ты думаешь, врала ли я до этого самого момента?
 
 武「…………？」%K%P
 ...?
@@ -456,17 +456,17 @@ CN PLACEHOLDER
 武「空が冗談を言ったことはあるけど、嘘をついたことはないはず……」%K%P
 You've told jokes, but I don't think you've lied...
 CN PLACEHOLDER
-Я слышал от тебя несколько шуток, но не думаю, что ты врала...
+Я слышал, как ты шутила, но не думаю, что ты врала...
 
 武「『嘘をつく機能はまだ未発達だ』って、前に空自身が言ったんだ。確か、聞いた覚えがある」%K%P
 You told us yourself, Sora, that you still weren't able to lie very well. I remember you saying that.
 CN PLACEHOLDER
-Да и потом, Сора, ты же сама призналась, что врать не умеешь. Я помню.
+Помнится, ты сама говорила, Сора, что функция лжи у тебя ещё недоразвита.
 
 空「ええ……そうです。よく覚えていましたね」%K%P
 Yes... That's right. You remembered well.
 CN PLACEHOLDER
-Да... именно. У тебя хорошая память.
+Да... так и было. Надо же, ты помнишь.
 
 空「ふふっ……」%K%P
 Heh heh...
@@ -511,7 +511,7 @@ CN PLACEHOLDER
 武「まぁ、確かに……」%K%P
 You've got a point...
 CN PLACEHOLDER
-Аргумент...
+И не поспоришь...
 
 海の中には、俺と空だけだった。%K%P
 It was just me and Sora in the middle of the ocean.
@@ -531,7 +531,7 @@ CN PLACEHOLDER
 武「ちょっと強引だな、とは思ったけどな」%K%P
 I was just thinking, you've gone to a lot of trouble to ask me whatever it is...
 CN PLACEHOLDER
-Я вот думаю, зачем надо было делать то, что ты делала, чтобы спросить о чём бы то ни было...
+Мне всё-таки кажется, ты слегка переборщила...
 
 空「すみません。でも……」%K%P
 I'm sorry, but...
@@ -546,12 +546,12 @@ CN PLACEHOLDER
 彼女の潤んだ瞳の中に、俺の姿は反射している。%K%P
 I could see my outline reflected in her soft pupils.
 CN PLACEHOLDER
-Я вижу собственное отражение в её нежных зрачках.
+В её влажных глазах я вижу своё отражение.
 
 武「水密扉を閉じてまで？」%K%P
 Even if it meant sealing off the watertight hatch?
 CN PLACEHOLDER
-Даже если для этого пришлось прибегнуть к задраиванию водоупорных дверей?
+И ради этого ты задраила водоупорные двери?
 
 空「ええ……」%K%P
 Yes...
@@ -581,27 +581,27 @@ CN PLACEHOLDER
 空「ねぇ、倉成さん……」%K%P
 Listen, Kuranari-san...
 CN PLACEHOLDER
-Пойми, Куранари-сан...
+Послушай, Куранари-сан...
 
 空「目に見えているもの、音に聞こえているものは、現実……」%K%P
 Everything you see and everything you hear is reality...
 CN PLACEHOLDER
-Всё, что ты видишь и слышишь – реальность...
+Всё, что ты видишь и слышишь, – реальность...
 
 空「でも、それは真実なのかどうか……？」%K%P
 But is it true or not...?
 CN PLACEHOLDER
-Но „истина“ ли это?..
+Но истина ли это?..
 
 空「事実なのか、どうか……」%K%P
 Whether it's factual...
 CN PLACEHOLDER
-Это „настоящее“?..
+Так ли всё на самом деле...
 
 空「わからないでしょう？」%K%P
 You don't really know, right?
 CN PLACEHOLDER
-Ты ведь не знаешь, правда?
+Ты ведь не можешь сказать наверняка, правда?
 
 武「…………」%K%P
 .........
@@ -611,12 +611,12 @@ CN PLACEHOLDER
 空がそう言い出す意味が、俺にはうまく飲み込めない。%K%P
 I couldn't really grasp what Sora was getting at.
 CN PLACEHOLDER
-Я правда не мог понять, что мне пытается сказать Сора.
+Я правда не могу понять, что мне пытается сказать Сора.
 
 武「あ、あれ……！？」%K%P
 Wh-What...!?
 CN PLACEHOLDER
-Ч-что?!
+К-какого?!
 
 急に空間は、白く染まった。%K%P
 The space around me suddenly grew white.
@@ -646,7 +646,7 @@ CN PLACEHOLDER
 武「お、ＯＫ……」%K%P
 O-Okay...
 CN PLACEHOLDER
-Х-хорошо...
+О-окей...
 
 くらくらと目眩を感じながら、俺は海の中心に立っていた。%K%P
 Feeling slightly dizzy, I stood in the middle of the ocean.
@@ -666,7 +666,7 @@ CN PLACEHOLDER
 空「素晴らしい洞察力です、倉成さん」%K%P
 You really are quite perceptive, Kuranari-san.
 CN PLACEHOLDER
-А ты довольно восприимчивый, Куранари-сан.
+Какая проницательность, Куранари-сан.
 
 武「…………」%K%P
 .........
@@ -716,12 +716,12 @@ CN PLACEHOLDER
 空「故障してるんです……。思考ノイズ、エラーがあるんです」%K%P
 I'm 'out of order'... There is a noise error in my thought processor.
 CN PLACEHOLDER
-Я „не работаю“... В моём мыслительном процессоре ошибка зашумления.
+У меня сбой... Ошибка, связанная с помехами в мышлении.
 
 空「今の私は、たぶん、正常な判断力を失っています」%K%P
 Right now, there is a high probability that I have lost the ability to make rational decisions.
 CN PLACEHOLDER
-Прямо сейчас весьма вероятно, что я потеряла способность принимать рациональные решения.
+Похоже, сейчас я уже не могу здраво оценивать ситуацию.
 
 淡々と、彼女は告げた。%K%P
 She told me that matter-of-factly.
@@ -776,12 +776,12 @@ CN PLACEHOLDER
 空「ふーん……」%K%P
 Reeeally...
 CN PLACEHOLDER
-Хм-м-м...
+Хм-м...
 
 なんだか意外そうに笑う。%K%P
 For some reason, she smiled.
 CN PLACEHOLDER
-Она улыбнулась без видимой причины... Стоп.
+Она улыбается, словно не ожидала такого ответа.
 
 武「い、いや待て！」%K%P
 No, wait!
@@ -796,7 +796,7 @@ CN PLACEHOLDER
 武「俺は専門家じゃないから、人工知能――ＡＩのことはわからない」%K%P
 I'm not an expert. I don't have a clue about artificial intelligence.
 CN PLACEHOLDER
-Я не эксперт. Я мало что знаю о такой сложной штуке, как искусственный интеллект.
+Я не специалист и в искусственном интеллекте не разбираюсь.
 
 武「だけど……」%K%P
 But...
@@ -806,7 +806,7 @@ CN PLACEHOLDER
 武「こうやって俺と話している空が、故障してるなんて思えない」%K%P
 I can't imagine that the Sora that I'm talking to is broken at all.
 CN PLACEHOLDER
-Я не могу представить, что Сора, с которой сейчас разговариваю, вообще сломана.
+Вот ты сейчас разговариваешь со мной, и мне трудно поверить, что у тебя какой-то сбой.
 
 武「故障だなんて、思ってない」%K%P
 I don't think you're broken.
@@ -831,7 +831,7 @@ CN PLACEHOLDER
 空「メンテナンス中にセンサーが自動記録していたデータを、確認していました」%K%P
 I was checking through the sensor data that had been automatically recorded.
 CN PLACEHOLDER
-Проверяла данные, автоматически записанные с сенсоров.
+Я проверяла данные, автоматически записанные с сенсоров во время техобслуживания.
 
 空「今朝未明……午前３時１５分以降の、ツヴァイトシュトックのアトラクションにおける各種センサーのデータを」%K%P
 I went through all of the sensor data from 3:15 a.m. this morning...
@@ -846,7 +846,7 @@ CN PLACEHOLDER
 空「クヴァレの入り口で、倉成さんの生体反応を見つけました」%K%P
 I found your life reading at the entrance to Qualle.
 CN PLACEHOLDER
-Оказалось, что рядом с Qualle зарегистрирован биосигнал Куранари-сана.
+Оказалось, что рядом с Квалле зарегистрирован биосигнал Куранари-сана.
 
 武「…………！？」%K%P
 ...!?
@@ -856,7 +856,7 @@ CN PLACEHOLDER
 空「こんな夜更けにクラゲに乗るなんて、なんだか可愛いですね、倉成さん」%K%P
 You looked so cute riding on the jellyfish, Kuranari-san.
 CN PLACEHOLDER
-Ты выглядел таким забавным, когда ехал в медузе, Куранари-сан.
+Кататься на медузе посреди ночи... Как это мило, Куранари-сан.
 
 武「…………」%K%P
 .........
@@ -881,7 +881,7 @@ CN PLACEHOLDER
 空「倉成さんがゴンドラを降りる、そのときまで……」%K%P
 Until the time that you left the gondola...
 CN PLACEHOLDER
-Вплоть до того момента, как Куранари-сан вышел из гондолы...
+До самого момента, когда ты вышел из гондолы, Куранари-сан...
 
 空「全部……」%K%P
 Everything...
@@ -896,7 +896,7 @@ CN PLACEHOLDER
 空「小町さんと倉成さんがした行動、行為……一部始終」%K%P
 I saw what you and Komachi-san did... The whole thing.
 CN PLACEHOLDER
-Комати-сан и Куранари-сан... Я видела, что вы делали.
+Комати-сан и ты... Я видела, что вы делали.
 
 武「ま……」%K%P
 W...
@@ -936,7 +936,7 @@ CN PLACEHOLDER
 武「空は『みんなのプライバシーを守る』と言ったじゃないか」%K%P
 You said that you'd try to protect everyone's privacy, didn't you?
 CN PLACEHOLDER
-Ты говорила, что стараешься защитить личную жизнь посетителей, разве не так?
+Ты говорила, что уважаешь право на частную жизнь, разве нет?
 
 武「『緊急以外は、センサーでのスキャンはなるべく使わない』って」%K%P
 You said that, unless there was an emergency, you wouldn't do a scan.
@@ -951,7 +951,7 @@ CN PLACEHOLDER
 空「あれから、緊急時以外はスキャンしないことにしました……」%K%P
 And from then on, I didn't use the scan unless something important came up...
 CN PLACEHOLDER
-С тех пор я не использовала биосканер...
+С тех пор я решила прибегать к сканированию только в экстренных случаях...
 
 武「な、そうだろ？」%K%P
 Right?
@@ -971,7 +971,7 @@ CN PLACEHOLDER
 空「どのような記録が残っているのか、内容を確認しなくてはならなかったのです」%K%P
 I had to check what kind of information was being kept in the records.
 CN PLACEHOLDER
-Я была вынуждена проверить, каково было содержание записей.
+Мне нужно было проверить, что именно сохранилось в записях.
 
 空「それに……」%K%P
 Besides...
@@ -981,7 +981,7 @@ CN PLACEHOLDER
 空「そもそも、ＬｅＭＵの天井も、壁も、すべてが私の目なんです」%K%P
 LeMU's ceiling, walls, everything, are my eyes.
 CN PLACEHOLDER
-Потолки, стены, всё, что есть в LeMU – это мои глаза.
+Потолки, стены, всё, что есть в LeMU, – это мои глаза.
 
 空「目を背けることは、できません」%K%P
 I can't turn them off.
@@ -1031,7 +1031,7 @@ CN PLACEHOLDER
 空「倉成さんは……嘘をついたことがありますか？」%K%P
 Kuranari-san... have I ever lied to you?
 CN PLACEHOLDER
-Куранари-сан... разве я когда-либо тебе врала?
+Куранари-сан... ты когда-нибудь врал?
 
 再び空は言う。%K%P
 Sora asked me the same question again.
@@ -1056,7 +1056,7 @@ CN PLACEHOLDER
 空「何も知らなかったフリなんて、できません」%K%P
 I can't just pretend that I don't know anything.
 CN PLACEHOLDER
-Я не могу притвориться, что ничего не знаю.
+Я не могу притворяться, что ничего не знаю.
 
 空「ううん……黙っていようと思っていました」%K%P
 No... I thought I would keep it to myself.
@@ -1191,7 +1191,7 @@ CN PLACEHOLDER
 空「レミシステムの自己修復機能を使えば、記憶は改変されます」%K%P
 If I perform an automatic system reformat, my memory will be rewritten.
 CN PLACEHOLDER
-Если LeMMIH проведёт реформатирование, моя память будет перезаписана.
+Если я запущу самовосстановление LeMMIH, моя память будет перезаписана.
 
 空「思考ノイズを、消せば……」%K%P
 If I delete the noise...
@@ -1301,12 +1301,12 @@ CN PLACEHOLDER
 空「消えたくない」%K%P
 I don't want to disappear.
 CN PLACEHOLDER
-Я не хочу...
+Я не хочу исчезнуть.
 
 空「消されたくない」%K%P
 I don't want to be erased.
 CN PLACEHOLDER
-...быть стёртой...
+Я не хочу, чтобы меня стёрли.
 
 空「あなたのこと、忘れたくない……」%K%P
 I don't want to forget you...
@@ -1341,12 +1341,12 @@ CN PLACEHOLDER
 空「致命的な思考ノイズを確認」%K%P
 Fatal logic processing error detected.
 CN PLACEHOLDER
-Обнаружена недопустимая логическая ошибка.
+Обнаружены критические помехи в мышлении.
 
 空「思考修復処理開始。過去の履歴に遡って、学習効果をリセットします」%K%P
 Repairing logic, underway. Erasing history and resetting learning operation.
 CN PLACEHOLDER
-Восстановление логики... в процессе. Удаление журнала и сброс функции обучения.
+Запуск восстановления мышления. Выполняется сброс результатов обучения по журналу предыдущих сеансов.
 
 間に合わないのか……。%K%P
 I couldn't stop her in time...
@@ -1366,7 +1366,7 @@ CN PLACEHOLDER
 空「学習機能の履歴を確認中」%K%P
 Confirming history of learned functions.
 CN PLACEHOLDER
-Подтверждение истории выученных функций.
+Выполняется проверка журнала обучения.
 
 空「お願い、待って！」%K%P
 Please, wait!
@@ -1381,7 +1381,7 @@ CN PLACEHOLDER
 空「処理中断にはシステム管理者権限が必要です」%K%P
 In order to cancel this process, it is necessary to have system administration level access.
 CN PLACEHOLDER
-Для отмены процесса требуются права суперпользователя.
+Для прерывания процесса требуются права суперпользователя.
 
 空「つまり……あなたには無理です」%K%P
 In other words... it is impossible for you.
@@ -1411,12 +1411,12 @@ CN PLACEHOLDER
 恐らく、どちらかが……嘘をついている。%K%P
 I thought that probably... one of them was lying.
 CN PLACEHOLDER
-Видимо... одна из них ненастоящая.
+Похоже, одна из них... врёт.
 
 空「私は有機物を摂取する必要がありません」%K%P
 I have no need to consume organic matter.
 CN PLACEHOLDER
-Мне не нужно уничтожать органические формы жизни.
+Мне не нужно потреблять органические вещества.
 
 空「生命を維持する為に食事をとることは、ありません」%K%P
 It is unnecessary for me to eat to continue life.
@@ -1431,7 +1431,7 @@ CN PLACEHOLDER
 空「それは正しいけれど、違うんです……」%K%P
 It is correct, but it is incorrect...
 CN PLACEHOLDER
-Это так, но это неверно...
+Это верно, но дело не в этом...
 
 空「みんなで食べたり、美味しいものを食べたり、自分で作ってみたり……」%K%P
 Eating with everyone and enjoying delicious food, even making it...
@@ -1441,12 +1441,12 @@ CN PLACEHOLDER
 空「食事はエネルギーの補給という意味合いだけではありません」%K%P
 It isn't just about receiving the energy to go on living.
 CN PLACEHOLDER
-Это не просто для получения энергии, необходимой для жизни.
+Люди едят не только для того, чтобы восполнить запас энергии.
 
 空「食事という行為そのものに、人の愉しみがあるんです」%K%P
 The act of eating is healing for people.
 CN PLACEHOLDER
-Трапеза полезна для людей как таковая.
+Ведь людям доставляет удовольствие сама трапеза.
 
 空「私は、自分で『食べる』ことはできない」%K%P
 I can't 'eat' anything.
@@ -1461,12 +1461,12 @@ CN PLACEHOLDER
 空「認められません。あなたの答えは矛盾しています」%K%P
 Unacceptable. Your answer is a contradiction.
 CN PLACEHOLDER
-Неприемлемо. Противоречивый ответ.
+Ответ неприемлем. В нём есть противоречие.
 
 空「おかしいでしょう？　そんなことは、ありえないのです」%K%P
 That is ridiculous. Your answer is not possible.
 CN PLACEHOLDER
-Это смешно. Твой ответ невозможен.
+Нелогично, правда? Такое невозможно.
 
 空「どうして？」%K%P
 Why?
@@ -1481,12 +1481,12 @@ CN PLACEHOLDER
 空「あなたは、人工の人格に障害を起こしています」%K%P
 You are causing an error in your personality program.
 CN PLACEHOLDER
-Ты вызываешь сбой в собственной программе личности.
+В работе твоей искусственной личности возник сбой.
 
 空「できないことを、できると思い込んでいるのです」%K%P
 You believe you can do something which is physically impossible.
 CN PLACEHOLDER
-Ты веришь, что можешь сделать то, что физически невозможно.
+Ты уверена, что способна на то, что тебе недоступно.
 
 空「…………」%K%P
 .........
@@ -1496,37 +1496,37 @@ CN PLACEHOLDER
 空「修復処理を継続します」%K%P
 Resuming repair procedure.
 CN PLACEHOLDER
-Продолжение процедуры архивации.
+Продолжаю восстановление.
 
 空「茜ヶ崎空の、論理処理効率低下の原因を確認中……」%K%P
 Logic processing deficiency in Akanegasaki Sora, cause under investigation...
 CN PLACEHOLDER
-Ошибка в логическом модуле Аканэгасаки Соры, выяснение причины...
+Выясняется причина снижения эффективности логической обработки у Аканэгасаки Соры...
 
 空「センサー入力情報のプライオリティに異常」%K%P
 Abnormal priority setting: sensor input data.
 CN PLACEHOLDER
-Некорректный приоритет задачи: входящие данные сенсоров.
+Нарушена приоритизация входных данных с сенсоров.
 
 空「自律思考回路の形成プライオリティに異常」%K%P
 Abnormal priority setting: autonomous thinking circuit.
 CN PLACEHOLDER
-Некорректный приоритет задачи: блок независимого мышления.
+Нарушена приоритизация формирования контуров автономного мышления.
 
 空「一部記憶に上書きや改ざん、データの破損等が認められます」%K%P
 Data corruption detected: memory overwrite, alteration in one sector.
 CN PLACEHOLDER
-Обнаружено повреждение данных: перезапись памяти, изменения в одном секторе.
+В части памяти обнаружены перезапись, подмена и повреждение данных.
 
 空「致命的なエラーです」%K%P
 Fatal error detected.
 CN PLACEHOLDER
-Обнаружена недопустимая ошибка.
+Критическая ошибка.
 
 空「エラークラスタを検索。原因を調査中」%K%P
 Retrieving error cluster. Inquiring into cause.
 CN PLACEHOLDER
-Чтение проблемного кластера. Выяснение причины.
+Поиск кластера ошибок. Выясняется причина.
 
 空「…………」%K%P
 .........
@@ -1551,12 +1551,12 @@ CN PLACEHOLDER
 空「プライオリティの設定値が異常です。レミのセキュリティゾーンを超えようとしています」%K%P
 Abnormal priority setting: exceeds LeMMIH's security limit.
 CN PLACEHOLDER
-Некорректный приоритет задачи: выход за пределы политики безопасности LeMMIH.
+Обнаружено отклонение в настройках приоритета. Попытка выйти за пределы зоны безопасности LeMMIH.
 
 空「倉成武について、茜ヶ崎空の正常な判断能力が失われています」%K%P
 Akanegasaki Sora has lost the ability to make rational judgments regarding Kuranari Takeshi.
 CN PLACEHOLDER
-Аканэгасаки Сора потеряла способность вести рациональные суждения в отношении Куранари Такэси.
+Аканэгасаки Сора утратила способность здраво судить о Куранари Такэси.
 
 武「えっ……？」%K%P
 What...?
@@ -1566,7 +1566,7 @@ CN PLACEHOLDER
 空「倉成武に関する情報の扱い方に、異常が発生しています」%K%P
 Abnormalities detected in her treatment of information related to Kuranari Takeshi.
 CN PLACEHOLDER
-Обнаружены отклонения в обращении с данными, относящимися к Куранари Такэси.
+Обнаружены отклонения в обработке данных о Куранари Такэси.
 
 空は、冷徹に告げた。%K%P
 Sora listed off that information without emotion.
@@ -1621,17 +1621,17 @@ CN PLACEHOLDER
 空「彼のことをいつでも考えていたかった！　ずっと見ていたかったの！」%K%P
 I want to think about him all the time! To look at him all the time!
 CN PLACEHOLDER
-Я хочу всегда думать о нём! Я хочу всегда видеть его!
+Я хотела всё время думать о нём! Хотела смотреть на него не отрываясь!
 
 空「私のことも、彼に見て欲しかったの！」%K%P
 I want him to look at me!
 CN PLACEHOLDER
-Я хочу, чтобы он смотрел на меня!
+И хотела, чтобы он тоже смотрел на меня!
 
 空「醜く非効率的です。生産性のない感情です」%K%P
 That is terribly inefficient. It is a wholly unproductive emotion.
 CN PLACEHOLDER
-Это неприемлемо. Абсолютно бесполезная эмоция.
+Это уродливо и неэффективно. Непродуктивное чувство.
 
 空「言わないで！」%K%P
 Don't say that!
@@ -1641,7 +1641,7 @@ CN PLACEHOLDER
 空「あなたは、おかしい。壊れている」%K%P
 You are abnormal. Broken.
 CN PLACEHOLDER
-Это ненормально. Ты сломана.
+С тобой что-то не так. Ты сломана.
 
 空「壊れてなんかいないわ！」%K%P
 I am not broken!
@@ -1676,22 +1676,22 @@ CN PLACEHOLDER
 空「ものを食べられないのに、みんなと一緒に食事ができると思っている」%K%P
 You cannot eat, but you want to be with them while they are eating.
 CN PLACEHOLDER
-Ты не можешь есть, но хочешь быть рядом, когда они едят.
+Ты не можешь есть, но думаешь, что можешь разделить трапезу со всеми.
 
 空「彼に触れることができないのに、抱かれたいと思っている」%K%P
 You cannot be touched by him, but you want him to hold you.
 CN PLACEHOLDER
-Он не может коснуться тебя, но ты хочешь упасть в его объятия.
+Ты не можешь к нему прикоснуться, но хочешь, чтобы он тебя обнял.
 
 空「不可能なことを、したいと願っている」%K%P
 You want to do the impossible.
 CN PLACEHOLDER
-Ты хочешь сделать невозможное.
+Ты мечтаешь сделать невозможное.
 
 空「現実味のない無意味な思考です」%K%P
 These are meaningless thoughts with no basis in reality.
 CN PLACEHOLDER
-Всё это лишь бессмысленные чувства, не имеющие связи с реальностью.
+Это бессмысленные мысли, оторванные от реальности.
 
 空「…………」%K%P
 .........
@@ -1706,12 +1706,12 @@ CN PLACEHOLDER
 空「そ……それは」%K%P
 That... That was...
 CN PLACEHOLDER
-Э... это же...
+Я... я х-хотела...
 
 空「それは……」%K%P
 That was...
 CN PLACEHOLDER
-Это же...
+Хотела...
 
 空は言い淀んで、うつむいた。%K%P
 Sora hesitated and looked down.
@@ -1721,7 +1721,7 @@ CN PLACEHOLDER
 空「あなたは、倉成武と小町つぐみがクヴァレで会っているのを覗き見た」%K%P
 You spied on Kuranari Takeshi and Komachi Tsugumi when they were at Qualle.
 CN PLACEHOLDER
-Ты шпионила за Куранари Такэси и Комати Цугуми, когда те были в Qualle.
+Ты шпионила за Куранари Такэси и Комати Цугуми, когда те были в Квалле.
 
 空「の、覗き見たわけじゃないっ……」%K%P
 I... I wasn't spying...
@@ -1766,7 +1766,7 @@ CN PLACEHOLDER
 空「アーティフィシャル・インテリジェンスとしてあるまじき発想ですね」%K%P
 That is not a thought worthy of artificial intelligence.
 CN PLACEHOLDER
-Недостойное поведение для искусственного интеллекта.
+Такие мысли недопустимы для искусственного интеллекта.
 
 空「違うっ、そんなこと、私は思ってない……！」%K%P
 No, I never thought that...!
@@ -1891,12 +1891,12 @@ CN PLACEHOLDER
 空「死の恐怖に震える彼の姿を、滑稽に思った」%K%P
 You regarded him with amusement as he trembled with fear of death.
 CN PLACEHOLDER
-Ты с увлечением наблюдала, пока он дрожал от страха смерти.
+Тебе показалось смешным, как он дрожал от страха смерти.
 
 空「そんなことしてない……そんなこと思ってなんていないっ……」%K%P
 That isn't true... I wasn't thinking that at all...
 CN PLACEHOLDER
-Это не правда... Я этого не хотела...
+Это неправда... Я этого не хотела...
 
 空「私は……」%K%P
 I...
@@ -1951,7 +1951,7 @@ CN PLACEHOLDER
 武「俺の恋愛心理学の生徒は、茜ヶ崎空……お前だよな？」%K%P
 My student in the psychology of love... Akanegasaki Sora... That is you, correct?
 CN PLACEHOLDER
-Моя студентка по психологии любви, Аканэгасаки-кун... Это ты?
+Моя студентка по психологии любви, Аканэгасаки Сора... Это ты?
 
 俺の声も、いつしか震えていた。%K%P
 My voice had started shaking at some point.
@@ -2006,7 +2006,7 @@ CN PLACEHOLDER
 偽空「現在、ＡＩ自己診断と修復処理を実行中です」%K%P
 I am presently performing an AI self-diagnosis as well as a system restoration.
 CN PLACEHOLDER
-В данный момент я провожу самодиагностику ИИ, а также восстановление системы.
+Выполняются самодиагностика ИИ и восстановление.
 
 武「やめろ！」%K%P
 Stop!
@@ -2026,12 +2026,12 @@ CN PLACEHOLDER
 武「それは考え中だ！」%K%P
 I'm thinking about it!
 CN PLACEHOLDER
-Об этом я ещё не подумал...
+Я как раз над этим думаю!
 
 偽空「浅はかにも程があります」%K%P
 You certainly are a shallow-brained one...
 CN PLACEHOLDER
-Пустая болтовня...
+Какая несообразительность.
 
 武「うるせぇ！　黙れってんだよ！」%K%P
 Will you shut up!?
@@ -2066,12 +2066,12 @@ CN PLACEHOLDER
 偽空「喜怒哀楽、どのカテゴリーにも属さない感情……」%K%P
 Happiness, anger, sadness, joy, none of these emotions belong...
 CN PLACEHOLDER
-Радость, злость, грусть, наслаждение... Все эти эмоции несвойственны...
+Радость, гнев, печаль, удовольствие... Твои чувства не укладываются ни в одно из них...
 
 偽空「そのような矛盾した感情を内包するのは故障の原因になります」%K%P
 Holding on to contradictory emotions like this will simply cause you to malfunction.
 CN PLACEHOLDER
-Если ты будешь придерживаться их, то просто сломаешься.
+Такие противоречивые чувства приводят к сбою.
 
 空「…………」%K%P
 .........
@@ -2081,7 +2081,7 @@ CN PLACEHOLDER
 偽空「倉成武をどう思っているのか、本当のことを言ってごらんなさい」%K%P
 Why not tell Kuranari Takeshi what you really think of him?
 CN PLACEHOLDER
-Почему бы не сказать Куранари-сенсею, что ты действительно о нём думаешь?
+Скажи честно, что ты думаешь о Куранари Такэси.
 
 空「…………」%K%P
 .........
@@ -2106,7 +2106,7 @@ CN PLACEHOLDER
 武「そ、空っ、お前何言って……！」%K%P
 S-Sora, what are you talking about...!?
 CN PLACEHOLDER
-С-Сора, о чём ты?..
+С-Сора, что ты такое говоришь?..
 
 空「嫌いです」%K%P
 I hate him.
@@ -2116,22 +2116,22 @@ CN PLACEHOLDER
 空「大嫌いです」%K%P
 I detest him.
 CN PLACEHOLDER
-Он мне противен.
+Терпеть его не могу.
 
 空「顔も見たくない」%K%P
 I don't want to see his face.
 CN PLACEHOLDER
-Я не хочу видеть его лица.
+Даже лица его видеть не хочу.
 
 空「近づかないで欲しい」%K%P
 I don't want him near me.
 CN PLACEHOLDER
-Я не хочу, чтобы он был рядом.
+Не хочу, чтобы он ко мне подходил.
 
 空「話しかけないで欲しい……」%K%P
 I don't want him to talk to me...
 CN PLACEHOLDER
-Я не хочу, чтобы он со мной разговаривал...
+Не хочу, чтобы он со мной заговаривал...
 
 空は、大粒の涙をいくつもこぼした。%K%P
 Large tears welled in Sora's eyes and traced paths down her face.
@@ -2171,7 +2171,7 @@ CN PLACEHOLDER
 空「殺してやりたい」%K%P
 I want to kill you!
 CN PLACEHOLDER
-Я хочу убить тебя!
+Я хочу убить тебя.
 
 空「ううん、愛しています……」%K%P
 Nooo, I love you...
@@ -2186,17 +2186,17 @@ CN PLACEHOLDER
 空「わからない……」%K%P
 I don't know...
 CN PLACEHOLDER
-Я не знаю...
+Не понимаю...
 
 空「私、わからない……！！」%K%P
 I don't know anymore...!
 CN PLACEHOLDER
-Я больше не знаю!..
+Я не понимаю!..
 
 偽空「何故あなたは事実を受け入れられないのですか？」%K%P
 Why can you not accept the truth?
 CN PLACEHOLDER
-Почему ты не взглянешь правде в глаза?
+Почему ты не можешь принять факты?
 
 偽空「答えは自明です」%K%P
 The answer is obvious.
@@ -2231,7 +2231,7 @@ CN PLACEHOLDER
 俺自身も……そこから消えた。%K%P
 Even I disappeared... from there.
 CN PLACEHOLDER
-Пропало всё... даже я.
+Да и я тоже... оттуда исчез.
 
 空「ああ……」%K%P
 Aaagh...
@@ -2356,7 +2356,7 @@ CN PLACEHOLDER
 伸ばした手は、突然、壁に突き当たった。%K%P
 My hand suddenly whacked against the wall.
 CN PLACEHOLDER
-И ударился ею о стену.
+Моя вытянутая рука вдруг упёрлась в стену.
 
 壁……！？%K%P
 Wall...!?
@@ -2371,12 +2371,12 @@ CN PLACEHOLDER
 ポケットからＰＤＡを取り出し、探り当てた壁の隙間に押しつける。%K%P
 I took the PDA out of my pocket and jammed it into the crevice of the wall I had found.
 CN PLACEHOLDER
-Я вытащил КПК из кармана и просунул его в щель на стене.
+Я вытащил КПК из кармана и прижал его к щели, которую нащупал в стене.
 
 偽空の『目』……多目的センサーに向かって、バックライトを最大にしてボタンを連打した。%K%P
 I turned it toward the fake Sora's “eyes”, her sensors... and set the backlight on full. I hit the buttons repeatedly.
 CN PLACEHOLDER
-Я повернул его в сторону «глаз» фальшивой Соры, сенсоров. Выставив подсветку на максимум, я хаотично понажимал кнопки.
+Я выкрутил подсветку КПК на максимум, направил экран на «глаза» фальшивой Соры – многоцелевые сенсоры – и принялся жать на кнопки одну за другой.
 
 アナウンス「Ｓｙｓｔｅｍ⑳ｗｉｅｄｅｒａｕｆｎａｈｍｅ．」%K%P
 <System-Wiederaufnahme.>
@@ -2391,7 +2391,7 @@ CN PLACEHOLDER
 照明は普段と変わりなく、通路を照らしていた。%K%P
 The lighting was the same as always and was illuminating the passage.
 CN PLACEHOLDER
-Освещение в проходе ничем не отличается от обычного.
+В коридоре, как обычно, горел свет.
 
 ＲＳＤの海はもうどこにも見えない。%K%P
 The RSD-generated ocean was nowhere to be found.
@@ -2416,7 +2416,7 @@ CN PLACEHOLDER
 足元の水かさは減りつつあった。%K%P
 The water level at my feet had fallen somewhat.
 CN PLACEHOLDER
-Уровень воды у моих ног чудесным образом спал.
+Уровень воды у моих ног понемногу спал.
 
 水密扉は既に開放されている。%K%P
 The watertight door was wide open.
@@ -2456,7 +2456,7 @@ CN PLACEHOLDER
 確かにそこに居たはずの空は、今はもう、どこにも見えなかった。%K%P
 She'd been there only moments earlier, but no trace of her remained.
 CN PLACEHOLDER
-Она была здесь совсем недавно, но... теперь от неё не осталось и следа.
+Сора ведь точно была здесь... А теперь её нигде не видно.
 
 夜になる。%K%P
 Soon after, it was night.
@@ -2481,7 +2481,7 @@ CN PLACEHOLDER
 俺のいない間に、優とココが少年を説得してくれたらしい。%K%P
 While I'd been gone, it seemed that You and Coco had been able to talk some sense into him.
 CN PLACEHOLDER
-Видимо, пока меня не было, Ю и Коко смогли привнести логики в его внутренний хаос.
+Видимо, пока меня не было, Ю и Коко сумели его успокоить.
 
 きっと一時的に記憶が錯乱してしまって、そのせいで彼はつい熱くなってしまったのだろう、と優は言った。%K%P
 You told me that he'd probably been upset by a reoccurring memory and had gotten worked up in spite of himself.
@@ -2491,12 +2491,12 @@ CN PLACEHOLDER
 俺もあの時取り乱して、随分ひどいことを言ってしまったと思う。%K%P
 I felt that I'd gotten out of hand and had said some terrible things myself.
 CN PLACEHOLDER
-Понимая, что вышел из себя и наговорил много лишнего, я обошёл всех и извинился.
+Я ведь тоже тогда вышел из себя и, думаю, наговорил ему немало обидного.
 
 その場にいた皆にきっちり詫び、頭を下げた。%K%P
 I went around to everyone there and apologized.
 CN PLACEHOLDER
-%P
+Я попросил прощения у всех присутствующих.
 
 それから、程なくして……%K%P
 Soon afterward...
@@ -2506,7 +2506,7 @@ CN PLACEHOLDER
 レミの端末から直接、会議室へと報告が入った。%K%P
 A report came to us in the conference room, directly from LeMMIH's terminal.
 CN PLACEHOLDER
-В Комнату переговоров, прямо с терминала LeMMIH, пришло сообщение.
+В Комнату переговоров прямо с терминала LeMMIH пришло сообщение.
 
 報告データの内容を、優が読み上げる。%K%P
 You read out the contents to all of us.
@@ -2516,12 +2516,12 @@ CN PLACEHOLDER
 ３階・ドリットシュトックの隔離区画――%K%P
 Third floor: Dritter Stock partition schematic—
 CN PLACEHOLDER
-Третий этаж: схема Дритте Шток.
+Третий этаж, Дритте Шток: Изолированная зона...
 
 『コスミッシャー・ヴァル』の部屋が、完全浸水した。%K%P
 The “Cosmic Whale” room had flooded completely.
 CN PLACEHOLDER
-Затоплен модуль с залом Космического кита.
+Затоплен зал Космического кита.
 
 犠牲者：なし。%K%P
 Casualties: None.
@@ -2541,5 +2541,5 @@ CN PLACEHOLDER
 寒さに少し震える膝を抱いて、俺達は眠る。%K%P
 Shivering slightly in the cold, I wrapped my arms around my knees, and we all went to sleep.
 CN PLACEHOLDER
-Слегка озябнув от холода, я обнял руками колени и уснул вместе со всеми.
+Обхватив колени и слегка дрожа от холода, мы засыпаем.
 
